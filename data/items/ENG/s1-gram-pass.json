@@ -1,0 +1,164 @@
+[
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_PASS",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_PASS",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: The Matenadaran ___ by thousands of tourists every year.",
+    "explanation": "The subject undergoes the action rather than performing it, so the present simple passive is needed.",
+    "options": [
+      { "label": "Ա", "body": "is visited", "isCorrect": true },
+      { "label": "Բ", "body": "visits", "isCorrect": false },
+      { "label": "Գ", "body": "is visiting", "isCorrect": false },
+      { "label": "Դ", "body": "has visited", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_PASS",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_PASS",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: This stone bridge ___ in 1897 and still carries traffic.",
+    "explanation": "A finished past action with no stated agent takes the past simple passive.",
+    "options": [
+      { "label": "Ա", "body": "built", "isCorrect": false },
+      { "label": "Բ", "body": "is built", "isCorrect": false },
+      { "label": "Գ", "body": "has built", "isCorrect": false },
+      { "label": "Դ", "body": "was built", "isCorrect": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_PASS",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_PASS",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: Coffee ___ in more than fifty countries around the world.",
+    "explanation": "The subject is the thing acted upon, so the verb takes the passive form «is grown».",
+    "options": [
+      { "label": "Ա", "body": "grows", "isCorrect": false },
+      { "label": "Բ", "body": "is grown", "isCorrect": true },
+      { "label": "Գ", "body": "is growing", "isCorrect": false },
+      { "label": "Դ", "body": "has grown", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_PASS",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_PASS",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: The project must ___ before the end of the term.",
+    "explanation": "After a modal verb the passive is «be» plus the past participle.",
+    "options": [
+      { "label": "Ա", "body": "be finished", "isCorrect": true },
+      { "label": "Բ", "body": "finish", "isCorrect": false },
+      { "label": "Գ", "body": "to finish", "isCorrect": false },
+      { "label": "Դ", "body": "been finished", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_PASS",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_PASS",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: The old cinema on our street ___ into a bookshop.",
+    "explanation": "A past action whose result is visible now takes the present perfect passive.",
+    "options": [
+      { "label": "Ա", "body": "has turned", "isCorrect": false },
+      { "label": "Բ", "body": "is turning", "isCorrect": false },
+      { "label": "Գ", "body": "turned", "isCorrect": false },
+      { "label": "Դ", "body": "has been turned", "isCorrect": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_PASS",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_PASS",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: Our class ___ a prize for the best history project.",
+    "explanation": "A verb with two objects can make either one the passive subject; here the receiver becomes the subject, so «was given» is correct.",
+    "options": [
+      { "label": "Ա", "body": "gave", "isCorrect": false },
+      { "label": "Բ", "body": "was given", "isCorrect": true },
+      { "label": "Գ", "body": "was giving", "isCorrect": false },
+      { "label": "Դ", "body": "has given", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_PASS",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_PASS",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: The window ___ before we arrived — there was glass on the floor.",
+    "explanation": "The action happened before another past moment, so the past perfect passive is required.",
+    "options": [
+      { "label": "Ա", "body": "had broken", "isCorrect": false },
+      { "label": "Բ", "body": "was breaking", "isCorrect": false },
+      { "label": "Գ", "body": "had been broken", "isCorrect": true },
+      { "label": "Դ", "body": "has been broken", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_PASS",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_PASS",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: The hall ___ at the moment, so we cannot go in.",
+    "explanation": "An action in progress now, done to the subject, takes the present continuous passive.",
+    "options": [
+      { "label": "Ա", "body": "is being cleaned", "isCorrect": true },
+      { "label": "Բ", "body": "is cleaning", "isCorrect": false },
+      { "label": "Գ", "body": "cleans", "isCorrect": false },
+      { "label": "Դ", "body": "has cleaned", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_PASS",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_PASS",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: It ___ that the church dates from the tenth century.",
+    "explanation": "The impersonal «it» pattern with a reporting verb takes the passive: «it is believed that …».",
+    "options": [
+      { "label": "Ա", "body": "believes", "isCorrect": false },
+      { "label": "Բ", "body": "is believing", "isCorrect": false },
+      { "label": "Գ", "body": "has believed", "isCorrect": false },
+      { "label": "Դ", "body": "is believed", "isCorrect": true }
+    ]
+  }
+]

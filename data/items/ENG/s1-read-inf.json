@@ -1,0 +1,272 @@
+[
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_INF",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_READ_INF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text and answer the question.\nAnahit looked at the timetable twice, hung her coat back on the hook and made herself a second cup of coffee. The 8:40 was the only bus that would have brought her there before the doors were shut.\nWhat can we work out about Anahit?",
+    "explanation": "The past form «would have brought» and the coat going back on the hook together say that the chance has gone.",
+    "options": [
+      { "label": "Ա", "body": "She has missed the bus she needed.", "isCorrect": true },
+      { "label": "Բ", "body": "She is waiting for a friend at home.", "isCorrect": false },
+      { "label": "Գ", "body": "She has decided to walk there instead.", "isCorrect": false },
+      { "label": "Դ", "body": "She is early for the 8:40 bus.", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_INF",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_READ_INF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text and answer the question.\nThe shop had been in the family for forty years. On the last morning the owner served the same three customers he served every morning, wrote the day's takings in the book as he always did, and then took the sign down himself.\nWhat does the text suggest?",
+    "explanation": "«The last morning» and the owner removing the sign himself point to an ending he chose, not a sale or an illness.",
+    "options": [
+      { "label": "Ա", "body": "The shop was busier than it usually was.", "isCorrect": false },
+      { "label": "Բ", "body": "The shop closed for good that day.", "isCorrect": true },
+      { "label": "Գ", "body": "The owner sold the shop to a stranger.", "isCorrect": false },
+      { "label": "Դ", "body": "The owner was too ill to keep working.", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_INF",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_READ_INF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text and answer the question.\nBy the time the guide had finished the third room, four of the group had drifted over to the window and one was reading the leaflet from the first room again.\nWhat does the text imply about the group?",
+    "explanation": "People who move to the window and re-read an old leaflet are no longer following the guide.",
+    "options": [
+      { "label": "Ա", "body": "They could not follow the language.", "isCorrect": false },
+      { "label": "Բ", "body": "They found the third room the best.", "isCorrect": false },
+      { "label": "Գ", "body": "They had arrived late for the tour.", "isCorrect": false },
+      { "label": "Դ", "body": "Their attention had wandered off.", "isCorrect": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_INF",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_READ_INF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text and answer the question.\nGagik said he had read the whole book. When his sister asked what became of the youngest daughter in the last chapter, he said he would rather not spoil it for her.\nWhat does the text suggest about Gagik?",
+    "explanation": "Refusing to answer a question about the ending is a convenient reason for someone who cannot answer it.",
+    "options": [
+      { "label": "Ա", "body": "He read the book carefully to the end.", "isCorrect": false },
+      { "label": "Բ", "body": "He wanted his sister to read it first.", "isCorrect": false },
+      { "label": "Գ", "body": "He had lost his own copy of the book.", "isCorrect": false },
+      { "label": "Դ", "body": "He may not have read the ending.", "isCorrect": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_INF",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_READ_INF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text and answer the question.\nThe village had two shops. When the road was rebuilt and the buses began stopping in the next town instead, the first shop cut its hours, and by spring the second had put its shelves up for sale.\nWhat can be worked out from the text?",
+    "explanation": "Both shops decline immediately after the buses stop elsewhere, which points at lost passing custom rather than at the building work itself.",
+    "options": [
+      { "label": "Ա", "body": "The building work damaged both shops.", "isCorrect": false },
+      { "label": "Բ", "body": "The change of bus route hurt trade.", "isCorrect": true },
+      { "label": "Գ", "body": "The village had grown much larger.", "isCorrect": false },
+      { "label": "Դ", "body": "The second shop moved to the next town.", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_INF",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_READ_INF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text and answer the question.\nEvery summer the family painted the gate. This year the tin of paint stayed in the shed, unopened, and in August a neighbour found the letters of three months piled up behind the door.\nWhat does the text suggest?",
+    "explanation": "Three months of unopened post, and a job that is done every summer left undone, point to absence rather than to a change of plan.",
+    "options": [
+      { "label": "Ա", "body": "The family had run out of paint.", "isCorrect": false },
+      { "label": "Բ", "body": "The gate had been painted early.", "isCorrect": false },
+      { "label": "Գ", "body": "The family had not been there.", "isCorrect": true },
+      { "label": "Դ", "body": "The neighbour had moved away.", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_INF",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_READ_INF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text and answer the question.\nThe report gives the number of visitors for every month except August. August was the month in which the new wing stood closed for repairs.\nWhat does the missing month most likely mean?",
+    "explanation": "The one month left out is the one month the report has a reason to leave out, which points at the figure rather than at the counting.",
+    "options": [
+      { "label": "Ա", "body": "August had the most visitors of the year.", "isCorrect": false },
+      { "label": "Բ", "body": "Nobody counted visitors during that year.", "isCorrect": false },
+      { "label": "Գ", "body": "The new wing was never opened at all.", "isCorrect": false },
+      { "label": "Դ", "body": "The August figure would show badly.", "isCorrect": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_INF",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_READ_INF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text and answer the question.\nHovhannes came into the interview with his coat over his arm, apologised for the rain, and mentioned twice how long the queue at the door had been.\nWhat can be worked out about Hovhannes?",
+    "explanation": "Naming two obstacles without being asked about either is the behaviour of someone explaining a delay.",
+    "options": [
+      { "label": "Ա", "body": "He was late and knew it.", "isCorrect": true },
+      { "label": "Բ", "body": "He had walked there from home.", "isCorrect": false },
+      { "label": "Գ", "body": "He works nearby on Mashtots.", "isCorrect": false },
+      { "label": "Դ", "body": "He got there before everyone.", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_INF",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_READ_INF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text and answer the question.\nThe librarian keeps a second copy of four books. Three of them are on the school syllabus. The fourth is a thin volume of poems that a former pupil left behind in 1998.\nWhat does the fourth book suggest?",
+    "explanation": "Three copies are explained by how often the books are borrowed; the fourth is explained by who left it, which is a different sort of reason.",
+    "options": [
+      { "label": "Ա", "body": "It is on the school syllabus too.", "isCorrect": false },
+      { "label": "Բ", "body": "It is kept for a reason other than demand.", "isCorrect": true },
+      { "label": "Գ", "body": "It is the oldest book in the library.", "isCorrect": false },
+      { "label": "Դ", "body": "It was ordered by mistake in 1998.", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_INF",
+    "format": "mcq",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_READ_INF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text and answer the question.\nThe minutes record that the proposal was «noted». It does not appear again in the minutes of that year, or of the next, and the committee that would have costed it was dissolved in the spring.\nWhat is the most reasonable inference?",
+    "explanation": "«Noted» records neither approval nor refusal, and nothing afterwards records either. The proposal is not defeated; it simply runs out of anywhere to go. Reading the dissolution as caused by the proposal reverses the order of the evidence.",
+    "options": [
+      { "label": "Ա", "body": "The proposal was approved and quietly carried out.", "isCorrect": false },
+      { "label": "Բ", "body": "The proposal was rejected at the following meeting.", "isCorrect": false },
+      { "label": "Գ", "body": "The proposal was left to lapse without a decision.", "isCorrect": true },
+      { "label": "Դ", "body": "The committee was dissolved over this proposal.", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_INF",
+    "format": "mcq",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_READ_INF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text and answer the question.\nEvery account of the flood written in the town says the water rose at dawn. The single account written in the next valley, by a man who was not present, puts it at midnight — and that is the one quoted in most books.\nWhat does the writer imply?",
+    "explanation": "The dash sets the weight of the evidence against the popularity of the version, so the point is about repetition, not about timing. Nothing in the text says accounts written on the spot are unreliable as a class.",
+    "options": [
+      { "label": "Ա", "body": "The most repeated version is the least evidenced.", "isCorrect": true },
+      { "label": "Բ", "body": "The flood came at midnight, as the books say.", "isCorrect": false },
+      { "label": "Գ", "body": "Accounts written on the spot are always unsafe.", "isCorrect": false },
+      { "label": "Դ", "body": "The man in the next valley saw the flood.", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_INF",
+    "format": "mcq",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_READ_INF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text and answer the question.\nThe company's letter thanks the staff for their patience, confirms that the factory will run «at a reduced level» from October, and encloses a leaflet about retraining.\nWhat is the letter most likely announcing?",
+    "explanation": "A leaflet about retraining is sent to people who will need other work, and «at a reduced level» is the phrase that says how many will not be needed. The reader has to read the enclosure as evidence, not as a courtesy.",
+    "options": [
+      { "label": "Ա", "body": "A rise in pay for the remaining staff.", "isCorrect": false },
+      { "label": "Բ", "body": "Job losses at the factory.", "isCorrect": true },
+      { "label": "Գ", "body": "The opening of a second factory.", "isCorrect": false },
+      { "label": "Դ", "body": "A change in the working hours only.", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_INF",
+    "format": "mcq",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_READ_INF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text and answer the question.\nTwo candidates gave word for word the same answer. One of them had sat in the room during the earlier session; the other had not. The examiners changed the question for the afternoon.\nWhat do the examiners appear to have concluded?",
+    "explanation": "Changing the question protects the afternoon, which only makes sense if the wording was thought to have travelled out of the morning session. That one candidate had not been in the room is what rules out a shared source of preparation.",
+    "options": [
+      { "label": "Ա", "body": "The wording had travelled out of the morning.", "isCorrect": true },
+      { "label": "Բ", "body": "Both candidates had prepared the same book.", "isCorrect": false },
+      { "label": "Գ", "body": "The afternoon candidates were the stronger.", "isCorrect": false },
+      { "label": "Դ", "body": "The first candidate had answered wrongly.", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_INF",
+    "format": "mcq",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_READ_INF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text and answer the question.\nThe timetable fixed to the bus stop shows six departures. The sheet taped underneath it, written in a different hand, shows four — and it is the taped sheet that the waiting passengers photograph.\nWhat can be worked out from the text?",
+    "explanation": "The passengers trust the handwritten sheet over the fixed one, and they are the people who watch the stop every day. Their choice is evidence about which sheet still matches the buses.",
+    "options": [
+      { "label": "Ա", "body": "The passengers cannot read the timetable.", "isCorrect": false },
+      { "label": "Բ", "body": "Six buses run but two are usually full.", "isCorrect": false },
+      { "label": "Գ", "body": "The taped sheet was put up by the company.", "isCorrect": false },
+      { "label": "Դ", "body": "The official timetable is out of date.", "isCorrect": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_INF",
+    "format": "mcq",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_READ_INF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text and answer the question.\nThe file holds letters from the architect for every year from 1931 to 1936, and then nothing until a note from his widow in 1939 asking for his drawings to be returned.\nWhat does the gap in the file most likely reflect?",
+    "explanation": "The word «widow» dates the loss to somewhere inside the gap and explains why the letters stop. Saying only that the letters stopped restates the gap without accounting for it.",
+    "options": [
+      { "label": "Ա", "body": "The architect grew too busy to write.", "isCorrect": false },
+      { "label": "Բ", "body": "Something happened to the architect after 1936.", "isCorrect": true },
+      { "label": "Գ", "body": "The drawings went back to the widow in 1939.", "isCorrect": false },
+      { "label": "Դ", "body": "The file was reorganised in the late 1930s.", "isCorrect": false }
+    ]
+  }
+]

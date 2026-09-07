@@ -1,0 +1,96 @@
+[
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_CLOZE",
+    "format": "short_answer",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_USAGE_CLOZE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with ONE linking word: The library shuts at six from Monday to Friday. ___, at weekends it stays open until eight.",
+    "explanation": "The second sentence sets a different arrangement against the first, which calls for a contrast linker.",
+    "acceptedAnswers": [
+      { "value": "However", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_CLOZE",
+    "format": "short_answer",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_USAGE_CLOZE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with ONE linking word: The pass was blocked by snow. ___, we had to turn back.",
+    "explanation": "The second sentence gives the result of the first, so a consequence linker is needed.",
+    "acceptedAnswers": [
+      { "value": "Therefore", "matchMode": "normalized", "isPrimary": true },
+      { "value": "So", "matchMode": "normalized", "note": "less formal but correct here" },
+      { "value": "Consequently", "matchMode": "normalized", "note": "equivalent" }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_CLOZE",
+    "format": "short_answer",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_USAGE_CLOZE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with ONE linking word: Bees do not see red as we do. ___, they are drawn to blue and yellow flowers.",
+    "explanation": "The second sentence replaces what the first denied, which is the work of «instead».",
+    "acceptedAnswers": [
+      { "value": "Instead", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_CLOZE",
+    "format": "short_answer",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_USAGE_CLOZE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with ONE word: The bridge closed for repairs in March and reopened three months ___, in June.",
+    "explanation": "The gap counts forward from a past point already named, which English marks with «later»; «ago» counts back from now.",
+    "acceptedAnswers": [
+      { "value": "later", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_CLOZE",
+    "format": "short_answer",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_USAGE_CLOZE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with ONE word: The museum opened its doors in 1921. ___ then it has never closed for more than a week.",
+    "explanation": "«Since then» with the present perfect measures a stretch of time reaching the present.",
+    "acceptedAnswers": [
+      { "value": "Since", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_CLOZE",
+    "format": "short_answer",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_USAGE_CLOZE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with ONE linking word: He had neither a ticket nor any identification. ___, the guard let him through.",
+    "explanation": "The second sentence reports what happened in spite of the first, so the linker must concede rather than conclude. A consequence linker would say the guard turned him away.",
+    "acceptedAnswers": [
+      { "value": "Nevertheless", "matchMode": "normalized", "isPrimary": true },
+      { "value": "However", "matchMode": "normalized", "note": "equally acceptable in this position" },
+      { "value": "Nonetheless", "matchMode": "normalized", "note": "equivalent" }
+    ]
+  }
+]

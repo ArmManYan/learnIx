@@ -1,0 +1,326 @@
+[
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_MAIN",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_READ_MAIN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text and answer the question.\nLake Sevan lies about 1,900 metres above sea level and is the largest lake in the Caucasus. Twenty-eight small rivers run into it, but only one river, the Hrazdan, flows out. In the middle of the last century its level fell sharply when water was taken for irrigation and for power.\nWhat does the text say about the rivers of the lake?",
+    "explanation": "The text gives the count of rivers running in and names the single river running out.",
+    "options": [
+      { "label": "Ա", "body": "Twenty-eight rivers run in and one runs out.", "isCorrect": true },
+      { "label": "Բ", "body": "One river runs in and twenty-eight run out.", "isCorrect": false },
+      { "label": "Գ", "body": "Twenty-eight rivers run out and none run in.", "isCorrect": false },
+      { "label": "Դ", "body": "The Hrazdan is the only river running in.", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_MAIN",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_READ_MAIN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text and answer the question.\nThe Matenadaran in Yerevan holds more than seventeen thousand manuscripts and many thousands of fragments. It opened as a public institute in 1959, although the collection itself is far older: much of it was gathered at Etchmiadzin over several centuries and brought to the capital in the 1920s.\nIn which year did the Matenadaran open as a public institute?",
+    "explanation": "The 1920s is when the collection was moved; the institute itself opened later, in the year the text names.",
+    "options": [
+      { "label": "Ա", "body": "In the 1920s", "isCorrect": false },
+      { "label": "Բ", "body": "In 1929", "isCorrect": false },
+      { "label": "Գ", "body": "In 1995", "isCorrect": false },
+      { "label": "Դ", "body": "In 1959", "isCorrect": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_MAIN",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_READ_MAIN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the notice and answer the question.\nThe pool is open from 7 a.m. to 9 p.m. from Monday to Friday, and from 9 a.m. to 6 p.m. at weekends. Children under eight must be accompanied by an adult. Swimming lessons are held on Tuesday and Thursday evenings, when lane three is reserved for them.\nWhat does the notice say about children under eight?",
+    "explanation": "The notice sets a condition on their swimming rather than forbidding it or limiting it to certain days.",
+    "options": [
+      { "label": "Ա", "body": "They are not allowed in the pool.", "isCorrect": false },
+      { "label": "Բ", "body": "Somebody older must come with them.", "isCorrect": true },
+      { "label": "Գ", "body": "They may swim at weekends only.", "isCorrect": false },
+      { "label": "Դ", "body": "They have to swim in lane three.", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_MAIN",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_READ_MAIN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text and answer the question.\nThe apricot is so closely tied to Armenia that its Latin name, Prunus armeniaca, records the link. The tree itself, however, came from China, and it reached the Mediterranean through Armenia. That is how the Romans first met it, and how it received the name it still carries.\nWhere did the apricot tree originally come from?",
+    "explanation": "The Latin name records the route, not the origin; the text states the origin in the second sentence.",
+    "options": [
+      { "label": "Ա", "body": "Armenia", "isCorrect": false },
+      { "label": "Բ", "body": "Rome", "isCorrect": false },
+      { "label": "Գ", "body": "China", "isCorrect": true },
+      { "label": "Դ", "body": "The Mediterranean", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_MAIN",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_READ_MAIN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text and answer the question.\nBicycle hire in the city centre began three years ago with two hundred bicycles at ten stands. There are now eight hundred bicycles and forty stands. The first thirty minutes of any ride cost nothing; after that, riders are charged by the hour.\nWhat does a rider pay for the first half hour?",
+    "explanation": "The text says the opening thirty minutes carry no charge, and that charging begins only afterwards.",
+    "options": [
+      { "label": "Ա", "body": "It is free of charge", "isCorrect": true },
+      { "label": "Բ", "body": "One hour's charge", "isCorrect": false },
+      { "label": "Գ", "body": "Half of an hour's charge", "isCorrect": false },
+      { "label": "Դ", "body": "It depends on the stand", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_MAIN",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_READ_MAIN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text and answer the question.\nMount Aragats has four peaks set around an old crater. The northern peak, at 4,090 metres, is the highest point in modern Armenia. The southern peak is the lowest of the four and asks least of a walker, which is why most people who climb the mountain go there.\nWhy do most walkers choose the southern peak?",
+    "explanation": "The text gives one reason for the choice: of the four peaks, that one demands the least of a walker.",
+    "options": [
+      { "label": "Ա", "body": "It is the highest of the four.", "isCorrect": false },
+      { "label": "Բ", "body": "It has the crater at its top.", "isCorrect": false },
+      { "label": "Գ", "body": "It lies nearest the main road.", "isCorrect": false },
+      { "label": "Դ", "body": "It makes the smallest demands.", "isCorrect": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_MAIN",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_READ_MAIN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text and answer the question.\nFor centuries the villages of Syunik kept their own arrangements for sharing water. Each household took the stream for a fixed number of hours, and the order of turns was written down and handed on from one generation to the next. Quarrels were settled by elders rather than by courts, and the written order was what the elders consulted.\nWhat is the main point of the text?",
+    "explanation": "Every sentence describes the same thing: a local, written rota that governed both use and disputes.",
+    "options": [
+      { "label": "Ա", "body": "Water was shared by a recorded local rota.", "isCorrect": true },
+      { "label": "Բ", "body": "Courts in Syunik settled water quarrels.", "isCorrect": false },
+      { "label": "Գ", "body": "Villages in Syunik often ran short of water.", "isCorrect": false },
+      { "label": "Դ", "body": "The elders of Syunik owned the streams.", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_MAIN",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_READ_MAIN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text and answer the question.\nPrinting in Armenian began late and travelled widely. The first Armenian book was printed in Venice in 1512, and presses followed in Constantinople, Lviv, Amsterdam, Isfahan and Madras long before one opened inside Armenia itself.\nWhich statement best sums up the text?",
+    "explanation": "The list of cities is the point: every early press named lies outside the country.",
+    "options": [
+      { "label": "Ա", "body": "Armenian printing began at home and spread abroad.", "isCorrect": false },
+      { "label": "Բ", "body": "Armenian printing ran abroad first and at home later.", "isCorrect": true },
+      { "label": "Գ", "body": "The first book in Armenian was printed in Madras.", "isCorrect": false },
+      { "label": "Դ", "body": "Printing in Armenian began in Constantinople in 1512.", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_MAIN",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_READ_MAIN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text and answer the question.\nStorks come back to the same nest year after year, often to the same chimney or pole. A nest that has been in use for many seasons can weigh several hundred kilograms, and villages sometimes build a platform beneath it so that the weight does not bring the roof down.\nWhy do some villages build a platform?",
+    "explanation": "The final clause states the purpose: the accumulated weight would otherwise damage what the nest sits on.",
+    "options": [
+      { "label": "Ա", "body": "To attract more storks to the village.", "isCorrect": false },
+      { "label": "Բ", "body": "To move the nest off the chimney.", "isCorrect": false },
+      { "label": "Գ", "body": "To weigh the nest at each season.", "isCorrect": false },
+      { "label": "Դ", "body": "To stop the nest damaging the roof.", "isCorrect": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_MAIN",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_READ_MAIN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text and answer the question.\nThe duduk is made from apricot wood, and the choice is not a decorative one. Lighter woods give a thinner sound and dry out quickly; apricot is dense enough to hold its shape in a warm hall and to give the instrument the low, breathy tone that players are after.\nAccording to the text, apricot wood is chosen because…",
+    "explanation": "Two properties are named together — stability in a warm hall and the tone produced — and both belong to the same option.",
+    "options": [
+      { "label": "Ա", "body": "it is the easiest wood to carve by hand.", "isCorrect": false },
+      { "label": "Բ", "body": "it is the cheapest wood in the region.", "isCorrect": false },
+      { "label": "Գ", "body": "it stays firm and gives the right tone.", "isCorrect": true },
+      { "label": "Դ", "body": "it dries out faster than other woods do.", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_MAIN",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_READ_MAIN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text and answer the question.\nEvery autumn thousands of birds cross the Ararat plain on their way south. Most stop for only a night or two at the fish ponds near Armash, yet the ponds matter out of all proportion to their size: for several species this is the last open water before a long crossing.\nWhy do the ponds at Armash matter so much?",
+    "explanation": "The colon introduces the reason: their value comes from their position on the route, not from their size.",
+    "options": [
+      { "label": "Ա", "body": "They are the largest ponds in the region.", "isCorrect": false },
+      { "label": "Բ", "body": "Birds build their nests there in autumn.", "isCorrect": false },
+      { "label": "Գ", "body": "They sit at a critical point on the journey.", "isCorrect": true },
+      { "label": "Դ", "body": "Thousands of birds stay there all year.", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_MAIN",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_READ_MAIN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text and answer the question.\nA guidebook is not a neutral thing. It decides what a visitor sees by deciding what is worth a page, and the places it leaves out are quietly emptied of visitors. A town with a good entry can fill its hotels; a town with none may watch the same coaches drive past it for years.\nWhat is the writer's main point?",
+    "explanation": "Both halves of the last sentence turn on the same claim: the book, not the town, decides where people stop.",
+    "options": [
+      { "label": "Ա", "body": "Guidebooks describe towns accurately.", "isCorrect": false },
+      { "label": "Բ", "body": "Guidebooks decide where people stop.", "isCorrect": true },
+      { "label": "Գ", "body": "Coaches ought to stop in more towns.", "isCorrect": false },
+      { "label": "Դ", "body": "Hotels depend on the number of coaches.", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_MAIN",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_READ_MAIN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text and answer the question.\nTuff, the volcanic stone that gives Armenian towns their pink and orange walls, is soft when it is first quarried and grows harder in the air. That is why it can be sawn into blocks where it lies rather than shaped with hammers, and why so much was built so quickly in the post-war years.\nWhich property of tuff does the text emphasise?",
+    "explanation": "The sentence beginning «that is why» explains both facts by one property: the stone changes hardness after quarrying.",
+    "options": [
+      { "label": "Ա", "body": "Its colour changes in the open air.", "isCorrect": false },
+      { "label": "Բ", "body": "It has to be shaped with heavy hammers.", "isCorrect": false },
+      { "label": "Գ", "body": "It is quarried in one region only.", "isCorrect": false },
+      { "label": "Դ", "body": "It is soft at the start and hardens later.", "isCorrect": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_MAIN",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_READ_MAIN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text and answer the question.\nChess has been a school subject in Armenia since 2011. The lessons are compulsory for pupils in their second, third and fourth years, and the stated aim is not to produce champions but to give children practice in thinking several steps ahead.\nWhat does the text give as the purpose of the lessons?",
+    "explanation": "The text names an aim and explicitly rejects another one, so the option repeating the rejected aim is wrong.",
+    "options": [
+      { "label": "Ա", "body": "Training the champions of the future.", "isCorrect": false },
+      { "label": "Բ", "body": "Filling gaps in the school timetable.", "isCorrect": false },
+      { "label": "Գ", "body": "Teaching pupils to think about later moves.", "isCorrect": true },
+      { "label": "Դ", "body": "Preparing pupils for national competitions.", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_MAIN",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_READ_MAIN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text and answer the question.\nThe old tram network closed in 2004 and the rails were lifted within a year. Proposals to bring the trams back appear regularly, but laying track again along streets that have since been rebuilt would cost far more than it would have cost at the time.\nWhy would bringing the trams back be expensive now?",
+    "explanation": "The text names one cause of the higher cost, and it is what happened to the streets after the rails were lifted.",
+    "options": [
+      { "label": "Ա", "body": "The roads were remade in the meantime.", "isCorrect": true },
+      { "label": "Բ", "body": "The old trams were sold abroad long ago.", "isCorrect": false },
+      { "label": "Գ", "body": "Trams cost more to run than buses do.", "isCorrect": false },
+      { "label": "Դ", "body": "The network closed as long ago as 2004.", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_MAIN",
+    "format": "mcq",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_READ_MAIN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text and answer the question.\nBetween 1920 and 1930 the population of Yerevan roughly trebled, and the city that had to house it was designed almost from nothing. Tamanyan's plan set a ring road around a compact centre and kept the slopes above for green space. Much of the plan was carried out; the green ring, which depended on land nobody had built on yet, largely was not.\nWhich statement best expresses the main idea?",
+    "explanation": "The semicolon divides the plan into what was built and what was not, and the relative clause explains why the second part failed. An option saying the whole plan failed, or that the ring road failed, reverses that division.",
+    "options": [
+      { "label": "Ա", "body": "The plan was abandoned soon after it was drawn up.", "isCorrect": false },
+      { "label": "Բ", "body": "Most of the plan was built, but not the part needing free land.", "isCorrect": true },
+      { "label": "Գ", "body": "The city grew because the plan drew new residents in.", "isCorrect": false },
+      { "label": "Դ", "body": "The green ring was built and the ring road was not.", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_MAIN",
+    "format": "mcq",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_READ_MAIN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text and answer the question.\nTwo accounts of the siege survive. The first, written by a churchman fifty years afterwards, gives the defenders a speech before the walls fall. The second, a tax register drawn up the following spring, lists which houses stood empty. Neither was made to tell us what happened, and the second tells us more.\nWhat point is the writer making?",
+    "explanation": "The register was written for administration, not for posterity, and the writer prefers it precisely for that reason. The option praising the churchman reverses the final clause.",
+    "options": [
+      { "label": "Ա", "body": "The churchman's account is the more reliable one.", "isCorrect": false },
+      { "label": "Բ", "body": "Tax registers were commoner than chronicles then.", "isCorrect": false },
+      { "label": "Գ", "body": "Speeches before battles were rarely written down.", "isCorrect": false },
+      { "label": "Դ", "body": "A record kept for another purpose can be better evidence.", "isCorrect": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_MAIN",
+    "format": "mcq",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_READ_MAIN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text and answer the question.\nRural schools in the region lose pupils every year, but they do not close at the moment the numbers fall. A school with eleven pupils still keeps its heating, its roof and its two teachers, and the cost for each pupil climbs steeply. The decision that is finally taken on grounds of cost was made unavoidable years earlier by demography.\nWhich sentence best states the writer's argument?",
+    "explanation": "The last sentence separates the reason a closure is announced from the reason it became inevitable, and puts the second one earlier in time. Treating cost as the true cause is the reading the sentence is written to refuse.",
+    "options": [
+      { "label": "Ա", "body": "Rural schools close because their buildings are old.", "isCorrect": false },
+      { "label": "Բ", "body": "The cost for each pupil is the true cause of closure.", "isCorrect": false },
+      { "label": "Գ", "body": "Population change settles closures before cost is cited.", "isCorrect": true },
+      { "label": "Դ", "body": "A school with eleven pupils ought to be kept open.", "isCorrect": false }
+    ]
+  }
+]

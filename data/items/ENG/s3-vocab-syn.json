@@ -1,0 +1,222 @@
+[
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_SYN",
+    "format": "extended",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 3 (Questions 71-80), Matching & True/False/Not Stated Claims; taxonomy ENG_VOCAB_SYN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text, then match each word below with the meaning it carries here.\nThe path was steep and the guide advised us to proceed slowly. Some of the group were reluctant to go on at all, and after twenty minutes we halted at a flat rock to rest.",
+    "explanation": "Both words are settled by what happens around them: the guide is telling the group to keep going, and the others are holding back.",
+    "parts": [
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "In the text, «proceed» is closest in meaning to:",
+        "options": [
+          { "label": "Ա", "body": "continue", "isCorrect": true },
+          { "label": "Բ", "body": "return", "isCorrect": false },
+          { "label": "Գ", "body": "hurry", "isCorrect": false },
+          { "label": "Դ", "body": "rest", "isCorrect": false }
+        ]
+      },
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "In the text, «reluctant» is closest in meaning to:",
+        "options": [
+          { "label": "Ա", "body": "eager", "isCorrect": false },
+          { "label": "Բ", "body": "unwilling", "isCorrect": true },
+          { "label": "Գ", "body": "exhausted", "isCorrect": false },
+          { "label": "Դ", "body": "prepared", "isCorrect": false }
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_SYN",
+    "format": "extended",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 3 (Questions 71-80), Matching & True/False/Not Stated Claims; taxonomy ENG_VOCAB_SYN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text, then match each word below with the meaning it carries here.\nThe committee's decision was unanimous, though the discussion beforehand had been fierce. The chairman later conceded that he had misjudged the mood of the room.",
+    "explanation": "«Though» sets the vote against the argument that preceded it, and «conceded» reports an admission rather than a claim.",
+    "parts": [
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "In the text, «unanimous» is closest in meaning to:",
+        "options": [
+          { "label": "Ա", "body": "divided down the middle", "isCorrect": false },
+          { "label": "Բ", "body": "reached unexpectedly", "isCorrect": false },
+          { "label": "Գ", "body": "put off to another day", "isCorrect": false },
+          { "label": "Դ", "body": "agreed by everyone", "isCorrect": true }
+        ]
+      },
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "In the text, «conceded» is closest in meaning to:",
+        "options": [
+          { "label": "Ա", "body": "denied", "isCorrect": false },
+          { "label": "Բ", "body": "admitted", "isCorrect": true },
+          { "label": "Գ", "body": "repeated", "isCorrect": false },
+          { "label": "Դ", "body": "predicted", "isCorrect": false }
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_SYN",
+    "format": "extended",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 3 (Questions 71-80), Matching & True/False/Not Stated Claims; taxonomy ENG_VOCAB_SYN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text, then match each word below with the meaning it carries here.\nRainfall in the valley is erratic: two dry summers may be followed by a year of floods. Farmers there have long relied on wells rather than on the river, which is abundant one month and empty the next.",
+    "explanation": "The colon and the contrast with «empty» each define the word that precedes them.",
+    "parts": [
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "In the text, «erratic» is closest in meaning to:",
+        "options": [
+          { "label": "Ա", "body": "steady", "isCorrect": false },
+          { "label": "Բ", "body": "heavy", "isCorrect": false },
+          { "label": "Գ", "body": "unpredictable", "isCorrect": true },
+          { "label": "Դ", "body": "seasonal", "isCorrect": false }
+        ]
+      },
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "In the text, «abundant» is closest in meaning to:",
+        "options": [
+          { "label": "Ա", "body": "plentiful", "isCorrect": true },
+          { "label": "Բ", "body": "shallow", "isCorrect": false },
+          { "label": "Գ", "body": "frozen", "isCorrect": false },
+          { "label": "Դ", "body": "polluted", "isCorrect": false }
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_SYN",
+    "format": "extended",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 3 (Questions 71-80), Matching & True/False/Not Stated Claims; taxonomy ENG_VOCAB_SYN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text, then match each word below with the meaning it carries here.\nThe manuscript is fragile and is put on show only twice a year. Its colours remain vivid after eight centuries, which the curators put down to the darkness of the store room.",
+    "explanation": "The rarity of the display explains the first word, and the surprise at eight centuries explains the second.",
+    "parts": [
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "In the text, «fragile» is closest in meaning to:",
+        "options": [
+          { "label": "Ա", "body": "easily damaged", "isCorrect": true },
+          { "label": "Բ", "body": "worth a fortune", "isCorrect": false },
+          { "label": "Գ", "body": "difficult to read", "isCorrect": false },
+          { "label": "Դ", "body": "recently discovered", "isCorrect": false }
+        ]
+      },
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "In the text, «vivid» is closest in meaning to:",
+        "options": [
+          { "label": "Ա", "body": "faded", "isCorrect": false },
+          { "label": "Բ", "body": "unusual", "isCorrect": false },
+          { "label": "Գ", "body": "costly", "isCorrect": false },
+          { "label": "Դ", "body": "bright", "isCorrect": true }
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_SYN",
+    "format": "extended",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 3 (Questions 71-80), Matching & True/False/Not Stated Claims; taxonomy ENG_VOCAB_SYN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text, then match each word below with the meaning it carries here.\nThe minister's statement was brief but its implications were considerable. Officials spent the following week trying to qualify it, and by Friday three departments had issued notes of their own.",
+    "explanation": "Both words have a commoner sense that does not fit here, and the sentence around each one is what rules that sense out.",
+    "parts": [
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "In the text, «implications» is closest in meaning to:",
+        "explanation": "«Brief but …» contrasts the length of the statement with what follows from it, so the word names the consequences rather than anything the statement said outright.",
+        "options": [
+          { "label": "Ա", "body": "denials", "isCorrect": false },
+          { "label": "Բ", "body": "corrections", "isCorrect": false },
+          { "label": "Գ", "body": "consequences", "isCorrect": true },
+          { "label": "Դ", "body": "instructions", "isCorrect": false }
+        ]
+      },
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "In the text, «qualify» is closest in meaning to:",
+        "explanation": "The everyday sense «be good enough for» cannot take «it» as an object here. Officials working on a statement for a week are adding conditions that narrow what it claims.",
+        "options": [
+          { "label": "Ա", "body": "limit the force of", "isCorrect": true },
+          { "label": "Բ", "body": "translate exactly", "isCorrect": false },
+          { "label": "Գ", "body": "repeat word for word", "isCorrect": false },
+          { "label": "Դ", "body": "withdraw entirely", "isCorrect": false }
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_SYN",
+    "format": "extended",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 3 (Questions 71-80), Matching & True/False/Not Stated Claims; taxonomy ENG_VOCAB_SYN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text, then match each word below with the meaning it carries here.\nEarly accounts of the eruption are inconsistent, and the fullest of them was compiled a century afterwards from letters that no longer survive. Historians treat it with caution without dismissing it altogether.",
+    "explanation": "The first word describes a relation between several accounts; the second describes how one of them was made, and the phrase «from letters» is the clue.",
+    "parts": [
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "In the text, «inconsistent» is closest in meaning to:",
+        "explanation": "The word applies to accounts in the plural, so it describes how they stand to one another rather than how any one of them was written.",
+        "options": [
+          { "label": "Ա", "body": "written in haste", "isCorrect": false },
+          { "label": "Բ", "body": "hard to find", "isCorrect": false },
+          { "label": "Գ", "body": "short and plain", "isCorrect": false },
+          { "label": "Դ", "body": "in disagreement", "isCorrect": true }
+        ]
+      },
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "In the text, «compiled» is closest in meaning to:",
+        "explanation": "«From letters» names the material the account was built out of, so the verb describes gathering existing sources into one work, not making something up or turning it into another language.",
+        "options": [
+          { "label": "Ա", "body": "invented", "isCorrect": false },
+          { "label": "Բ", "body": "assembled", "isCorrect": true },
+          { "label": "Գ", "body": "translated", "isCorrect": false },
+          { "label": "Դ", "body": "corrected", "isCorrect": false }
+        ]
+      }
+    ]
+  }
+]

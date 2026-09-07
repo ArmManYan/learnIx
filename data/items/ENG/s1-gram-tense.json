@@ -1,0 +1,272 @@
+[
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_TENSE",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_TENSE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: Every morning Anahit ___ the bus to school.",
+    "explanation": "A repeated daily action takes the present simple, and the third-person singular adds -s.",
+    "options": [
+      { "label": "Ա", "body": "take", "isCorrect": false },
+      { "label": "Բ", "body": "takes", "isCorrect": true },
+      { "label": "Գ", "body": "is taking", "isCorrect": false },
+      { "label": "Դ", "body": "has taken", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_TENSE",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_TENSE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: We ___ our grandparents in Gyumri last summer.",
+    "explanation": "A finished time expression fixes the action in the past, so the past simple is required.",
+    "options": [
+      { "label": "Ա", "body": "visit", "isCorrect": false },
+      { "label": "Բ", "body": "have visited", "isCorrect": false },
+      { "label": "Գ", "body": "visited", "isCorrect": true },
+      { "label": "Դ", "body": "were visiting", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_TENSE",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_TENSE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: Be quiet, please — the baby ___ upstairs.",
+    "explanation": "The action is going on at the moment of speaking, which is the present continuous.",
+    "options": [
+      { "label": "Ա", "body": "is sleeping", "isCorrect": true },
+      { "label": "Բ", "body": "sleeps", "isCorrect": false },
+      { "label": "Գ", "body": "slept", "isCorrect": false },
+      { "label": "Դ", "body": "has slept", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_TENSE",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_TENSE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: Look at the window! Somebody ___ broken it.",
+    "explanation": "The subject «somebody» is singular, so the present perfect auxiliary is «has».",
+    "options": [
+      { "label": "Ա", "body": "have", "isCorrect": false },
+      { "label": "Բ", "body": "is", "isCorrect": false },
+      { "label": "Գ", "body": "was", "isCorrect": false },
+      { "label": "Դ", "body": "has", "isCorrect": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_TENSE",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_TENSE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: Don't worry — I'm sure you ___ the exam next week.",
+    "explanation": "A prediction about a future event uses «will» with the bare infinitive.",
+    "options": [
+      { "label": "Ա", "body": "pass", "isCorrect": false },
+      { "label": "Բ", "body": "passed", "isCorrect": false },
+      { "label": "Գ", "body": "will pass", "isCorrect": true },
+      { "label": "Դ", "body": "are passing", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_TENSE",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_TENSE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: The news from the mountain villages ___ worrying.",
+    "explanation": "«News» ends in -s but is an uncountable singular noun, so it takes a singular verb.",
+    "options": [
+      { "label": "Ա", "body": "are", "isCorrect": false },
+      { "label": "Բ", "body": "is", "isCorrect": true },
+      { "label": "Գ", "body": "were", "isCorrect": false },
+      { "label": "Դ", "body": "have been", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_TENSE",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_TENSE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: By the time we reached the platform, the train ___.",
+    "explanation": "Of two past events, the earlier one takes the past perfect.",
+    "options": [
+      { "label": "Ա", "body": "already left", "isCorrect": false },
+      { "label": "Բ", "body": "has already left", "isCorrect": false },
+      { "label": "Գ", "body": "had already left", "isCorrect": true },
+      { "label": "Դ", "body": "was already leaving", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_TENSE",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_TENSE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: Aram ___ in Yerevan since 2019, and he is still there.",
+    "explanation": "«Since» with a period reaching the present calls for the present perfect, not the past simple.",
+    "options": [
+      { "label": "Ա", "body": "has lived", "isCorrect": true },
+      { "label": "Բ", "body": "lives", "isCorrect": false },
+      { "label": "Գ", "body": "lived", "isCorrect": false },
+      { "label": "Դ", "body": "is living", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_TENSE",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_TENSE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: We will begin the meeting as soon as the director ___.",
+    "explanation": "After «as soon as» a future meaning is carried by the present simple; the future marker is not repeated.",
+    "options": [
+      { "label": "Ա", "body": "will arrive", "isCorrect": false },
+      { "label": "Բ", "body": "would arrive", "isCorrect": false },
+      { "label": "Գ", "body": "arrives", "isCorrect": true },
+      { "label": "Դ", "body": "is going to arrive", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_TENSE",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_TENSE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: While I ___ dinner, the lights suddenly went out.",
+    "explanation": "The longer background action takes the past continuous; the short event interrupting it takes the past simple.",
+    "options": [
+      { "label": "Ա", "body": "cooked", "isCorrect": false },
+      { "label": "Բ", "body": "was cooking", "isCorrect": true },
+      { "label": "Գ", "body": "have cooked", "isCorrect": false },
+      { "label": "Դ", "body": "had cooked", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_TENSE",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_TENSE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: Neither the teacher nor the pupils ___ ready for the trip.",
+    "explanation": "With «neither … nor» the verb agrees with the nearer subject, and «pupils» is plural.",
+    "options": [
+      { "label": "Ա", "body": "was", "isCorrect": false },
+      { "label": "Բ", "body": "is", "isCorrect": false },
+      { "label": "Գ", "body": "has been", "isCorrect": false },
+      { "label": "Դ", "body": "were", "isCorrect": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_TENSE",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_TENSE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: She ___ that essay for three hours and it is still not ready.",
+    "explanation": "An activity that began earlier and is still going on takes the present perfect continuous.",
+    "options": [
+      { "label": "Ա", "body": "writes", "isCorrect": false },
+      { "label": "Բ", "body": "wrote", "isCorrect": false },
+      { "label": "Գ", "body": "has been writing", "isCorrect": true },
+      { "label": "Դ", "body": "is writing", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_TENSE",
+    "format": "mcq",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_TENSE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: By next June, Narek ___ at this school for seven years.",
+    "explanation": "The sentence looks forward to a point in the future and counts a period completed by then, which is the future perfect. «Will study» names a single future act and «has studied» counts up to now, not to next June.",
+    "options": [
+      { "label": "Ա", "body": "will study", "isCorrect": false },
+      { "label": "Բ", "body": "will have studied", "isCorrect": true },
+      { "label": "Գ", "body": "will be studying", "isCorrect": false },
+      { "label": "Դ", "body": "has studied", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_TENSE",
+    "format": "mcq",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_TENSE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: Hardly ___ the door when the telephone began to ring.",
+    "explanation": "«Hardly» at the front of a clause forces inversion of the auxiliary and the subject, and the pattern is «hardly … had … when», with the earlier action in the past perfect.",
+    "options": [
+      { "label": "Ա", "body": "I had closed", "isCorrect": false },
+      { "label": "Բ", "body": "did I close", "isCorrect": false },
+      { "label": "Գ", "body": "had I closed", "isCorrect": true },
+      { "label": "Դ", "body": "I was closing", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_TENSE",
+    "format": "mcq",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_TENSE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: The collection of rare coins that my grandfather left us ___ now kept in the museum.",
+    "explanation": "The subject is «collection», which is singular; «coins» and «us» sit inside modifiers and do not govern the verb.",
+    "options": [
+      { "label": "Ա", "body": "are", "isCorrect": false },
+      { "label": "Բ", "body": "were", "isCorrect": false },
+      { "label": "Գ", "body": "have been", "isCorrect": false },
+      { "label": "Դ", "body": "is", "isCorrect": true }
+    ]
+  }
+]

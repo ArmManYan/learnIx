@@ -1,0 +1,164 @@
+[
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_DIR",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_DIR",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Choose the correct reported form: «I am tired», said Ani. → Ani said that she ___ tired.",
+    "explanation": "A reporting verb in the past shifts the present simple back one step to the past simple.",
+    "options": [
+      { "label": "Ա", "body": "is", "isCorrect": false },
+      { "label": "Բ", "body": "has been", "isCorrect": false },
+      { "label": "Գ", "body": "was", "isCorrect": true },
+      { "label": "Դ", "body": "were", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_DIR",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_DIR",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Choose the correct reported form: «We live in Vanadzor», they said. → They said that they ___ in Vanadzor.",
+    "explanation": "The present simple in the original becomes the past simple after a past reporting verb.",
+    "options": [
+      { "label": "Ա", "body": "lived", "isCorrect": true },
+      { "label": "Բ", "body": "live", "isCorrect": false },
+      { "label": "Գ", "body": "are living", "isCorrect": false },
+      { "label": "Դ", "body": "have lived", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_DIR",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_DIR",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Choose the correct reported form: «Don't touch the wire», the teacher said. → The teacher told us ___ the wire.",
+    "explanation": "A negative command is reported with «not» before the infinitive with «to».",
+    "options": [
+      { "label": "Ա", "body": "don't touch", "isCorrect": false },
+      { "label": "Բ", "body": "not to touch", "isCorrect": true },
+      { "label": "Գ", "body": "to not touch", "isCorrect": false },
+      { "label": "Դ", "body": "not touching", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_DIR",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_DIR",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Choose the correct reported form: «I met him yesterday», Karen said. → Karen said that he ___ him the day before.",
+    "explanation": "The past simple in direct speech shifts back to the past perfect when the report itself is in the past.",
+    "options": [
+      { "label": "Ա", "body": "met", "isCorrect": false },
+      { "label": "Բ", "body": "has met", "isCorrect": false },
+      { "label": "Գ", "body": "was meeting", "isCorrect": false },
+      { "label": "Դ", "body": "had met", "isCorrect": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_DIR",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_DIR",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Choose the correct reported form: «Where do you work?» she asked. → She asked me where ___.",
+    "explanation": "A reported question keeps statement word order and drops the auxiliary «do».",
+    "options": [
+      { "label": "Ա", "body": "I worked", "isCorrect": true },
+      { "label": "Բ", "body": "did I work", "isCorrect": false },
+      { "label": "Գ", "body": "do I work", "isCorrect": false },
+      { "label": "Դ", "body": "I work", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_DIR",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_DIR",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Choose the correct reported form: «Will you help me?» he asked. → He asked whether I ___ him.",
+    "explanation": "«Will» becomes «would» under backshift; the perfect form would report a different, earlier meaning.",
+    "options": [
+      { "label": "Ա", "body": "will help", "isCorrect": false },
+      { "label": "Բ", "body": "helped", "isCorrect": false },
+      { "label": "Գ", "body": "would help", "isCorrect": true },
+      { "label": "Դ", "body": "would have helped", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_DIR",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_DIR",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Choose the correct reported form: On Monday Mher said, «I will call you tomorrow». → Mher said he would call me ___.",
+    "explanation": "Time words shift along with the tense: «tomorrow» in direct speech becomes «the next day» in a past report.",
+    "options": [
+      { "label": "Ա", "body": "tomorrow", "isCorrect": false },
+      { "label": "Բ", "body": "the next day", "isCorrect": true },
+      { "label": "Գ", "body": "yesterday", "isCorrect": false },
+      { "label": "Դ", "body": "that same day", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_DIR",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_DIR",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Choose the correct reported form: «Please open the window», she said. → She asked me ___ the window.",
+    "explanation": "A polite request is reported with «ask» plus the infinitive with «to».",
+    "options": [
+      { "label": "Ա", "body": "to open", "isCorrect": true },
+      { "label": "Բ", "body": "open", "isCorrect": false },
+      { "label": "Գ", "body": "opening", "isCorrect": false },
+      { "label": "Դ", "body": "that I open", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_DIR",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_DIR",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Choose the correct reported form: «Can you swim?» she asked. → She asked me ___.",
+    "explanation": "A yes/no question is reported with «if» or «whether», statement word order, and «can» shifted to «could».",
+    "options": [
+      { "label": "Ա", "body": "if I can swim", "isCorrect": false },
+      { "label": "Բ", "body": "could I swim", "isCorrect": false },
+      { "label": "Գ", "body": "that I could swim", "isCorrect": false },
+      { "label": "Դ", "body": "if I could swim", "isCorrect": true }
+    ]
+  }
+]

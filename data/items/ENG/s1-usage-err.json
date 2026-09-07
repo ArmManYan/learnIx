@@ -1,0 +1,164 @@
+[
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_ERR",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_USAGE_ERR",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "One word in this sentence should be removed. Which one? — She can to speak three languages fluently.",
+    "explanation": "A modal verb is followed by the bare infinitive, so «to» has no place after «can».",
+    "options": [
+      { "label": "Ա", "body": "can", "isCorrect": false },
+      { "label": "Բ", "body": "to", "isCorrect": true },
+      { "label": "Գ", "body": "speak", "isCorrect": false },
+      { "label": "Դ", "body": "three", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_ERR",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_USAGE_ERR",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "One word in this sentence should be removed. Which one? — My brother he works at a bank in Yerevan.",
+    "explanation": "The subject is already «my brother», so the extra pronoun repeats it.",
+    "options": [
+      { "label": "Ա", "body": "brother", "isCorrect": false },
+      { "label": "Բ", "body": "works", "isCorrect": false },
+      { "label": "Գ", "body": "he", "isCorrect": true },
+      { "label": "Դ", "body": "bank", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_ERR",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_USAGE_ERR",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "One word in this sentence should be removed. Which one? — The book that I bought it yesterday is very good.",
+    "explanation": "The relative pronoun «that» is already the object of «bought», so the sentence must not repeat it as a pronoun.",
+    "options": [
+      { "label": "Ա", "body": "that", "isCorrect": false },
+      { "label": "Բ", "body": "book", "isCorrect": false },
+      { "label": "Գ", "body": "very", "isCorrect": false },
+      { "label": "Դ", "body": "it", "isCorrect": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_ERR",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_USAGE_ERR",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "One word in this sentence should be removed. Which one? — Although it was raining, but we went to the lake.",
+    "explanation": "English uses one linking word for one link: «although» already joins the clauses, so the second conjunction is redundant.",
+    "options": [
+      { "label": "Ա", "body": "but", "isCorrect": true },
+      { "label": "Բ", "body": "raining", "isCorrect": false },
+      { "label": "Գ", "body": "went", "isCorrect": false },
+      { "label": "Դ", "body": "lake", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_ERR",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_USAGE_ERR",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "One word in this sentence should be removed. Which one? — He is more taller than his elder brother.",
+    "explanation": "A short adjective forms its comparative with -er, so the comparative marker must not be doubled.",
+    "options": [
+      { "label": "Ա", "body": "taller", "isCorrect": false },
+      { "label": "Բ", "body": "than", "isCorrect": false },
+      { "label": "Գ", "body": "more", "isCorrect": true },
+      { "label": "Դ", "body": "elder", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_ERR",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_USAGE_ERR",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "One word in this sentence should be removed. Which one? — The both girls won a prize in the competition.",
+    "explanation": "«Both» stands before the determiner, so an article cannot precede it.",
+    "options": [
+      { "label": "Ա", "body": "The", "isCorrect": true },
+      { "label": "Բ", "body": "both", "isCorrect": false },
+      { "label": "Գ", "body": "won", "isCorrect": false },
+      { "label": "Դ", "body": "prize", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_ERR",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_USAGE_ERR",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "One word in this sentence should be removed. Which one? — She asked me that where I had left the keys.",
+    "explanation": "A reported question is introduced by the question word alone; «that» belongs only before a reported statement.",
+    "options": [
+      { "label": "Ա", "body": "where", "isCorrect": false },
+      { "label": "Բ", "body": "that", "isCorrect": true },
+      { "label": "Գ", "body": "asked", "isCorrect": false },
+      { "label": "Դ", "body": "keys", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_ERR",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_USAGE_ERR",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "One word in this sentence should be removed. Which one? — Despite of the heavy rain, the match continued.",
+    "explanation": "«Despite» is already a preposition; only «in spite» needs «of» after it.",
+    "options": [
+      { "label": "Ա", "body": "Despite", "isCorrect": false },
+      { "label": "Բ", "body": "heavy", "isCorrect": false },
+      { "label": "Գ", "body": "of", "isCorrect": true },
+      { "label": "Դ", "body": "match", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_ERR",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_USAGE_ERR",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "One word in this sentence should be removed. Which one? — It is depends on the weather whether we go.",
+    "explanation": "«Depends» is itself the finite verb of the clause, so it needs no auxiliary in front of it.",
+    "options": [
+      { "label": "Ա", "body": "depends", "isCorrect": false },
+      { "label": "Բ", "body": "weather", "isCorrect": false },
+      { "label": "Գ", "body": "whether", "isCorrect": false },
+      { "label": "Դ", "body": "is", "isCorrect": true }
+    ]
+  }
+]

@@ -1,0 +1,578 @@
+// LX-2 — Taxonomy, item bank and blueprints.
+// LX-3 — Item authoring and review workflow.
+// LX-5 — The attempt engine (student, attempt, answers, results).
+//
+// IMPORTANT: this file mirrors prisma/migrations/*/migration.sql, which is the
+// source of truth and is hand-authored. Prisma cannot express the partial
+// indexes, CHECK constraints, composite foreign keys or constraint triggers
+// that this schema depends on, so `prisma migrate dev` must never be used to
+// generate a migration here. Use `pnpm db:drift` to detect divergence.
+// See docs/adr/0001-topic-tree-representation.md
+// and docs/adr/0002-item-review-workflow.md.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum ItemFormat {
+  mcq
+  short_answer
+  extended
+
+  @@map("item_format")
+}
+
+enum ItemDifficulty {
+  easy
+  medium
+  hard
+
+  @@map("item_difficulty")
+}
+
+enum ItemStatus {
+  draft
+  in_review
+  approved
+  retired
+
+  @@map("item_status")
+}
+
+enum ItemOrigin {
+  original
+  past_paper
+  official_sample
+  adapted
+  licensed
+
+  @@map("item_origin")
+}
+
+enum ReviewDecision {
+  approved
+  rejected
+
+  @@map("review_decision")
+}
+
+/// The closed set of ways an item can fail review. Each value corresponds to a
+/// numbered check in docs/review-checklist.md; they are an enum rather than free
+/// text because the reason for recording them is to count them.
+enum ItemRejectionReason {
+  multiple_defensible_answers
+  keyed_answer_wrong
+  implausible_distractor
+  cued_by_wording
+  cued_by_option_length
+  difficulty_misrated
+  outside_stated_guide_section
+  stem_ambiguous
+  factual_error
+  language_or_typography
+  duplicate_item
+  other
+
+  @@map("item_rejection_reason")
+}
+
+enum BlueprintStatus {
+  draft
+  active
+  archived
+
+  @@map("blueprint_status")
+}
+
+enum AnswerMatchMode {
+  exact
+  normalized
+  numeric
+
+  @@map("answer_match_mode")
+}
+
+model ContentAuthor {
+  id          String   @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  displayName String   @map("display_name")
+  email       String   @unique
+  isActive    Boolean  @default(true) @map("is_active")
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  items      Item[]
+  blueprints Blueprint[]
+  reviews    ItemReview[]
+
+  @@map("content_author")
+}
+
+model Subject {
+  id        String   @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  code      String   @unique
+  nameHy    String   @map("name_hy")
+  nameEn    String   @map("name_en")
+  sortOrder Int      @default(0) @map("sort_order")
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt DateTime @default(now()) @map("updated_at") @db.Timestamptz(6)
+
+  topics     Topic[]
+  items      Item[]
+  blueprints Blueprint[]
+  attempts   Attempt[]
+
+  @@map("subject")
+}
+
+/// The LX-2 taxonomy: subject -> strand (depth 0) -> topic -> sub-topic.
+/// `path` and `depth` are maintained by a database trigger; never write them.
+model Topic {
+  id        String   @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  subjectId String   @map("subject_id") @db.Uuid
+  parentId  String?  @map("parent_id") @db.Uuid
+  /// The official code from the ATC guide.
+  code      String
+  nameHy    String   @map("name_hy")
+  nameEn    String?  @map("name_en")
+  /// Trigger-maintained. Never write depth or path.
+  depth     Int      @default(0) @db.SmallInt
+  path      String   @default("/")
+  sortOrder Int      @default(0) @map("sort_order")
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt DateTime @default(now()) @map("updated_at") @db.Timestamptz(6)
+
+  subject  Subject @relation(fields: [subjectId], references: [id])
+  parent   Topic?  @relation("TopicTree", fields: [parentId, subjectId], references: [id, subjectId])
+  children Topic[] @relation("TopicTree")
+
+  items          Item[]
+  blueprintRules BlueprintRule[]
+  attemptItems   AttemptItem[]
+  topicScores    AttemptTopicScore[]
+
+  @@unique([subjectId, code])
+  @@unique([id, subjectId])
+  @@index([parentId])
+  @@index([subjectId, path])
+  @@map("topic")
+}
+
+/// One row = one question. An `extended` task is one parent row plus one child
+/// row per claim; each claim keeps its own topic, points and answer key.
+model Item {
+  id           String  @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  publicRef    String  @unique @map("public_ref")
+  subjectId    String  @map("subject_id") @db.Uuid
+  topicId      String  @map("topic_id") @db.Uuid
+  parentItemId String? @map("parent_item_id") @db.Uuid
+  partOrdinal  Int?    @map("part_ordinal") @db.SmallInt
+
+  format      ItemFormat
+  difficulty  ItemDifficulty
+  pointValue  Decimal        @map("point_value") @db.Decimal(6, 2)
+  status      ItemStatus     @default(draft)
+  stem        String
+  explanation String?
+
+  // Provenance. Required at INSERT (LX-3), not at review — it is knowable
+  // before the first keystroke and unrecoverable afterwards.
+  /// The guide section the item was written to.
+  sourceSpec     String     @map("source_spec")
+  authorId       String     @map("author_id") @db.Uuid
+  createdFrom    ItemOrigin @map("created_from")
+  /// The specific paper / page / exercise, where one exists.
+  createdFromRef String?    @map("created_from_ref")
+
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt DateTime @default(now()) @map("updated_at") @db.Timestamptz(6)
+  /// Trigger-maintained by lx_item_status_guard(). Never write these three.
+  submittedAt DateTime? @map("submitted_at") @db.Timestamptz(6)
+  approvedAt  DateTime? @map("approved_at") @db.Timestamptz(6)
+  retiredAt   DateTime? @map("retired_at") @db.Timestamptz(6)
+
+  subject Subject       @relation(fields: [subjectId], references: [id])
+  topic   Topic         @relation(fields: [topicId, subjectId], references: [id, subjectId])
+  author  ContentAuthor @relation(fields: [authorId], references: [id])
+  parent  Item?         @relation("ItemParts", fields: [parentItemId], references: [id], onDelete: Cascade)
+  parts   Item[]        @relation("ItemParts")
+
+  options         ItemOption[]
+  acceptedAnswers ItemAcceptedAnswer[]
+  reviews         ItemReview[]
+  attemptItems    AttemptItem[]
+
+  @@index([topicId])
+  @@index([authorId])
+  @@index([subjectId, status])
+  @@map("item")
+}
+
+/// The answer key for `mcq`. `label` is the option's identity; `sortOrder` is
+/// only its printed position. Correctness is never inferred from either.
+model ItemOption {
+  id        String   @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  itemId    String   @map("item_id") @db.Uuid
+  label     String
+  body      String
+  isCorrect Boolean  @default(false) @map("is_correct")
+  sortOrder Int      @map("sort_order") @db.SmallInt
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  item Item @relation(fields: [itemId], references: [id], onDelete: Cascade)
+
+  @@unique([itemId, label])
+  @@unique([itemId, sortOrder])
+  @@index([itemId])
+  @@map("item_option")
+}
+
+/// One recorded review decision. Immutable once written (trigger), because the
+/// rejection statistics are only worth reading if nobody can tidy them up.
+///
+/// The database refuses a review by the item's own author, a review of an item
+/// that is not at `in_review`, and a review of a part rather than its parent
+/// task. Record the review first, then transition the item.
+model ItemReview {
+  id         String         @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  itemId     String         @map("item_id") @db.Uuid
+  reviewerId String         @map("reviewer_id") @db.Uuid
+  decision   ReviewDecision
+  /// Required on a rejection: the reason code says what kind of wrong, only this
+  /// says what to change.
+  comment    String?
+  /// Empty on an approval; at least one entry on a rejection.
+  reasons    ItemRejectionReason[] @default([])
+  /// The docs/review-checklist.md version the reviewer worked through.
+  checklistVersion String   @map("checklist_version")
+  createdAt        DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  item     Item          @relation(fields: [itemId], references: [id], onDelete: Cascade)
+  reviewer ContentAuthor @relation(fields: [reviewerId], references: [id])
+
+  @@index([itemId, createdAt(sort: Desc)])
+  @@index([reviewerId, createdAt(sort: Desc)])
+  @@map("item_review")
+}
+
+/// The answer key for `short_answer`.
+model ItemAcceptedAnswer {
+  id               String          @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  itemId           String          @map("item_id") @db.Uuid
+  value            String
+  matchMode        AnswerMatchMode @default(normalized) @map("match_mode")
+  numericTolerance Decimal?        @map("numeric_tolerance") @db.Decimal(12, 6)
+  unit             String?
+  isPrimary        Boolean         @default(false) @map("is_primary")
+  note             String?
+  createdAt        DateTime        @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  item Item @relation(fields: [itemId], references: [id], onDelete: Cascade)
+
+  @@unique([itemId, value, matchMode])
+  @@index([itemId])
+  @@map("item_accepted_answer")
+}
+
+/// The specification for a whole paper. Practice tests are generated from a
+/// blueprint; papers are never hand-assembled.
+model Blueprint {
+  id                   String          @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  subjectId            String          @map("subject_id") @db.Uuid
+  code                 String
+  version              Int             @default(1)
+  name                 String
+  status               BlueprintStatus @default(draft)
+  durationMinutes      Int             @map("duration_minutes")
+  totalItemCount       Int             @map("total_item_count")
+  totalPointValue      Decimal         @map("total_point_value") @db.Decimal(7, 2)
+  finalScaleMin        Decimal         @map("final_scale_min") @db.Decimal(5, 2)
+  finalScaleMax        Decimal         @map("final_scale_max") @db.Decimal(5, 2)
+  allowNegativeMarking Boolean         @default(false) @map("allow_negative_marking")
+  conversionTableRef   String?         @map("conversion_table_ref")
+
+  sourceSpec String  @map("source_spec")
+  authorId   String  @map("author_id") @db.Uuid
+  /// false = the section/point structure is ours, not lifted from a guide.
+  isVerified Boolean @default(false) @map("is_verified")
+  notes      String?
+
+  // LX-5. LX-2 carried duration_minutes and nothing else about time; the
+  // reject-vs-auto-submit rule the attempt engine needs was never encoded.
+  /// What happens to a write arriving after the deadline. Governs late writes
+  /// only — an abandoned attempt is auto-submitted by the sweeper either way.
+  lateWritePolicy BlueprintLateWritePolicy @default(accept_within_grace) @map("late_write_policy")
+  /// Latency and clock-skew allowance on top of the deadline. Capped at 300.
+  graceSeconds    Int                      @default(30) @map("grace_seconds")
+
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt DateTime @default(now()) @map("updated_at") @db.Timestamptz(6)
+
+  subject  Subject       @relation(fields: [subjectId], references: [id])
+  author   ContentAuthor @relation(fields: [authorId], references: [id])
+  sections BlueprintSection[]
+  rules    BlueprintRule[]
+  attempts Attempt[]
+
+  @@unique([code, version])
+  @@unique([id, subjectId])
+  @@index([subjectId, status])
+  @@map("blueprint")
+}
+
+/// The paper's structural spine, as the ATC guides describe it
+/// ("Questions 1-32, multiple choice, 1 point each").
+model BlueprintSection {
+  id          String   @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  blueprintId String   @map("blueprint_id") @db.Uuid
+  ordinal     Int      @db.SmallInt
+  name        String
+  itemCount   Int      @map("item_count")
+  pointValue  Decimal  @map("point_value") @db.Decimal(7, 2)
+
+  blueprint Blueprint       @relation(fields: [blueprintId], references: [id], onDelete: Cascade)
+  rules     BlueprintRule[]
+
+  @@unique([blueprintId, ordinal])
+  @@unique([id, blueprintId])
+  @@map("blueprint_section")
+}
+
+/// "N items from topic X at difficulty Y."
+/// null topic/difficulty/format each mean "any".
+model BlueprintRule {
+  id                 String          @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  blueprintId        String          @map("blueprint_id") @db.Uuid
+  sectionId          String          @map("section_id") @db.Uuid
+  subjectId          String          @map("subject_id") @db.Uuid
+  ordinal            Int             @db.SmallInt
+  topicId            String?         @map("topic_id") @db.Uuid
+  /// A rule naming a strand draws from its whole subtree.
+  includeDescendants Boolean         @default(true) @map("include_descendants")
+  difficulty         ItemDifficulty?
+  format             ItemFormat?
+
+  itemCount         Int     @map("item_count")
+  pointValuePerItem Decimal @map("point_value_per_item") @db.Decimal(6, 2)
+
+  // subjectId carries no relation of its own: it is the tenant key that lets the
+  // blueprint and topic foreign keys below pin a rule to one subject.
+  blueprint Blueprint        @relation(fields: [blueprintId, subjectId], references: [id, subjectId], onDelete: Cascade)
+  section   BlueprintSection @relation(fields: [sectionId, blueprintId], references: [id, blueprintId], onDelete: Cascade)
+  topic     Topic?           @relation(fields: [topicId, subjectId], references: [id, subjectId])
+  attemptItems AttemptItem[]
+
+  @@unique([sectionId, ordinal])
+  @@index([blueprintId])
+  @@index([sectionId])
+  @@index([topicId])
+  @@map("blueprint_rule")
+}
+
+// ---------------------------------------------------------------------------
+// LX-5 — the attempt engine. See docs/attempt-engine-design.md.
+//
+// Note for `pnpm db:drift`: attempt.write_deadline_at is a STORED generated
+// column and attempt_item_presentation is a view. Prisma models neither, so
+// both appear in the drift output as drops. That is expected, like the partial
+// indexes and views LX-2 and LX-3 already contribute.
+// ---------------------------------------------------------------------------
+
+enum BlueprintLateWritePolicy {
+  reject
+  accept_within_grace
+
+  @@map("blueprint_late_write_policy")
+}
+
+enum AttemptStatus {
+  generated
+  in_progress
+  submitted
+  abandoned
+
+  @@map("attempt_status")
+}
+
+enum AttemptSubmissionReason {
+  student
+  expiry
+
+  @@map("attempt_submission_reason")
+}
+
+/// Which mapping produced `AttemptResult.scaledScore`. Always
+/// `linear_approximation` today: LX-2 names a conversion table per subject and
+/// none was supplied. Stored, not derived, so old attempts stay honestly
+/// labelled if a table ever lands.
+enum AttemptScaleBasis {
+  linear_approximation
+  official_conversion_table
+
+  @@map("attempt_scale_basis")
+}
+
+/// The pupil identity join point. Deliberately NOT `ContentAuthor` — the LX-2
+/// migration forbids merging them, because authors are internal staff and
+/// pupils are minors. Deliberately minimal for the same reason: no email, no
+/// birth date, no school.
+model Student {
+  id          String    @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  /// Opaque handle from whatever identity provider eventually lands.
+  externalRef String    @unique @map("external_ref")
+  displayName String?   @map("display_name")
+  locale      String    @default("hy")
+  createdAt   DateTime  @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt   DateTime  @default(now()) @map("updated_at") @db.Timestamptz(6)
+  deletedAt   DateTime? @map("deleted_at") @db.Timestamptz(6)
+
+  attempts Attempt[]
+
+  @@map("student")
+}
+
+/// One paper, one pupil. `startedAt`, `deadlineAt` and `submittedAt` are
+/// maintained by `lx_attempt_transition` and ignore whatever the caller passes:
+/// there is no code path, CLI or raw SQL, that can set a deadline.
+model Attempt {
+  id        String @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  publicRef String @unique @map("public_ref")
+
+  studentId   String @map("student_id") @db.Uuid
+  blueprintId String @map("blueprint_id") @db.Uuid
+  subjectId   String @map("subject_id") @db.Uuid
+
+  status AttemptStatus @default(generated)
+
+  /// Audit and debugging only. The `AttemptItem` rows are the paper; a seed
+  /// replay is not and never becomes the source of truth.
+  seed             BigInt
+  generatorVersion String @map("generator_version")
+
+  /// The blueprint as it was at generation. Changing a blueprint's duration
+  /// must not move a running attempt's deadline.
+  blueprintSnapshot Json                     @map("blueprint_snapshot")
+  durationMinutes   Int                      @map("duration_minutes")
+  lateWritePolicy   BlueprintLateWritePolicy @map("late_write_policy")
+  graceSeconds      Int                      @map("grace_seconds")
+
+  /// Always empty today: the hook for the deferred §9.4 relaxation ladder.
+  generationNotes Json @default("[]") @map("generation_notes")
+
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt DateTime @default(now()) @map("updated_at") @db.Timestamptz(6)
+
+  /// Trigger-maintained by lx_attempt_transition(). Never write these.
+  startedAt        DateTime?                @map("started_at") @db.Timestamptz(6)
+  deadlineAt       DateTime?                @map("deadline_at") @db.Timestamptz(6)
+  submittedAt      DateTime?                @map("submitted_at") @db.Timestamptz(6)
+  submissionReason AttemptSubmissionReason? @map("submission_reason")
+
+  student   Student   @relation(fields: [studentId], references: [id])
+  blueprint Blueprint @relation(fields: [blueprintId], references: [id])
+  subject   Subject   @relation(fields: [subjectId], references: [id])
+
+  items       AttemptItem[]
+  result      AttemptResult?
+  topicScores AttemptTopicScore[]
+
+  @@index([studentId, createdAt(sort: Desc)])
+  @@index([studentId, blueprintId, createdAt(sort: Desc)])
+  @@map("attempt")
+}
+
+/// One question, as it was presented. The two JSON columns are separate because
+/// the boundary between them is the security boundary: pre-submission reads go
+/// through the `attempt_item_presentation` view, which lacks `answerKey`.
+model AttemptItem {
+  id        String @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  attemptId String @map("attempt_id") @db.Uuid
+
+  ordinal        Int @db.Integer
+  sectionOrdinal Int @map("section_ordinal") @db.Integer
+
+  itemId  String  @map("item_id") @db.Uuid
+  topicId String  @map("topic_id") @db.Uuid
+  ruleId  String? @map("rule_id") @db.Uuid
+
+  pointValue Decimal @map("point_value") @db.Decimal(6, 2)
+
+  /// Stem, options in presented order, parts. Safe before submission.
+  presented Json
+  /// Correct labels, accepted answers, explanations. Scoring and post-submission
+  /// review only.
+  answerKey Json @map("answer_key")
+
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  attempt Attempt        @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  item    Item           @relation(fields: [itemId], references: [id])
+  topic   Topic          @relation(fields: [topicId], references: [id])
+  rule    BlueprintRule? @relation(fields: [ruleId], references: [id])
+  answer  AttemptAnswer?
+
+  @@unique([attemptId, ordinal])
+  @@unique([attemptId, itemId])
+  @@index([attemptId, ordinal])
+  @@index([itemId])
+  @@map("attempt_item")
+}
+
+/// The pupil's response. The primary key is `attemptItemId`, which is what makes
+/// the save a one-statement idempotent upsert rather than a check-then-write.
+model AttemptAnswer {
+  attemptItemId String   @id @map("attempt_item_id") @db.Uuid
+  response      Json?
+  flagged       Boolean  @default(false)
+  answeredAt    DateTime @default(now()) @map("answered_at") @db.Timestamptz(6)
+
+  attemptItem AttemptItem @relation(fields: [attemptItemId], references: [id], onDelete: Cascade)
+
+  @@map("attempt_answer")
+}
+
+/// The score. `attemptId` is the primary key, and that is the point: a second
+/// scoring INSERT fails at the database.
+model AttemptResult {
+  attemptId String @id @map("attempt_id") @db.Uuid
+
+  rawPoints   Decimal           @map("raw_points") @db.Decimal(7, 2)
+  maxPoints   Decimal           @map("max_points") @db.Decimal(7, 2)
+  scaledScore Decimal           @map("scaled_score") @db.Decimal(5, 2)
+  scaleBasis  AttemptScaleBasis @default(linear_approximation) @map("scale_basis")
+
+  correctCount    Int @map("correct_count")
+  incorrectCount  Int @map("incorrect_count")
+  unansweredCount Int @map("unanswered_count")
+
+  scoringVersion String   @map("scoring_version")
+  scoredAt       DateTime @default(now()) @map("scored_at") @db.Timestamptz(6)
+
+  attempt Attempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+
+  @@map("attempt_result")
+}
+
+/// Per-topic breakdown, materialised at scoring time. Claims inside an extended
+/// task are counted at claim level, so one extended item can contribute to
+/// several topics.
+model AttemptTopicScore {
+  attemptId String @map("attempt_id") @db.Uuid
+  topicId   String @map("topic_id") @db.Uuid
+
+  rawPoints Decimal @map("raw_points") @db.Decimal(7, 2)
+  maxPoints Decimal @map("max_points") @db.Decimal(7, 2)
+
+  correctCount  Int @map("correct_count")
+  answeredCount Int @map("answered_count")
+  questionCount Int @map("question_count")
+
+  attempt Attempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  topic   Topic   @relation(fields: [topicId], references: [id])
+
+  @@id([attemptId, topicId])
+  @@map("attempt_topic_score")
+}

@@ -1,0 +1,164 @@
+[
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_MOD",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_MOD",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: Nane ___ play the piano when she was five years old.",
+    "explanation": "Ability in the past is expressed by «could»; «can» would put the ability in the present.",
+    "options": [
+      { "label": "Ա", "body": "can", "isCorrect": false },
+      { "label": "Բ", "body": "could", "isCorrect": true },
+      { "label": "Գ", "body": "must", "isCorrect": false },
+      { "label": "Դ", "body": "should", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_MOD",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_MOD",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: Passengers ___ leave their bags unattended in the station hall.",
+    "explanation": "A rule that forbids something uses «must not»; «do not have to» and «need not» only say the action is unnecessary.",
+    "options": [
+      { "label": "Ա", "body": "do not have to", "isCorrect": false },
+      { "label": "Բ", "body": "need not", "isCorrect": false },
+      { "label": "Գ", "body": "must not", "isCorrect": true },
+      { "label": "Դ", "body": "would not", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_MOD",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_MOD",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: ___ I borrow your pen for a moment, please?",
+    "explanation": "Asking for permission politely uses «may»; the other modals here ask about obligation or willingness instead.",
+    "options": [
+      { "label": "Ա", "body": "Must", "isCorrect": false },
+      { "label": "Բ", "body": "Should", "isCorrect": false },
+      { "label": "Գ", "body": "Need", "isCorrect": false },
+      { "label": "Դ", "body": "May", "isCorrect": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_MOD",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_MOD",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: The lights are on, so somebody ___ be at home.",
+    "explanation": "A confident deduction from evidence uses «must»; the evidence points towards the conclusion, not against it.",
+    "options": [
+      { "label": "Ա", "body": "must", "isCorrect": true },
+      { "label": "Բ", "body": "cannot", "isCorrect": false },
+      { "label": "Գ", "body": "need not", "isCorrect": false },
+      { "label": "Դ", "body": "should", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_MOD",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_MOD",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: She ___ have missed the bus — she left the house an hour early.",
+    "explanation": "The evidence rules the conclusion out, and a negative deduction about the past is «can't have» plus the past participle.",
+    "options": [
+      { "label": "Ա", "body": "must", "isCorrect": false },
+      { "label": "Բ", "body": "can't", "isCorrect": true },
+      { "label": "Գ", "body": "mustn't", "isCorrect": false },
+      { "label": "Դ", "body": "didn't", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_MOD",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_MOD",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: I ___ have taken my umbrella — now I am soaked to the skin.",
+    "explanation": "Regret about something not done in the past is «should have» plus the past participle.",
+    "options": [
+      { "label": "Ա", "body": "must", "isCorrect": false },
+      { "label": "Բ", "body": "can", "isCorrect": false },
+      { "label": "Գ", "body": "should", "isCorrect": true },
+      { "label": "Դ", "body": "need", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_MOD",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_MOD",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: Tomorrow is a public holiday, so we ___ get up early.",
+    "explanation": "Absence of obligation is «don't have to»; «mustn't» would forbid getting up early, which is a different meaning.",
+    "options": [
+      { "label": "Ա", "body": "don't have to", "isCorrect": true },
+      { "label": "Բ", "body": "mustn't", "isCorrect": false },
+      { "label": "Գ", "body": "can't", "isCorrect": false },
+      { "label": "Դ", "body": "shouldn't", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_MOD",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_MOD",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: ___ you mind opening the window? It is very warm in here.",
+    "explanation": "«Would you mind» is the fixed polite request pattern before an -ing form.",
+    "options": [
+      { "label": "Ա", "body": "Should", "isCorrect": false },
+      { "label": "Բ", "body": "May", "isCorrect": false },
+      { "label": "Գ", "body": "Must", "isCorrect": false },
+      { "label": "Դ", "body": "Would", "isCorrect": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_MOD",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_MOD",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: The ground is wet, so it ___ during the night.",
+    "explanation": "A deduction about a completed past event takes «must have» plus the past participle.",
+    "options": [
+      { "label": "Ա", "body": "must rain", "isCorrect": false },
+      { "label": "Բ", "body": "must have rained", "isCorrect": true },
+      { "label": "Գ", "body": "had to rain", "isCorrect": false },
+      { "label": "Դ", "body": "must be raining", "isCorrect": false }
+    ]
+  }
+]

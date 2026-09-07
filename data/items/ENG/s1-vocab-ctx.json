@@ -1,0 +1,218 @@
+[
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_CTX",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_VOCAB_CTX",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: Anahit ___ a photograph of the monastery from the bridge.",
+    "explanation": "English uses the verb «take» with «a photograph»; the other verbs do not form this pair.",
+    "options": [
+      { "label": "Ա", "body": "made", "isCorrect": false },
+      { "label": "Բ", "body": "took", "isCorrect": true },
+      { "label": "Գ", "body": "did", "isCorrect": false },
+      { "label": "Դ", "body": "put", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_CTX",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_VOCAB_CTX",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: He ___ a mistake in the very last line of the calculation.",
+    "explanation": "The fixed pair is «make a mistake»; «do» and «take» belong with other nouns.",
+    "options": [
+      { "label": "Ա", "body": "did", "isCorrect": false },
+      { "label": "Բ", "body": "took", "isCorrect": false },
+      { "label": "Գ", "body": "gave", "isCorrect": false },
+      { "label": "Դ", "body": "made", "isCorrect": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_CTX",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_VOCAB_CTX",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: The bus was late, so I ___ the beginning of the film.",
+    "explanation": "Arriving too late for something is «miss» it; «lose» is about no longer having a thing you owned.",
+    "options": [
+      { "label": "Ա", "body": "missed", "isCorrect": true },
+      { "label": "Բ", "body": "lost", "isCorrect": false },
+      { "label": "Գ", "body": "failed", "isCorrect": false },
+      { "label": "Դ", "body": "escaped", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_CTX",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_VOCAB_CTX",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: The witness gave a very ___ account of the crash, naming the colour of every car.",
+    "explanation": "Naming the colour of every car is evidence of an account full of particulars.",
+    "options": [
+      { "label": "Ա", "body": "brief", "isCorrect": false },
+      { "label": "Բ", "body": "vague", "isCorrect": false },
+      { "label": "Գ", "body": "detailed", "isCorrect": true },
+      { "label": "Դ", "body": "false", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_CTX",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_VOCAB_CTX",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: The theory was later ___ by new evidence from the excavation.",
+    "explanation": "Evidence that supports a theory «confirms» it; the other verbs describe rejecting, making up or postponing.",
+    "options": [
+      { "label": "Ա", "body": "refused", "isCorrect": false },
+      { "label": "Բ", "body": "confirmed", "isCorrect": true },
+      { "label": "Գ", "body": "invented", "isCorrect": false },
+      { "label": "Դ", "body": "delayed", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_CTX",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_VOCAB_CTX",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: The path along the cliff was so ___ that we had to walk in single file.",
+    "explanation": "Walking one behind another is forced by width, not by slope or distance.",
+    "options": [
+      { "label": "Ա", "body": "wide", "isCorrect": false },
+      { "label": "Բ", "body": "steep", "isCorrect": false },
+      { "label": "Գ", "body": "long", "isCorrect": false },
+      { "label": "Դ", "body": "narrow", "isCorrect": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_CTX",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_VOCAB_CTX",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: Her explanation was ___ enough for even the youngest pupils to follow.",
+    "explanation": "What lets the youngest pupils follow is that nothing in the explanation is hard to grasp.",
+    "options": [
+      { "label": "Ա", "body": "clear", "isCorrect": true },
+      { "label": "Բ", "body": "complex", "isCorrect": false },
+      { "label": "Գ", "body": "formal", "isCorrect": false },
+      { "label": "Դ", "body": "brief", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_CTX",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_VOCAB_CTX",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: The museum holds a rich ___ of medieval manuscripts.",
+    "explanation": "A set of objects gathered and kept together is a «collection»; the other nouns are used of people or animals.",
+    "options": [
+      { "label": "Ա", "body": "crowd", "isCorrect": false },
+      { "label": "Բ", "body": "herd", "isCorrect": false },
+      { "label": "Գ", "body": "collection", "isCorrect": true },
+      { "label": "Դ", "body": "team", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_CTX",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_VOCAB_CTX",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: After the storm the villagers began to ___ the damaged roofs.",
+    "explanation": "Damage is followed by putting things back into working order.",
+    "options": [
+      { "label": "Ա", "body": "destroy", "isCorrect": false },
+      { "label": "Բ", "body": "repair", "isCorrect": true },
+      { "label": "Գ", "body": "remove", "isCorrect": false },
+      { "label": "Դ", "body": "discover", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_CTX",
+    "format": "mcq",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_VOCAB_CTX",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: The minister's reply was deliberately ___: it could be read as approval or as refusal.",
+    "explanation": "The colon explains the gap: a reply that supports two opposite readings is one open to more than one interpretation. «Obvious» contradicts that, and «hostile» describes tone rather than the number of readings.",
+    "options": [
+      { "label": "Ա", "body": "obvious", "isCorrect": false },
+      { "label": "Բ", "body": "detailed", "isCorrect": false },
+      { "label": "Գ", "body": "hostile", "isCorrect": false },
+      { "label": "Դ", "body": "ambiguous", "isCorrect": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_CTX",
+    "format": "mcq",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_VOCAB_CTX",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: Although the report ran to two hundred pages, its ___ was disappointingly thin.",
+    "explanation": "«Although» sets size against something else, so the gap cannot repeat size. What is thin despite many pages is the matter the report actually contains.",
+    "options": [
+      { "label": "Ա", "body": "length", "isCorrect": false },
+      { "label": "Բ", "body": "substance", "isCorrect": true },
+      { "label": "Գ", "body": "cover", "isCorrect": false },
+      { "label": "Դ", "body": "margin", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_CTX",
+    "format": "mcq",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_VOCAB_CTX",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: The two accounts of the battle are not identical, but neither are they ___ — each simply stresses what the other passes over.",
+    "explanation": "The second half rules out conflict, not likeness: two accounts that stress different things do not deny each other. «Similar» would make the sentence repeat «not identical» instead of qualifying it.",
+    "options": [
+      { "label": "Ա", "body": "similar", "isCorrect": false },
+      { "label": "Բ", "body": "official", "isCorrect": false },
+      { "label": "Գ", "body": "contradictory", "isCorrect": true },
+      { "label": "Դ", "body": "reliable", "isCorrect": false }
+    ]
+  }
+]

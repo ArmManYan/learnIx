@@ -1,0 +1,96 @@
+[
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_COND",
+    "format": "short_answer",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_GRAM_COND",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with the correct form of «rain»: If it ___ tomorrow, we will stay at home.",
+    "explanation": "The «if» clause of a first conditional carries the future meaning in the present simple.",
+    "acceptedAnswers": [
+      { "value": "rains", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_COND",
+    "format": "short_answer",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_GRAM_COND",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with the correct form of «be»: If I ___ you, I would take the job in Gyumri.",
+    "explanation": "An unreal present condition uses «were» for every person, including «I».",
+    "acceptedAnswers": [
+      { "value": "were", "matchMode": "normalized", "isPrimary": true },
+      { "value": "was", "matchMode": "normalized", "note": "heard in speech, but «were» is what the guide teaches" }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_COND",
+    "format": "short_answer",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_GRAM_COND",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with the correct form of «pass»: If she had revised, she ___ the examination.",
+    "explanation": "An unreal past condition takes «would have» plus the past participle in the main clause.",
+    "acceptedAnswers": [
+      { "value": "would have passed", "matchMode": "normalized", "isPrimary": true },
+      { "value": "'d have passed", "matchMode": "normalized", "note": "contracted form" }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_COND",
+    "format": "short_answer",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_GRAM_COND",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with the correct form of «leave»: If they ___ earlier, they would not have missed the bus.",
+    "explanation": "The main clause is «would have» plus a participle, so the condition must be in the past perfect.",
+    "acceptedAnswers": [
+      { "value": "had left", "matchMode": "normalized", "isPrimary": true },
+      { "value": "'d left", "matchMode": "normalized", "note": "contracted form" }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_COND",
+    "format": "short_answer",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_GRAM_COND",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with the negative form of «be»: We would go out this evening if it ___ so cold.",
+    "explanation": "The condition is unreal and present, so «be» appears as «were» with the negative attached.",
+    "acceptedAnswers": [
+      { "value": "were not", "matchMode": "normalized", "isPrimary": true },
+      { "value": "weren't", "matchMode": "normalized", "note": "contracted form" }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_COND",
+    "format": "short_answer",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_GRAM_COND",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with ONE word so that the clause is a formal conditional without «if»: ___ you need any assistance, please ring this number.",
+    "explanation": "A formal first conditional inverts «should» with the subject: «Should you need …» means «If you happen to need …». «Had» would push the condition into the unreal past and contradict the present request.",
+    "acceptedAnswers": [
+      { "value": "Should", "matchMode": "normalized", "isPrimary": true }
+    ]
+  }
+]

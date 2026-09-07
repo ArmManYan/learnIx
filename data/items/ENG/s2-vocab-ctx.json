@@ -1,0 +1,92 @@
+[
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_CTX",
+    "format": "short_answer",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_VOCAB_CTX",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with ONE verb in the past simple: He ___ a photograph of the bridge from the bank.",
+    "explanation": "English pairs «take» with «a photograph»; «make» and «do» are the usual interference errors.",
+    "acceptedAnswers": [
+      { "value": "took", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_CTX",
+    "format": "short_answer",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_VOCAB_CTX",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with ONE verb in the past simple: She ___ a mistake in the very first line.",
+    "explanation": "The fixed pair is «make a mistake».",
+    "acceptedAnswers": [
+      { "value": "made", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_CTX",
+    "format": "short_answer",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_VOCAB_CTX",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with ONE verb in the past simple: The train was late, so we ___ our connection at Vanadzor.",
+    "explanation": "Failing to catch a connection is «miss» it; «lose» is used of something you had and no longer have.",
+    "acceptedAnswers": [
+      { "value": "missed", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_CTX",
+    "format": "short_answer",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_VOCAB_CTX",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with ONE verb: Please ___ attention to the safety instructions before take-off.",
+    "explanation": "The fixed pair is «pay attention»; no other verb collocates with it.",
+    "acceptedAnswers": [
+      { "value": "pay", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_CTX",
+    "format": "short_answer",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_VOCAB_CTX",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with ONE verb in the past simple: The teacher ___ us some useful advice about the examination.",
+    "explanation": "«Advice» is uncountable and is given, not made or done.",
+    "acceptedAnswers": [
+      { "value": "gave", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_CTX",
+    "format": "short_answer",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_VOCAB_CTX",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with ONE verb in the infinitive: The concert will ___ place in the open air behind the museum.",
+    "explanation": "«Take place» is the fixed expression meaning «happen»; «have place» and «make place» are the interference errors, and the modal «will» fixes the form as the bare infinitive.",
+    "acceptedAnswers": [
+      { "value": "take", "matchMode": "normalized", "isPrimary": true }
+    ]
+  }
+]

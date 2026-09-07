@@ -1,0 +1,137 @@
+[
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_PREP",
+    "format": "short_answer",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_USAGE_PREP",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with ONE preposition: The first lesson starts ___ eight o'clock.",
+    "explanation": "Clock times take «at».",
+    "acceptedAnswers": [
+      { "value": "at", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_PREP",
+    "format": "short_answer",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_USAGE_PREP",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with ONE preposition: We usually go skiing ___ January.",
+    "explanation": "Months take «in».",
+    "acceptedAnswers": [
+      { "value": "in", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_PREP",
+    "format": "short_answer",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_USAGE_PREP",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with ONE preposition: The written examination is ___ Monday.",
+    "explanation": "Named days take «on».",
+    "acceptedAnswers": [
+      { "value": "on", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_PREP",
+    "format": "short_answer",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_USAGE_PREP",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with ONE preposition: My younger sister is very good ___ chemistry.",
+    "explanation": "«Good» is followed by «at» before a skill or subject.",
+    "acceptedAnswers": [
+      { "value": "at", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_PREP",
+    "format": "short_answer",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_USAGE_PREP",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with ONE preposition: The child next door is afraid ___ large dogs.",
+    "explanation": "«Afraid» is followed by «of».",
+    "acceptedAnswers": [
+      { "value": "of", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_PREP",
+    "format": "short_answer",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_USAGE_PREP",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with ONE preposition: The airline apologised ___ the long delay.",
+    "explanation": "«Apologise» takes «for» before the thing one is sorry about, and «to» before the person.",
+    "acceptedAnswers": [
+      { "value": "for", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_PREP",
+    "format": "short_answer",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_USAGE_PREP",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with ONE preposition: The handbook is divided ___ five short chapters.",
+    "explanation": "«Divide» takes «into», which names the result rather than a place.",
+    "acceptedAnswers": [
+      { "value": "into", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_PREP",
+    "format": "short_answer",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_USAGE_PREP",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with ONE preposition: I congratulated her ___ winning the competition.",
+    "explanation": "«Congratulate somebody» is followed by «on».",
+    "acceptedAnswers": [
+      { "value": "on", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_PREP",
+    "format": "short_answer",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_USAGE_PREP",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with ONE preposition: The clerk was accused ___ losing the file, though the charge was later dropped.",
+    "explanation": "«Accuse» takes «of». The neighbouring verb «charge» takes «with», and the presence of «charge» later in the sentence is what makes this one worth stopping over.",
+    "acceptedAnswers": [
+      { "value": "of", "matchMode": "normalized", "isPrimary": true }
+    ]
+  }
+]

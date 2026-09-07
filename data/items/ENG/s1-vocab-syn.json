@@ -1,0 +1,218 @@
+[
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_SYN",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_VOCAB_SYN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Which word is closest in meaning to «enormous»? — They stood in front of an enormous gate.",
+    "explanation": "«Enormous» describes very great size.",
+    "options": [
+      { "label": "Ա", "body": "tiny", "isCorrect": false },
+      { "label": "Բ", "body": "huge", "isCorrect": true },
+      { "label": "Գ", "body": "ancient", "isCorrect": false },
+      { "label": "Դ", "body": "empty", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_SYN",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_VOCAB_SYN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Which word is closest in meaning to «purchase»? — My parents purchased the flat ten years ago.",
+    "explanation": "«Purchase» is the formal word for paying money to obtain something.",
+    "options": [
+      { "label": "Ա", "body": "bought", "isCorrect": true },
+      { "label": "Բ", "body": "sold", "isCorrect": false },
+      { "label": "Գ", "body": "borrowed", "isCorrect": false },
+      { "label": "Դ", "body": "rented", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_SYN",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_VOCAB_SYN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Which word is the opposite of «ancient»? — The guide showed us an ancient manuscript.",
+    "explanation": "«Ancient» means belonging to the distant past, so its opposite points at the present day.",
+    "options": [
+      { "label": "Ա", "body": "old", "isCorrect": false },
+      { "label": "Բ", "body": "historic", "isCorrect": false },
+      { "label": "Գ", "body": "ruined", "isCorrect": false },
+      { "label": "Դ", "body": "modern", "isCorrect": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_SYN",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_VOCAB_SYN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Which word is closest in meaning to «rapidly»? — The town grew rapidly after the railway opened.",
+    "explanation": "«Rapidly» describes the speed of the change, not how often or how quietly it happened.",
+    "options": [
+      { "label": "Ա", "body": "slowly", "isCorrect": false },
+      { "label": "Բ", "body": "rarely", "isCorrect": false },
+      { "label": "Գ", "body": "quickly", "isCorrect": true },
+      { "label": "Դ", "body": "quietly", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_SYN",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_VOCAB_SYN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Which word is the opposite of «generous»? — Their neighbour was generous with both time and money.",
+    "explanation": "The opposite of giving freely is being unwilling to give, which is «mean».",
+    "options": [
+      { "label": "Ա", "body": "kind", "isCorrect": false },
+      { "label": "Բ", "body": "mean", "isCorrect": true },
+      { "label": "Գ", "body": "wealthy", "isCorrect": false },
+      { "label": "Դ", "body": "polite", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_SYN",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_VOCAB_SYN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Which word is closest in meaning to «pleased»? — She was pleased with her examination result.",
+    "explanation": "«Pleased» describes a feeling of quiet happiness about something.",
+    "options": [
+      { "label": "Ա", "body": "glad", "isCorrect": true },
+      { "label": "Բ", "body": "angry", "isCorrect": false },
+      { "label": "Գ", "body": "tired", "isCorrect": false },
+      { "label": "Դ", "body": "afraid", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_SYN",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_VOCAB_SYN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Which word is closest in meaning to «reluctant»? — He was reluctant to take a place on the committee.",
+    "explanation": "«Reluctant» means holding back from doing something, which is the sense of «unwilling».",
+    "options": [
+      { "label": "Ա", "body": "eager", "isCorrect": false },
+      { "label": "Բ", "body": "careless", "isCorrect": false },
+      { "label": "Գ", "body": "unwilling", "isCorrect": true },
+      { "label": "Դ", "body": "uncertain", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_SYN",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_VOCAB_SYN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Which word is closest in meaning to «scarce»? — Fresh water became scarce in the third week of the drought.",
+    "explanation": "«Scarce» says there is not enough of something to go round, so the supply is «rare» rather than merely costly.",
+    "options": [
+      { "label": "Ա", "body": "rare", "isCorrect": true },
+      { "label": "Բ", "body": "plentiful", "isCorrect": false },
+      { "label": "Գ", "body": "cheap", "isCorrect": false },
+      { "label": "Դ", "body": "useless", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_SYN",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_VOCAB_SYN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Which word is the opposite of «temporary»? — The bridge over the gorge is only a temporary one.",
+    "explanation": "«Temporary» means lasting for a limited time; its opposite is meant to last indefinitely.",
+    "options": [
+      { "label": "Ա", "body": "brief", "isCorrect": false },
+      { "label": "Բ", "body": "seasonal", "isCorrect": false },
+      { "label": "Գ", "body": "unstable", "isCorrect": false },
+      { "label": "Դ", "body": "permanent", "isCorrect": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_SYN",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_VOCAB_SYN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Which word is closest in meaning to «endure»? — The villagers had to endure another cold winter without gas.",
+    "explanation": "«Endure» here means to put up with something unpleasant, which is what «tolerate» expresses.",
+    "options": [
+      { "label": "Ա", "body": "enjoy", "isCorrect": false },
+      { "label": "Բ", "body": "tolerate", "isCorrect": true },
+      { "label": "Գ", "body": "abandon", "isCorrect": false },
+      { "label": "Դ", "body": "forbid", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_SYN",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_VOCAB_SYN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Which word is closest in meaning to «vital»? — Clean drinking water is vital for the health of the village.",
+    "explanation": "«Vital» has two senses — full of life, and absolutely necessary. The phrase «for the health of» selects the second, so «essential» is right and «lively» is the trap.",
+    "options": [
+      { "label": "Ա", "body": "optional", "isCorrect": false },
+      { "label": "Բ", "body": "lively", "isCorrect": false },
+      { "label": "Գ", "body": "essential", "isCorrect": true },
+      { "label": "Դ", "body": "expensive", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_SYN",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_VOCAB_SYN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Which word is the opposite of «reveal»? — The letter revealed where the money had gone.",
+    "explanation": "«Reveal» means to make something known; «conceal» means to keep it hidden. «Discover» is about finding out, not about hiding.",
+    "options": [
+      { "label": "Ա", "body": "display", "isCorrect": false },
+      { "label": "Բ", "body": "conceal", "isCorrect": true },
+      { "label": "Գ", "body": "announce", "isCorrect": false },
+      { "label": "Դ", "body": "discover", "isCorrect": false }
+    ]
+  }
+]

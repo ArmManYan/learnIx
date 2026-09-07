@@ -1,0 +1,414 @@
+[
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_MAIN",
+    "format": "extended",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 3 (Questions 71-80), Matching & True/False/Not Stated Claims; taxonomy ENG_READ_MAIN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text. For each claim, decide whether it is True, False, or Not stated in the text.\nThe cable car to Tatev opened in 2010 and runs for 5.7 kilometres, which made it the longest of its kind in the world at the time. The journey takes about twelve minutes. Before it was built, visitors reached the monastery along a road with several hundred bends.",
+    "explanation": "Both claims can be settled from the text alone; neither needs outside knowledge of the site.",
+    "parts": [
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "The cable car journey takes less than a quarter of an hour.",
+        "options": [
+          { "label": "Ա", "body": "True", "isCorrect": true },
+          { "label": "Բ", "body": "False", "isCorrect": false },
+          { "label": "Գ", "body": "Not stated", "isCorrect": false }
+        ]
+      },
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "The winding road was closed once the cable car opened.",
+        "options": [
+          { "label": "Ա", "body": "True", "isCorrect": false },
+          { "label": "Բ", "body": "False", "isCorrect": false },
+          { "label": "Գ", "body": "Not stated", "isCorrect": true }
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_MAIN",
+    "format": "extended",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 3 (Questions 71-80), Matching & True/False/Not Stated Claims; taxonomy ENG_READ_MAIN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text. For each claim, decide whether it is True, False, or Not stated in the text.\nThe Vernissage market began in the late 1980s, when a few artists set out their work at weekends. It now runs the length of two streets and sells carpets, wood, silver and old cameras. Most of the stalls open on Saturday and Sunday only.",
+    "explanation": "The first claim is contradicted by the last sentence; the second is a paraphrase of the opening one.",
+    "parts": [
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "The market is open on every day of the week.",
+        "options": [
+          { "label": "Ա", "body": "True", "isCorrect": false },
+          { "label": "Բ", "body": "False", "isCorrect": true },
+          { "label": "Գ", "body": "Not stated", "isCorrect": false }
+        ]
+      },
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "The market started with a small number of artists.",
+        "options": [
+          { "label": "Ա", "body": "True", "isCorrect": true },
+          { "label": "Բ", "body": "False", "isCorrect": false },
+          { "label": "Գ", "body": "Not stated", "isCorrect": false }
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_MAIN",
+    "format": "extended",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 3 (Questions 71-80), Matching & True/False/Not Stated Claims; taxonomy ENG_READ_MAIN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text. For each claim, decide whether it is True, False, or Not stated in the text.\nMesrop Mashtots created the Armenian alphabet at the beginning of the fifth century. It had thirty-six letters; two more were added a great deal later. The first sentence written in the new letters was a line from the Book of Proverbs.",
+    "explanation": "The first claim turns on when the two extra letters arrived; the second asks about work the text never mentions.",
+    "parts": [
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "The alphabet has had thirty-eight letters from the start.",
+        "options": [
+          { "label": "Ա", "body": "True", "isCorrect": false },
+          { "label": "Բ", "body": "False", "isCorrect": true },
+          { "label": "Գ", "body": "Not stated", "isCorrect": false }
+        ]
+      },
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "Mashtots translated the whole Bible himself.",
+        "options": [
+          { "label": "Ա", "body": "True", "isCorrect": false },
+          { "label": "Բ", "body": "False", "isCorrect": false },
+          { "label": "Գ", "body": "Not stated", "isCorrect": true }
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_MAIN",
+    "format": "extended",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 3 (Questions 71-80), Matching & True/False/Not Stated Claims; taxonomy ENG_READ_MAIN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text. For each claim, decide whether it is True, False, or Not stated in the text.\nThe pomegranate appears on carpets, in poetry and above doorways across the region. Its many seeds have long stood for plenty. The fruit ripens in October, and markets in Yerevan sell it until the middle of winter.",
+    "explanation": "One claim contradicts a stated month; the other restates what the seeds are said to represent.",
+    "parts": [
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "The pomegranate ripens before the month of October.",
+        "options": [
+          { "label": "Ա", "body": "True", "isCorrect": false },
+          { "label": "Բ", "body": "False", "isCorrect": true },
+          { "label": "Գ", "body": "Not stated", "isCorrect": false }
+        ]
+      },
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "The fruit is treated as a symbol of abundance.",
+        "options": [
+          { "label": "Ա", "body": "True", "isCorrect": true },
+          { "label": "Բ", "body": "False", "isCorrect": false },
+          { "label": "Գ", "body": "Not stated", "isCorrect": false }
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_MAIN",
+    "format": "extended",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 3 (Questions 71-80), Matching & True/False/Not Stated Claims; taxonomy ENG_READ_MAIN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the notice. For each claim, decide whether it is True, False, or Not stated in the notice.\nBreakfast is served between seven and ten. Rooms must be vacated by eleven on the day of departure, though luggage may be left at reception until six in the evening. The front door is locked at midnight; guests returning later should ask for the code.",
+    "explanation": "The first claim is a paraphrase of the luggage sentence; the second asks about when the code is handed over, which the notice never says.",
+    "parts": [
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "Guests can leave their bags at reception after leaving the room.",
+        "options": [
+          { "label": "Ա", "body": "True", "isCorrect": true },
+          { "label": "Բ", "body": "False", "isCorrect": false },
+          { "label": "Գ", "body": "Not stated", "isCorrect": false }
+        ]
+      },
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "Guests are given the door code when they arrive.",
+        "options": [
+          { "label": "Ա", "body": "True", "isCorrect": false },
+          { "label": "Բ", "body": "False", "isCorrect": false },
+          { "label": "Գ", "body": "Not stated", "isCorrect": true }
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_MAIN",
+    "format": "extended",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 3 (Questions 71-80), Matching & True/False/Not Stated Claims; taxonomy ENG_READ_MAIN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text. For each claim, decide whether it is True, False, or Not stated in the text.\nLavash is baked by pressing thin dough against the hot wall of a clay oven sunk into the ground. Several women usually work together, because the dough has to be stretched, thrown and lifted out within about a minute. In 2014 the practice was added to a UNESCO list.",
+    "explanation": "The reason given for working in a group is what settles the first claim; the second is stated directly in the opening sentence.",
+    "parts": [
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "One person can comfortably bake lavash alone.",
+        "options": [
+          { "label": "Ա", "body": "True", "isCorrect": false },
+          { "label": "Բ", "body": "False", "isCorrect": true },
+          { "label": "Գ", "body": "Not stated", "isCorrect": false }
+        ]
+      },
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "The oven used for lavash is set into the ground.",
+        "options": [
+          { "label": "Ա", "body": "True", "isCorrect": true },
+          { "label": "Բ", "body": "False", "isCorrect": false },
+          { "label": "Գ", "body": "Not stated", "isCorrect": false }
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_MAIN",
+    "format": "extended",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 3 (Questions 71-80), Matching & True/False/Not Stated Claims; taxonomy ENG_READ_MAIN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text. For each claim, decide whether it is True, False, or Not stated in the text.\nIn a cave near Areni archaeologists found a leather shoe, wine-making equipment and a skirt of woven grass. The shoe was dated to about 3500 BC. The dry, cool air of the cave and a thick layer of sheep dung had kept the objects from decaying.",
+    "explanation": "The first claim needs the date to be converted into an age; the second asks who made the find, which the text does not say.",
+    "parts": [
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "The shoe is more than five thousand years old.",
+        "options": [
+          { "label": "Ա", "body": "True", "isCorrect": true },
+          { "label": "Բ", "body": "False", "isCorrect": false },
+          { "label": "Գ", "body": "Not stated", "isCorrect": false }
+        ]
+      },
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "The cave was first found by local farmers.",
+        "options": [
+          { "label": "Ա", "body": "True", "isCorrect": false },
+          { "label": "Բ", "body": "False", "isCorrect": false },
+          { "label": "Գ", "body": "Not stated", "isCorrect": true }
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_MAIN",
+    "format": "extended",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 3 (Questions 71-80), Matching & True/False/Not Stated Claims; taxonomy ENG_READ_MAIN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the notice. For each claim, decide whether it is True, False, or Not stated in the notice.\nReaders may borrow four books at a time for three weeks. A book may be renewed twice, unless another reader has reserved it. Reference works and manuscripts do not leave the reading room.",
+    "explanation": "The notice sets a borrowing limit but says nothing about how many copies the library holds.",
+    "parts": [
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "The library holds more than one copy of each book.",
+        "options": [
+          { "label": "Ա", "body": "True", "isCorrect": false },
+          { "label": "Բ", "body": "False", "isCorrect": false },
+          { "label": "Գ", "body": "Not stated", "isCorrect": true }
+        ]
+      },
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "A reader may hold four borrowed books at once.",
+        "options": [
+          { "label": "Ա", "body": "True", "isCorrect": true },
+          { "label": "Բ", "body": "False", "isCorrect": false },
+          { "label": "Գ", "body": "Not stated", "isCorrect": false }
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_MAIN",
+    "format": "extended",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 3 (Questions 71-80), Matching & True/False/Not Stated Claims; taxonomy ENG_READ_MAIN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text. For each claim, decide whether it is True, False, or Not stated in the text.\nYerevan has one of the widest temperature ranges of any capital city. Summer afternoons pass forty degrees and January nights fall well below zero. The city sits in a basin, which traps the summer heat and the winter cold alike.",
+    "explanation": "The claims turn on two small words: «which traps» makes the landscape a cause, and «one of the widest» stops short of saying «the widest».",
+    "parts": [
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "The shape of the land affects the city's temperatures.",
+        "explanation": "The relative clause «which traps the summer heat and the winter cold» states exactly this causal link.",
+        "options": [
+          { "label": "Ա", "body": "True", "isCorrect": true },
+          { "label": "Բ", "body": "False", "isCorrect": false },
+          { "label": "Գ", "body": "Not stated", "isCorrect": false }
+        ]
+      },
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "Yerevan has the widest temperature range of any capital.",
+        "explanation": "The text says «one of the widest», which places the city in a group rather than at the top of it, so the stronger claim is contradicted.",
+        "options": [
+          { "label": "Ա", "body": "True", "isCorrect": false },
+          { "label": "Բ", "body": "False", "isCorrect": true },
+          { "label": "Գ", "body": "Not stated", "isCorrect": false }
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_MAIN",
+    "format": "extended",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 3 (Questions 71-80), Matching & True/False/Not Stated Claims; taxonomy ENG_READ_MAIN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text. For each claim, decide whether it is True, False, or Not stated in the text.\nThe ishkhan, a trout found only in Lake Sevan, almost disappeared during the last century after the level of the lake was lowered and other fish were brought in. Breeding programmes have since returned young fish to the water, though numbers remain far below the old ones.",
+    "explanation": "«Found only in Lake Sevan» settles the first claim, and the breeding programmes settle the second.",
+    "parts": [
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "The ishkhan lives in lakes throughout the region.",
+        "options": [
+          { "label": "Ա", "body": "True", "isCorrect": false },
+          { "label": "Բ", "body": "False", "isCorrect": true },
+          { "label": "Գ", "body": "Not stated", "isCorrect": false }
+        ]
+      },
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "Young fish have been put back into the lake.",
+        "options": [
+          { "label": "Ա", "body": "True", "isCorrect": true },
+          { "label": "Բ", "body": "False", "isCorrect": false },
+          { "label": "Գ", "body": "Not stated", "isCorrect": false }
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_MAIN",
+    "format": "extended",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 3 (Questions 71-80), Matching & True/False/Not Stated Claims; taxonomy ENG_READ_MAIN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text. For each claim, decide whether it is True, False, or Not stated in the text.\nThe festival shows forty films over nine days. Tickets for the opening night sold out within an hour, but seats for most screenings are still available. Students pay half price on production of a card.",
+    "explanation": "«Most screenings are still available» contradicts the first claim, and the last sentence states the condition in the second.",
+    "parts": [
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "Every screening at the festival has sold out.",
+        "options": [
+          { "label": "Ա", "body": "True", "isCorrect": false },
+          { "label": "Բ", "body": "False", "isCorrect": true },
+          { "label": "Գ", "body": "Not stated", "isCorrect": false }
+        ]
+      },
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "Students have to show a card to pay less.",
+        "options": [
+          { "label": "Ա", "body": "True", "isCorrect": true },
+          { "label": "Բ", "body": "False", "isCorrect": false },
+          { "label": "Գ", "body": "Not stated", "isCorrect": false }
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_MAIN",
+    "format": "extended",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 3 (Questions 71-80), Matching & True/False/Not Stated Claims; taxonomy ENG_READ_MAIN",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text. For each claim, decide whether it is True, False, or Not stated in the text.\nCaravans crossing the region carried silk west and glass east, and the towns along the route grew rich on what they charged rather than on what they made. When sea routes opened in the sixteenth century the traffic fell away, and several of those towns never recovered.",
+    "explanation": "The phrase «rather than on what they made» is the whole of the first claim, and the last sentence gives the sequence the second claim asks about.",
+    "parts": [
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "The wealth of the towns came mainly from what they manufactured.",
+        "explanation": "The text sets charging against making and puts the wealth on the charging side, so the claim reverses it.",
+        "options": [
+          { "label": "Ա", "body": "True", "isCorrect": false },
+          { "label": "Բ", "body": "False", "isCorrect": true },
+          { "label": "Գ", "body": "Not stated", "isCorrect": false }
+        ]
+      },
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "The opening of sea routes reduced the overland traffic.",
+        "explanation": "«When sea routes opened … the traffic fell away» states both the timing and the direction of the change.",
+        "options": [
+          { "label": "Ա", "body": "True", "isCorrect": true },
+          { "label": "Բ", "body": "False", "isCorrect": false },
+          { "label": "Գ", "body": "Not stated", "isCorrect": false }
+        ]
+      }
+    ]
+  }
+]

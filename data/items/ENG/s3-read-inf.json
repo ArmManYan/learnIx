@@ -1,0 +1,420 @@
+[
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_INF",
+    "format": "extended",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 3 (Questions 71-80), Matching & True/False/Not Stated Claims; taxonomy ENG_READ_INF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text. For each conclusion below, choose «Supported» if the text gives grounds for it, «Contradicted» if the text gives grounds against it, and «Undecided» if the text gives no grounds either way.\nThe restaurant prints its menu fresh each morning. On Tuesday the menu listed no fish at all, and the waiter mentioned that the van from the coast had broken down.",
+    "explanation": "The broken-down van and the daily reprinting together explain a one-day gap; they also rule out a permanent policy.",
+    "parts": [
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "The absence of fish on Tuesday had a practical cause.",
+        "options": [
+          { "label": "Ա", "body": "Supported", "isCorrect": true },
+          { "label": "Բ", "body": "Contradicted", "isCorrect": false },
+          { "label": "Գ", "body": "Undecided", "isCorrect": false }
+        ]
+      },
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "The restaurant does not serve fish on any day.",
+        "options": [
+          { "label": "Ա", "body": "Supported", "isCorrect": false },
+          { "label": "Բ", "body": "Contradicted", "isCorrect": true },
+          { "label": "Գ", "body": "Undecided", "isCorrect": false }
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_INF",
+    "format": "extended",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 3 (Questions 71-80), Matching & True/False/Not Stated Claims; taxonomy ENG_READ_INF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text. For each conclusion below, choose «Supported» if the text gives grounds for it, «Contradicted» if the text gives grounds against it, and «Undecided» if the text gives no grounds either way.\nEvery desk in the reading room was taken by nine o'clock, and by ten a queue had formed at the door. The examination period had begun that week.",
+    "explanation": "The text sets the crowding beside the examinations but says nothing about how the room compares with earlier years.",
+    "parts": [
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "Demand for study space rises during examinations.",
+        "options": [
+          { "label": "Ա", "body": "Contradicted", "isCorrect": false },
+          { "label": "Բ", "body": "Supported", "isCorrect": true },
+          { "label": "Գ", "body": "Undecided", "isCorrect": false }
+        ]
+      },
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "The reading room has fewer desks than it had last year.",
+        "options": [
+          { "label": "Ա", "body": "Contradicted", "isCorrect": false },
+          { "label": "Բ", "body": "Supported", "isCorrect": false },
+          { "label": "Գ", "body": "Undecided", "isCorrect": true }
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_INF",
+    "format": "extended",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 3 (Questions 71-80), Matching & True/False/Not Stated Claims; taxonomy ENG_READ_INF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text. For each conclusion below, choose «Supported» if the text gives grounds for it, «Contradicted» if the text gives grounds against it, and «Undecided» if the text gives no grounds either way.\nKarine's report went in on time, but the figures in the last table did not agree with those in the summary. She was asked to account for the difference and could not.",
+    "explanation": "Being unable to explain a mismatch in one's own document is evidence about checking; the first clause settles the question of timing.",
+    "parts": [
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "Karine may not have checked the report before sending it.",
+        "options": [
+          { "label": "Ա", "body": "Undecided", "isCorrect": false },
+          { "label": "Բ", "body": "Supported", "isCorrect": true },
+          { "label": "Գ", "body": "Contradicted", "isCorrect": false }
+        ]
+      },
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "The report reached its reader after the deadline.",
+        "options": [
+          { "label": "Ա", "body": "Undecided", "isCorrect": false },
+          { "label": "Բ", "body": "Supported", "isCorrect": false },
+          { "label": "Գ", "body": "Contradicted", "isCorrect": true }
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_INF",
+    "format": "extended",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 3 (Questions 71-80), Matching & True/False/Not Stated Claims; taxonomy ENG_READ_INF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text. For each conclusion below, choose «Supported» if the text gives grounds for it, «Contradicted» if the text gives grounds against it, and «Undecided» if the text gives no grounds either way.\nThe two witnesses had never met one another. Each described the driver as wearing a green jacket, and neither of them mentioned a passenger.",
+    "explanation": "Agreement between people who could not have compared notes is evidence; shared silence is not. The task is to see that the two halves of the sentence are not the same kind of fact.",
+    "parts": [
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "There was nobody else in the car besides the driver.",
+        "explanation": "Neither witness mentioned a passenger, but neither denied one either. Silence from two people leaves the question open.",
+        "options": [
+          { "label": "Ա", "body": "Contradicted", "isCorrect": false },
+          { "label": "Բ", "body": "Undecided", "isCorrect": true },
+          { "label": "Գ", "body": "Supported", "isCorrect": false }
+        ]
+      },
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "The agreement about the jacket is unlikely to come from the witnesses comparing notes.",
+        "explanation": "The first sentence says the witnesses had never met, which removes the ordinary explanation for two accounts matching.",
+        "options": [
+          { "label": "Ա", "body": "Contradicted", "isCorrect": false },
+          { "label": "Բ", "body": "Supported", "isCorrect": true },
+          { "label": "Գ", "body": "Undecided", "isCorrect": false }
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_INF",
+    "format": "extended",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 3 (Questions 71-80), Matching & True/False/Not Stated Claims; taxonomy ENG_READ_INF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text. For each conclusion below, choose «Supported» if the text gives grounds for it, «Contradicted» if the text gives grounds against it, and «Undecided» if the text gives no grounds either way.\nThe bus company added a third morning service in September. In November it withdrew the new service and put an extra bus on the evening route instead.",
+    "explanation": "Moving a bus from one route to another is a judgement about where it is worth more; the word «withdrew» settles the second conclusion outright.",
+    "parts": [
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "The company judged the evening route the better use of a bus.",
+        "options": [
+          { "label": "Ա", "body": "Undecided", "isCorrect": false },
+          { "label": "Բ", "body": "Contradicted", "isCorrect": false },
+          { "label": "Գ", "body": "Supported", "isCorrect": true }
+        ]
+      },
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "The third morning service is still running.",
+        "options": [
+          { "label": "Ա", "body": "Undecided", "isCorrect": false },
+          { "label": "Բ", "body": "Contradicted", "isCorrect": true },
+          { "label": "Գ", "body": "Supported", "isCorrect": false }
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_INF",
+    "format": "extended",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 3 (Questions 71-80), Matching & True/False/Not Stated Claims; taxonomy ENG_READ_INF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text. For each conclusion below, choose «Supported» if the text gives grounds for it, «Contradicted» if the text gives grounds against it, and «Undecided» if the text gives no grounds either way.\nThe tin of paint in the shed was still sealed and the brushes lay where they had been left in April. The gate, however, had been repainted, in a colour the family had never used.",
+    "explanation": "Unused paint and untouched brushes rule the family out as the painters; who paid for the new colour is a separate question the text does not reach.",
+    "parts": [
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "Somebody other than the family painted the gate.",
+        "explanation": "The family's own paint is sealed and their brushes are undisturbed, yet the gate is painted — and in a colour that is not theirs.",
+        "options": [
+          { "label": "Ա", "body": "Supported", "isCorrect": true },
+          { "label": "Բ", "body": "Undecided", "isCorrect": false },
+          { "label": "Գ", "body": "Contradicted", "isCorrect": false }
+        ]
+      },
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "The family paid for the new colour themselves.",
+        "explanation": "That the family did not apply the paint says nothing about who bought it, so the text leaves this open.",
+        "options": [
+          { "label": "Ա", "body": "Supported", "isCorrect": false },
+          { "label": "Բ", "body": "Undecided", "isCorrect": true },
+          { "label": "Գ", "body": "Contradicted", "isCorrect": false }
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_INF",
+    "format": "extended",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 3 (Questions 71-80), Matching & True/False/Not Stated Claims; taxonomy ENG_READ_INF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text. For each conclusion below, choose «Supported» if the text gives grounds for it, «Contradicted» if the text gives grounds against it, and «Undecided» if the text gives no grounds either way.\nThe teacher collected the essays and read the opening paragraph of each before deciding the order in which to mark them. Two essays she put at the bottom of the pile.",
+    "explanation": "The text says what she read before ordering the pile, but never says what the order meant.",
+    "parts": [
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "The opening paragraph influenced the order of marking.",
+        "options": [
+          { "label": "Ա", "body": "Contradicted", "isCorrect": false },
+          { "label": "Բ", "body": "Supported", "isCorrect": true },
+          { "label": "Գ", "body": "Undecided", "isCorrect": false }
+        ]
+      },
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "The two essays at the bottom were the weakest.",
+        "options": [
+          { "label": "Ա", "body": "Contradicted", "isCorrect": false },
+          { "label": "Բ", "body": "Supported", "isCorrect": false },
+          { "label": "Գ", "body": "Undecided", "isCorrect": true }
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_INF",
+    "format": "extended",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 3 (Questions 71-80), Matching & True/False/Not Stated Claims; taxonomy ENG_READ_INF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text. For each conclusion below, choose «Supported» if the text gives grounds for it, «Contradicted» if the text gives grounds against it, and «Undecided» if the text gives no grounds either way.\nThe shop's sign says «open», the lights are on and the door is locked. A note taped inside reads «back in ten minutes», in ink that has run in the rain.",
+    "explanation": "Ink that has had time to run is evidence about how long the note has hung there, and a lit shop with a temporary note is not a shop that has shut down.",
+    "parts": [
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "The note has been in the window for some time.",
+        "options": [
+          { "label": "Ա", "body": "Undecided", "isCorrect": false },
+          { "label": "Բ", "body": "Supported", "isCorrect": true },
+          { "label": "Գ", "body": "Contradicted", "isCorrect": false }
+        ]
+      },
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "The owner will return within ten minutes.",
+        "options": [
+          { "label": "Ա", "body": "Supported", "isCorrect": false },
+          { "label": "Բ", "body": "Contradicted", "isCorrect": false },
+          { "label": "Գ", "body": "Undecided", "isCorrect": true }
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_INF",
+    "format": "extended",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 3 (Questions 71-80), Matching & True/False/Not Stated Claims; taxonomy ENG_READ_INF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text. For each conclusion below, choose «Supported» if the text gives grounds for it, «Contradicted» if the text gives grounds against it, and «Undecided» if the text gives no grounds either way.\nIn every photograph from that summer the same young man stands at the edge of the group, and in none of them is he named on the back.",
+    "explanation": "Appearing in the photographs and being left out of the captions are two different facts; only one of them is evidence about who wrote the captions.",
+    "parts": [
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "Whoever wrote the captions may not have known who he was.",
+        "explanation": "He appears every time and is named none of them, which is what one would expect if the person writing could not put a name to him.",
+        "options": [
+          { "label": "Ա", "body": "Supported", "isCorrect": true },
+          { "label": "Բ", "body": "Contradicted", "isCorrect": false },
+          { "label": "Գ", "body": "Undecided", "isCorrect": false }
+        ]
+      },
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "The young man was a member of the family.",
+        "explanation": "Standing in the photographs places him with the group but says nothing about how he was related to it.",
+        "options": [
+          { "label": "Ա", "body": "Supported", "isCorrect": false },
+          { "label": "Բ", "body": "Contradicted", "isCorrect": false },
+          { "label": "Գ", "body": "Undecided", "isCorrect": true }
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_INF",
+    "format": "extended",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 3 (Questions 71-80), Matching & True/False/Not Stated Claims; taxonomy ENG_READ_INF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text. For each conclusion below, choose «Supported» if the text gives grounds for it, «Contradicted» if the text gives grounds against it, and «Undecided» if the text gives no grounds either way.\nThe proposal was circulated on Friday. By Monday three of the five members had replied in support, and the chair announced that the matter was settled.",
+    "explanation": "Three of five is a majority and the replies came before the announcement; what the other two thought is never recorded.",
+    "parts": [
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "The two remaining members were against the proposal.",
+        "options": [
+          { "label": "Ա", "body": "Undecided", "isCorrect": true },
+          { "label": "Բ", "body": "Contradicted", "isCorrect": false },
+          { "label": "Գ", "body": "Supported", "isCorrect": false }
+        ]
+      },
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "A majority had answered before the chair spoke.",
+        "options": [
+          { "label": "Ա", "body": "Supported", "isCorrect": true },
+          { "label": "Բ", "body": "Contradicted", "isCorrect": false },
+          { "label": "Գ", "body": "Undecided", "isCorrect": false }
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_INF",
+    "format": "extended",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 3 (Questions 71-80), Matching & True/False/Not Stated Claims; taxonomy ENG_READ_INF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text. For each conclusion below, choose «Supported» if the text gives grounds for it, «Contradicted» if the text gives grounds against it, and «Undecided» if the text gives no grounds either way.\nThe library's copy of the atlas falls open at the same page every time. The corner of that page is worn soft and the binding there is cracked.",
+    "explanation": "Wear is a record of use, so it supports a claim about that page; it says nothing about the age of the book relative to any other.",
+    "parts": [
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "The atlas is the oldest book in the library.",
+        "explanation": "Wear on one page tells us how often that page was opened, not how long the volume has existed.",
+        "options": [
+          { "label": "Ա", "body": "Contradicted", "isCorrect": false },
+          { "label": "Բ", "body": "Supported", "isCorrect": false },
+          { "label": "Գ", "body": "Undecided", "isCorrect": true }
+        ]
+      },
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "That page has been consulted more than the others.",
+        "explanation": "A soft corner, a cracked binding and a book that falls open there are three signs of the same repeated handling.",
+        "options": [
+          { "label": "Ա", "body": "Contradicted", "isCorrect": false },
+          { "label": "Բ", "body": "Supported", "isCorrect": true },
+          { "label": "Գ", "body": "Undecided", "isCorrect": false }
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_READ_INF",
+    "format": "extended",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 3 (Questions 71-80), Matching & True/False/Not Stated Claims; taxonomy ENG_READ_INF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Read the text. For each conclusion below, choose «Supported» if the text gives grounds for it, «Contradicted» if the text gives grounds against it, and «Undecided» if the text gives no grounds either way.\nThe company's annual report gives eleven pages to the new logo and one paragraph to the fall in sales. The fall is described there as «a market-wide adjustment».",
+    "explanation": "The page count is evidence about the report's proportions; the quoted phrase is the report's own claim, which the text neither endorses nor tests.",
+    "parts": [
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "The report gives the fall in sales the weight it deserves.",
+        "explanation": "Eleven pages against one paragraph is the whole of the evidence here, and it points the other way.",
+        "options": [
+          { "label": "Ա", "body": "Supported", "isCorrect": false },
+          { "label": "Բ", "body": "Contradicted", "isCorrect": true },
+          { "label": "Գ", "body": "Undecided", "isCorrect": false }
+        ]
+      },
+      {
+        "format": "mcq",
+        "pointValue": 0.5,
+        "stem": "Sales fell at other companies in the same market.",
+        "explanation": "The phrase «a market-wide adjustment» is what the report says, not something the text confirms, so the reader has no independent grounds either way.",
+        "options": [
+          { "label": "Ա", "body": "Supported", "isCorrect": false },
+          { "label": "Բ", "body": "Contradicted", "isCorrect": false },
+          { "label": "Գ", "body": "Undecided", "isCorrect": true }
+        ]
+      }
+    ]
+  }
+]

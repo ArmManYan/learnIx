@@ -1,0 +1,428 @@
+{
+  "$comment": [
+    "Paper specifications for the ATC unified entrance examinations, as supplied",
+    "with the LX-2 ticket. Section names, counts and point values are reproduced",
+    "from the source configurations without adjustment.",
+    "",
+    "`isVerified: true` means the section/point structure came from the guide.",
+    "Subjects whose supplied figures do not balance are listed under",
+    "`unverifiedSubjects` and are seeded WITHOUT a blueprint until the numbers are",
+    "confirmed. See docs/lx2-source-data-discrepancies.md."
+  ],
+  "source": "ATC unified examination guides / atc.am, as supplied in the LX-2 ticket (2026-08-26)",
+  "subjects": [
+    {
+      "code": "MATH",
+      "nameHy": "Մաթեմատիկա",
+      "nameEn": "Mathematics",
+      "sortOrder": 10,
+      "taxonomyFile": "MATH.csv",
+      "blueprint": {
+        "code": "ATC_MATH_UNIFIED",
+        "name": "Միասնական քննություն — Մաթեմատիկա",
+        "status": "active",
+        "isVerified": true,
+        "sourceSpec": "ATC Unified Exam Mathematics Guide — test structure and scoring conversion manual",
+        "conversionTableRef": "ATC_MATH_CONVERSION_V1",
+        "durationMinutes": 180,
+        "totalItemCount": 45,
+        "totalPointValue": 50,
+        "finalScaleMin": 0,
+        "finalScaleMax": 20,
+        "allowNegativeMarking": false,
+        "sections": [
+          { "ordinal": 1, "name": "Multiple Choice (Questions 1-32)", "format": "mcq", "itemCount": 32, "pointsPerItem": 1 },
+          { "ordinal": 2, "name": "Short Answer / Numerical Entry (Questions 33-44)", "format": "short_answer", "itemCount": 12, "pointsPerItem": 1 },
+          { "ordinal": 3, "name": "Structured Multi-Claim Task (Question 45)", "format": "extended", "itemCount": 1, "pointsPerItem": 6 }
+        ]
+      },
+      "topicWeightedBlueprint": {
+        "code": "LX_MATH_TOPIC_WEIGHTED",
+        "name": "LearnIx — Մաթեմատիկա, ըստ թեմաների բաշխում",
+        "status": "draft",
+        "isVerified": false,
+        "notes": "PROVISIONAL. The ATC guide publishes section structure but not a topic distribution. These weights are ours and must be replaced by a pass over past papers before this blueprint goes active.",
+        "sourceSpec": "ATC Unified Exam Mathematics Guide — section structure; topic weights authored by LearnIx",
+        "conversionTableRef": "ATC_MATH_CONVERSION_V1",
+        "durationMinutes": 180,
+        "totalItemCount": 45,
+        "totalPointValue": 50,
+        "finalScaleMin": 0,
+        "finalScaleMax": 20,
+        "allowNegativeMarking": false,
+        "sections": [
+          {
+            "ordinal": 1,
+            "name": "Multiple Choice (Questions 1-32)",
+            "format": "mcq",
+            "itemCount": 32,
+            "pointsPerItem": 1,
+            "rules": [
+              { "topicCode": "MATH_NUM",  "difficulty": "easy",   "itemCount": 3 },
+              { "topicCode": "MATH_NUM",  "difficulty": "medium", "itemCount": 3 },
+              { "topicCode": "MATH_NUM",  "difficulty": "hard",   "itemCount": 1 },
+              { "topicCode": "MATH_EQ",   "difficulty": "easy",   "itemCount": 3 },
+              { "topicCode": "MATH_EQ",   "difficulty": "medium", "itemCount": 4 },
+              { "topicCode": "MATH_EQ",   "difficulty": "hard",   "itemCount": 2 },
+              { "topicCode": "MATH_FUNC", "difficulty": "easy",   "itemCount": 2 },
+              { "topicCode": "MATH_FUNC", "difficulty": "medium", "itemCount": 3 },
+              { "topicCode": "MATH_FUNC", "difficulty": "hard",   "itemCount": 1 },
+              { "topicCode": "MATH_GEO",  "difficulty": "easy",   "itemCount": 3 },
+              { "topicCode": "MATH_GEO",  "difficulty": "medium", "itemCount": 3 },
+              { "topicCode": "MATH_GEO",  "difficulty": "hard",   "itemCount": 2 },
+              { "topicCode": "MATH_COMB", "difficulty": "easy",   "itemCount": 1 },
+              { "topicCode": "MATH_COMB", "difficulty": "medium", "itemCount": 1 }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "name": "Short Answer / Numerical Entry (Questions 33-44)",
+            "format": "short_answer",
+            "itemCount": 12,
+            "pointsPerItem": 1,
+            "rules": [
+              { "topicCode": "MATH_NUM",  "itemCount": 2 },
+              { "topicCode": "MATH_EQ",   "itemCount": 4 },
+              { "topicCode": "MATH_FUNC", "itemCount": 2 },
+              { "topicCode": "MATH_GEO",  "itemCount": 3 },
+              { "topicCode": "MATH_COMB", "itemCount": 1 }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "name": "Structured Multi-Claim Task (Question 45)",
+            "format": "extended",
+            "itemCount": 1,
+            "pointsPerItem": 6,
+            "rules": [
+              { "topicCode": "MATH_EQ", "itemCount": 1, "pointsPerItem": 6 }
+            ]
+          }
+        ]
+      }
+    },
+
+    {
+      "code": "ARM_LANG_LIT",
+      "nameHy": "Հայոց լեզու և հայ գրականություն",
+      "nameEn": "Armenian Language and Literature",
+      "sortOrder": 20,
+      "taxonomyFile": "ARM_LANG_LIT.csv",
+      "blueprint": {
+        "code": "ATC_ARM_LANG_LIT_UNIFIED",
+        "name": "Միասնական քննություն — Հայոց լեզու և հայ գրականություն",
+        "status": "active",
+        "isVerified": true,
+        "sourceSpec": "ԳԹԿ թեստային կառուցվածք / ԳԹԿ գնահատման համակարգ",
+        "conversionTableRef": "ATC_ARM_LANG_CONVERSION_V1",
+        "durationMinutes": 180,
+        "totalItemCount": 80,
+        "totalPointValue": 80,
+        "finalScaleMin": 0,
+        "finalScaleMax": 20,
+        "allowNegativeMarking": false,
+        "sections": [
+          { "ordinal": 1, "name": "Armenian Language Tasks (Questions 1-50)", "format": "mcq", "itemCount": 50, "pointsPerItem": 1 },
+          { "ordinal": 2, "name": "Literature Tasks (Questions 51-70)", "format": "mcq", "itemCount": 20, "pointsPerItem": 1 },
+          { "ordinal": 3, "name": "Structured Matching & True/False Tasks (Questions 71-80)", "format": null, "itemCount": 10, "pointsPerItem": 1 }
+        ]
+      }
+    },
+
+    {
+      "code": "ARM_HIST",
+      "nameHy": "Հայոց պատմություն",
+      "nameEn": "Armenian History",
+      "sortOrder": 30,
+      "taxonomyFile": "ARM_HIST.csv",
+      "blueprint": {
+        "code": "ATC_ARM_HIST_UNIFIED",
+        "name": "Միասնական քննություն — Հայոց պատմություն",
+        "status": "active",
+        "isVerified": true,
+        "sourceSpec": "ATC History Test Structure Guidelines / Official Scoring Conversion Manual",
+        "conversionTableRef": "ATC_ARM_HIST_CONVERSION_V1",
+        "durationMinutes": 180,
+        "totalItemCount": 80,
+        "totalPointValue": 80,
+        "finalScaleMin": 0,
+        "finalScaleMax": 20,
+        "allowNegativeMarking": false,
+        "sections": [
+          { "ordinal": 1, "name": "Multiple Choice Fact-Based Questions (Questions 1-50)", "format": "mcq", "itemCount": 50, "pointsPerItem": 1 },
+          { "ordinal": 2, "name": "Chronology, Matching & Short Answer (Questions 51-70)", "format": null, "itemCount": 20, "pointsPerItem": 1 },
+          { "ordinal": 3, "name": "Structured Historical Claims / Evaluation (Questions 71-80)", "format": null, "itemCount": 10, "pointsPerItem": 1 }
+        ]
+      }
+    },
+
+    {
+      "code": "ENG",
+      "nameHy": "Անգլերեն",
+      "nameEn": "English Language",
+      "sortOrder": 40,
+      "taxonomyFile": "ENG.csv",
+      "blueprint": {
+        "code": "ATC_ENG_UNIFIED",
+        "name": "Միասնական քննություն — Անգլերեն",
+        "status": "active",
+        "isVerified": true,
+        "sourceSpec": "ATC English Test Structure Guidelines / Official Scoring Manual",
+        "conversionTableRef": "ATC_ENG_LANG_CONVERSION_V1",
+        "durationMinutes": 180,
+        "totalItemCount": 80,
+        "totalPointValue": 80,
+        "finalScaleMin": 0,
+        "finalScaleMax": 20,
+        "allowNegativeMarking": false,
+        "sections": [
+          { "ordinal": 1, "name": "Reading Comprehension & Multiple Choice (Questions 1-50)", "format": "mcq", "itemCount": 50, "pointsPerItem": 1 },
+          { "ordinal": 2, "name": "Grammar & Vocabulary Gap Filling (Questions 51-70)", "format": null, "itemCount": 20, "pointsPerItem": 1 },
+          { "ordinal": 3, "name": "Matching & True/False/Not Stated Claims (Questions 71-80)", "format": null, "itemCount": 10, "pointsPerItem": 1 }
+        ]
+      },
+      "topicWeightedBlueprint": {
+        "code": "LX_ENG_TOPIC_WEIGHTED",
+        "name": "LearnIx — Անգլերեն, ըստ թեմաների բաշխում",
+        "status": "draft",
+        "isVerified": false,
+        "notes": "PROVISIONAL, on two counts. (1) The ATC guide publishes section structure but not a topic distribution; these weights are ours, argued from the section names and from what the taxonomy strands cover, not counted off past papers. (2) The guide leaves sections 2 and 3 without a stated item format; short_answer and extended are our reading of 'gap filling' and 'matching / true-false-not-stated'. Both must be replaced by a pass over past papers before this blueprint goes active. Section structure, counts and points are unchanged from ATC_ENG_UNIFIED.",
+        "sourceSpec": "ATC English Test Structure Guidelines / Official Scoring Manual — section structure; topic weights and section formats authored by LearnIx",
+        "conversionTableRef": "ATC_ENG_LANG_CONVERSION_V1",
+        "durationMinutes": 180,
+        "totalItemCount": 80,
+        "totalPointValue": 80,
+        "finalScaleMin": 0,
+        "finalScaleMax": 20,
+        "allowNegativeMarking": false,
+        "sections": [
+          {
+            "ordinal": 1,
+            "name": "Reading Comprehension & Multiple Choice (Questions 1-50)",
+            "format": "mcq",
+            "itemCount": 50,
+            "pointsPerItem": 1,
+            "rules": [
+              { "topicCode": "ENG_READ_MAIN",   "difficulty": "easy",   "itemCount": 2 },
+              { "topicCode": "ENG_READ_MAIN",   "difficulty": "medium", "itemCount": 3 },
+              { "topicCode": "ENG_READ_MAIN",   "difficulty": "hard",   "itemCount": 1 },
+              { "topicCode": "ENG_READ_INF",    "difficulty": "medium", "itemCount": 3 },
+              { "topicCode": "ENG_READ_INF",    "difficulty": "hard",   "itemCount": 2 },
+              { "topicCode": "ENG_GRAM_TENSE",  "difficulty": "easy",   "itemCount": 2 },
+              { "topicCode": "ENG_GRAM_TENSE",  "difficulty": "medium", "itemCount": 2 },
+              { "topicCode": "ENG_GRAM_TENSE",  "difficulty": "hard",   "itemCount": 1 },
+              { "topicCode": "ENG_GRAM_PASS",   "difficulty": "easy",   "itemCount": 1 },
+              { "topicCode": "ENG_GRAM_PASS",   "difficulty": "medium", "itemCount": 2 },
+              { "topicCode": "ENG_GRAM_DIR",    "difficulty": "easy",   "itemCount": 1 },
+              { "topicCode": "ENG_GRAM_DIR",    "difficulty": "medium", "itemCount": 2 },
+              { "topicCode": "ENG_GRAM_MOD",    "difficulty": "easy",   "itemCount": 1 },
+              { "topicCode": "ENG_GRAM_MOD",    "difficulty": "medium", "itemCount": 2 },
+              { "topicCode": "ENG_GRAM_COND",   "difficulty": "easy",   "itemCount": 1 },
+              { "topicCode": "ENG_GRAM_COND",   "difficulty": "medium", "itemCount": 2 },
+              { "topicCode": "ENG_GRAM_COND",   "difficulty": "hard",   "itemCount": 1 },
+              { "topicCode": "ENG_VOCAB_SYN",   "difficulty": "easy",   "itemCount": 2 },
+              { "topicCode": "ENG_VOCAB_SYN",   "difficulty": "medium", "itemCount": 2 },
+              { "topicCode": "ENG_VOCAB_CTX",   "difficulty": "easy",   "itemCount": 1 },
+              { "topicCode": "ENG_VOCAB_CTX",   "difficulty": "medium", "itemCount": 2 },
+              { "topicCode": "ENG_VOCAB_CTX",   "difficulty": "hard",   "itemCount": 1 },
+              { "topicCode": "ENG_VOCAB_CONF",  "difficulty": "easy",   "itemCount": 1 },
+              { "topicCode": "ENG_VOCAB_CONF",  "difficulty": "medium", "itemCount": 2 },
+              { "topicCode": "ENG_USAGE_PREP",  "difficulty": "easy",   "itemCount": 2 },
+              { "topicCode": "ENG_USAGE_PREP",  "difficulty": "medium", "itemCount": 2 },
+              { "topicCode": "ENG_USAGE_ERR",   "difficulty": "easy",   "itemCount": 1 },
+              { "topicCode": "ENG_USAGE_ERR",   "difficulty": "medium", "itemCount": 2 },
+              { "topicCode": "ENG_USAGE_CLOZE", "difficulty": "medium", "itemCount": 2 },
+              { "topicCode": "ENG_USAGE_CLOZE", "difficulty": "hard",   "itemCount": 1 }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "name": "Grammar & Vocabulary Gap Filling (Questions 51-70)",
+            "format": "short_answer",
+            "itemCount": 20,
+            "pointsPerItem": 1,
+            "rules": [
+              { "topicCode": "ENG_GRAM_TENSE",  "itemCount": 3 },
+              { "topicCode": "ENG_GRAM_PASS",   "itemCount": 2 },
+              { "topicCode": "ENG_GRAM_DIR",    "itemCount": 2 },
+              { "topicCode": "ENG_GRAM_MOD",    "itemCount": 2 },
+              { "topicCode": "ENG_GRAM_COND",   "itemCount": 2 },
+              { "topicCode": "ENG_VOCAB_CTX",   "itemCount": 2 },
+              { "topicCode": "ENG_VOCAB_CONF",  "itemCount": 2 },
+              { "topicCode": "ENG_USAGE_PREP",  "itemCount": 3 },
+              { "topicCode": "ENG_USAGE_CLOZE", "itemCount": 2 }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "name": "Matching & True/False/Not Stated Claims (Questions 71-80)",
+            "format": "extended",
+            "itemCount": 10,
+            "pointsPerItem": 1,
+            "rules": [
+              { "topicCode": "ENG_READ_MAIN", "itemCount": 4 },
+              { "topicCode": "ENG_READ_INF",  "itemCount": 4 },
+              { "topicCode": "ENG_VOCAB_SYN", "itemCount": 2 }
+            ]
+          }
+        ]
+      }
+    },
+
+    {
+      "code": "RUS",
+      "nameHy": "Ռուսաց լեզու",
+      "nameEn": "Russian Language",
+      "sortOrder": 50,
+      "taxonomyFile": "RUS.csv",
+      "blueprint": {
+        "code": "ATC_RUS_UNIFIED",
+        "name": "Միասնական քննություն — Ռուսաց լեզու",
+        "status": "active",
+        "isVerified": true,
+        "sourceSpec": "ATC Russian Test Structure Guidelines / Official Scoring Manual",
+        "conversionTableRef": "ATC_RUS_LANG_CONVERSION_V1",
+        "durationMinutes": 180,
+        "totalItemCount": 80,
+        "totalPointValue": 80,
+        "finalScaleMin": 0,
+        "finalScaleMax": 20,
+        "allowNegativeMarking": false,
+        "sections": [
+          { "ordinal": 1, "name": "Reading Comprehension & Multiple Choice (Questions 1-50)", "format": "mcq", "itemCount": 50, "pointsPerItem": 1 },
+          { "ordinal": 2, "name": "Grammar, Orthography & Vocabulary (Questions 51-70)", "format": null, "itemCount": 20, "pointsPerItem": 1 },
+          { "ordinal": 3, "name": "Matching & Structured True/False Claims (Questions 71-80)", "format": null, "itemCount": 10, "pointsPerItem": 1 }
+        ]
+      }
+    },
+
+    {
+      "code": "GER",
+      "nameHy": "Գերմաներեն",
+      "nameEn": "German Language",
+      "sortOrder": 60,
+      "taxonomyFile": "GER.csv",
+      "blueprint": {
+        "code": "ATC_GER_UNIFIED",
+        "name": "Միասնական քննություն — Գերմաներեն",
+        "status": "active",
+        "isVerified": true,
+        "sourceSpec": "ԳԹԿ թեստային կառուցվածք / ԳԹԿ գնահատման ուղեցույց",
+        "conversionTableRef": "ATC_GER_LANG_CONVERSION_V1",
+        "durationMinutes": 180,
+        "totalItemCount": 80,
+        "totalPointValue": 80,
+        "finalScaleMin": 0,
+        "finalScaleMax": 20,
+        "allowNegativeMarking": false,
+        "sections": [
+          { "ordinal": 1, "name": "Reading Comprehension & Multiple Choice (Questions 1-50)", "format": "mcq", "itemCount": 50, "pointsPerItem": 1 },
+          { "ordinal": 2, "name": "Grammar & Vocabulary Gap Filling (Questions 51-70)", "format": null, "itemCount": 20, "pointsPerItem": 1 },
+          { "ordinal": 3, "name": "Matching & Richtig/Falsch Claims (Questions 71-80)", "format": null, "itemCount": 10, "pointsPerItem": 1 }
+        ]
+      }
+    },
+
+    {
+      "code": "FRE",
+      "nameHy": "Ֆրանսերեն",
+      "nameEn": "French Language",
+      "sortOrder": 70,
+      "taxonomyFile": "FRE.csv",
+      "blueprint": {
+        "code": "ATC_FRE_UNIFIED",
+        "name": "Միասնական քննություն — Ֆրանսերեն",
+        "status": "active",
+        "isVerified": true,
+        "sourceSpec": "ԳԹԿ Ֆրանսերենի թեստի կառուցվածք / ԳԹԿ գնահատման ուղեցույց",
+        "conversionTableRef": "ATC_FRE_LANG_CONVERSION_V1",
+        "durationMinutes": 180,
+        "totalItemCount": 80,
+        "totalPointValue": 80,
+        "finalScaleMin": 0,
+        "finalScaleMax": 20,
+        "allowNegativeMarking": false,
+        "sections": [
+          { "ordinal": 1, "name": "Reading Comprehension & Multiple Choice (Questions 1-50)", "format": "mcq", "itemCount": 50, "pointsPerItem": 1 },
+          { "ordinal": 2, "name": "Grammar & Vocabulary Gap Filling (Questions 51-70)", "format": null, "itemCount": 20, "pointsPerItem": 1 },
+          { "ordinal": 3, "name": "Matching & Vrai/Faux Claims (Questions 71-80)", "format": null, "itemCount": 10, "pointsPerItem": 1 }
+        ]
+      }
+    },
+
+    {
+      "code": "CHEM",
+      "nameHy": "Քիմիա",
+      "nameEn": "Chemistry",
+      "sortOrder": 80,
+      "taxonomyFile": "CHEM.csv",
+      "blueprint": {
+        "code": "ATC_CHEM_UNIFIED",
+        "name": "Միասնական քննություն — Քիմիա",
+        "status": "active",
+        "isVerified": true,
+        "sourceSpec": "ATC Chemistry Test Structure Guidelines / Official Scoring Conversion Manual",
+        "conversionTableRef": "ATC_CHEMISTRY_CONVERSION_V1",
+        "durationMinutes": 180,
+        "totalItemCount": 55,
+        "totalPointValue": 80,
+        "finalScaleMin": 0,
+        "finalScaleMax": 20,
+        "allowNegativeMarking": false,
+        "sections": [
+          { "ordinal": 1, "name": "Multiple Choice Theoretical Questions (Questions 1-35)", "format": "mcq", "itemCount": 35, "pointsPerItem": 1 },
+          { "ordinal": 2, "name": "Short Answer & Calculation Problems (Questions 36-50)", "format": "short_answer", "itemCount": 15, "pointsPerItem": 2 },
+          { "ordinal": 3, "name": "Matching Tasks & Multi-Claim Evaluation (Questions 51-55)", "format": "extended", "itemCount": 5, "pointsPerItem": 3 }
+        ]
+      }
+    },
+
+    {
+      "code": "GEO",
+      "nameHy": "Աշխարհագրություն",
+      "nameEn": "Geography",
+      "sortOrder": 90,
+      "taxonomyFile": null,
+      "taxonomyNote": "No taxonomy CSV was supplied for Geography. The subject and its blueprint are seeded, but no items can be authored until the strand/topic list arrives from the ATC guide.",
+      "blueprint": {
+        "code": "ATC_GEO_UNIFIED",
+        "name": "Միասնական քննություն — Աշխարհագրություն",
+        "status": "active",
+        "isVerified": true,
+        "sourceSpec": "ԳԹԿ Աշխարհագրության թեստի կառուցվածք / ԳԹԿ գնահատման ուղեցույց",
+        "conversionTableRef": "ATC_GEOGRAPHY_CONVERSION_V1",
+        "durationMinutes": 180,
+        "totalItemCount": 60,
+        "totalPointValue": 80,
+        "finalScaleMin": 0,
+        "finalScaleMax": 20,
+        "allowNegativeMarking": false,
+        "sections": [
+          { "ordinal": 1, "name": "Multiple Choice Questions (Questions 1-40)", "format": "mcq", "itemCount": 40, "pointsPerItem": 1 },
+          { "ordinal": 2, "name": "Short Answer & Mapping Tasks (Questions 41-54)", "format": "short_answer", "itemCount": 14, "pointsPerItem": 2 },
+          { "ordinal": 3, "name": "Matching & Multi-Claim Evaluation (Questions 55-60)", "format": "extended", "itemCount": 6, "pointsPerItem": 2 }
+        ]
+      }
+    },
+
+    {
+      "code": "PHYS",
+      "nameHy": "Ֆիզիկա",
+      "nameEn": "Physics",
+      "sortOrder": 100,
+      "taxonomyFile": "PHYS.csv",
+      "blueprint": null,
+      "blueprintBlockedReason": "Supplied section 3 is 6 questions at 1.16 points = 6.96, but declares 7 and needs 7 for the paper to reach 80. Point values must be exact. See docs/lx2-source-data-discrepancies.md."
+    },
+
+    {
+      "code": "BIO",
+      "nameHy": "Կենսաբանություն",
+      "nameEn": "Biology",
+      "sortOrder": 110,
+      "taxonomyFile": "BIO.csv",
+      "blueprint": null,
+      "blueprintBlockedReason": "Supplied section 2 is 19 questions at 1 point = 19, but declares 23. The sections total 76, not the declared 80. See docs/lx2-source-data-discrepancies.md."
+    }
+  ]
+}

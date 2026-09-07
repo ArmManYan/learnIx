@@ -1,0 +1,143 @@
+[
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_TENSE",
+    "format": "short_answer",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_GRAM_TENSE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with the correct form of «go»: Last night we ___ to the theatre with our class.",
+    "explanation": "«Last night» fixes the action in finished past time, so the past simple is required.",
+    "acceptedAnswers": [
+      { "value": "went", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_TENSE",
+    "format": "short_answer",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_GRAM_TENSE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with the correct form of «be» in the present simple: The scissors ___ on the table.",
+    "explanation": "«Scissors» is a plural noun and takes a plural verb.",
+    "acceptedAnswers": [
+      { "value": "are", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_TENSE",
+    "format": "short_answer",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_GRAM_TENSE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with the correct form of «rain»: Take your coat — look, it ___ again.",
+    "explanation": "«Look» points at this moment, which the present continuous expresses.",
+    "acceptedAnswers": [
+      { "value": "is raining", "matchMode": "normalized", "isPrimary": true },
+      { "value": "'s raining", "matchMode": "normalized", "note": "contracted form" }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_TENSE",
+    "format": "short_answer",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_GRAM_TENSE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with the correct form of «write»: She ___ three letters since Monday morning.",
+    "explanation": "«Since» measures a period running up to now, which the present perfect expresses.",
+    "acceptedAnswers": [
+      { "value": "has written", "matchMode": "normalized", "isPrimary": true },
+      { "value": "'s written", "matchMode": "normalized", "note": "contracted form" }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_TENSE",
+    "format": "short_answer",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_GRAM_TENSE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with the correct form of «leave»: By the time I arrived, the last guests ___.",
+    "explanation": "Of two past events the earlier takes the past perfect.",
+    "acceptedAnswers": [
+      { "value": "had left", "matchMode": "normalized", "isPrimary": true },
+      { "value": "'d left", "matchMode": "normalized", "note": "contracted form" }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_TENSE",
+    "format": "short_answer",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_GRAM_TENSE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with the correct form of «know»: I ___ him since we were at school together.",
+    "explanation": "«Know» is a state verb, so the present perfect simple is used rather than the continuous.",
+    "acceptedAnswers": [
+      { "value": "have known", "matchMode": "normalized", "isPrimary": true },
+      { "value": "'ve known", "matchMode": "normalized", "note": "contracted form" }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_TENSE",
+    "format": "short_answer",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_GRAM_TENSE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with the correct form of «be» in the present simple: Neither of the two answers ___ correct.",
+    "explanation": "«Neither of» is treated as singular in standard written English.",
+    "acceptedAnswers": [
+      { "value": "is", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_TENSE",
+    "format": "short_answer",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_GRAM_TENSE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with the correct form of «finish»: By this time next year she ___ her studies at the conservatory.",
+    "explanation": "The sentence looks forward to a future point and treats the action as complete by then, which is the future perfect.",
+    "acceptedAnswers": [
+      { "value": "will have finished", "matchMode": "normalized", "isPrimary": true },
+      { "value": "'ll have finished", "matchMode": "normalized", "note": "contracted form" }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_TENSE",
+    "format": "short_answer",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_GRAM_TENSE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with the correct form of «wait»: They ___ for two hours when the train finally pulled in.",
+    "explanation": "The waiting had been going on continuously up to the moment the train arrived, which the past perfect continuous expresses.",
+    "acceptedAnswers": [
+      { "value": "had been waiting", "matchMode": "normalized", "isPrimary": true },
+      { "value": "'d been waiting", "matchMode": "normalized", "note": "contracted form" }
+    ]
+  }
+]

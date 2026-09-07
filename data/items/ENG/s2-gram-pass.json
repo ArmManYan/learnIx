@@ -1,0 +1,94 @@
+[
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_PASS",
+    "format": "short_answer",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_GRAM_PASS",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with the past simple passive of «build»: The monastery ___ in the tenth century.",
+    "explanation": "A finished past action with no stated agent takes «was» plus the past participle.",
+    "acceptedAnswers": [
+      { "value": "was built", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_PASS",
+    "format": "short_answer",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_GRAM_PASS",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with the present simple passive of «speak»: English ___ in more than fifty countries.",
+    "explanation": "A general present-time fact about the subject being acted on takes «is» plus the past participle.",
+    "acceptedAnswers": [
+      { "value": "is spoken", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_PASS",
+    "format": "short_answer",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_GRAM_PASS",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with the present continuous passive of «repair»: The mountain road ___ at the moment.",
+    "explanation": "An action in progress now, done to the subject, takes «is being» plus the past participle.",
+    "acceptedAnswers": [
+      { "value": "is being repaired", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_PASS",
+    "format": "short_answer",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_GRAM_PASS",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with the present perfect passive of «invite»: We ___ to the wedding in Dilijan.",
+    "explanation": "A past action whose result holds now takes «have been» plus the past participle.",
+    "acceptedAnswers": [
+      { "value": "have been invited", "matchMode": "normalized", "isPrimary": true },
+      { "value": "'ve been invited", "matchMode": "normalized", "note": "contracted form" }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_PASS",
+    "format": "short_answer",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_GRAM_PASS",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap using «must» and the passive of «finish»: The work ___ before Friday afternoon.",
+    "explanation": "After a modal the passive is «be» plus the past participle, with no change for person or number.",
+    "acceptedAnswers": [
+      { "value": "must be finished", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_PASS",
+    "format": "short_answer",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_GRAM_PASS",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with the past perfect passive of «steal»: The car ___ long before the police arrived.",
+    "explanation": "The theft precedes another past event, so the passive takes «had been» plus the past participle.",
+    "acceptedAnswers": [
+      { "value": "had been stolen", "matchMode": "normalized", "isPrimary": true },
+      { "value": "'d been stolen", "matchMode": "normalized", "note": "contracted form" }
+    ]
+  }
+]

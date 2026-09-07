@@ -1,0 +1,164 @@
+[
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_CLOZE",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_USAGE_CLOZE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Choose the word that best fills the gap: The library closes at six from Monday to Friday. ___, on Saturdays it stays open until eight.",
+    "explanation": "The second sentence sets a different arrangement against the first, which calls for a contrasting linker.",
+    "options": [
+      { "label": "Ա", "body": "However", "isCorrect": true },
+      { "label": "Բ", "body": "Therefore", "isCorrect": false },
+      { "label": "Գ", "body": "Because", "isCorrect": false },
+      { "label": "Դ", "body": "Similarly", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_CLOZE",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_USAGE_CLOZE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Choose the word that best fills the gap: The mountain road was blocked by snow. ___, we had to turn back and take the long route.",
+    "explanation": "The second sentence states a result of the first, so a consequence linker is needed.",
+    "options": [
+      { "label": "Ա", "body": "However", "isCorrect": false },
+      { "label": "Բ", "body": "Therefore", "isCorrect": true },
+      { "label": "Գ", "body": "Although", "isCorrect": false },
+      { "label": "Դ", "body": "Besides", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_CLOZE",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_USAGE_CLOZE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Choose the word that best fills the gap: The Cascade is a long flight of steps that climbs the hillside. From the top, visitors get a wide ___ over the city and, on a clear day, as far as Ararat.",
+    "explanation": "What you get from a high place, extending over a city and beyond, is what the eye takes in.",
+    "options": [
+      { "label": "Ա", "body": "journey", "isCorrect": false },
+      { "label": "Բ", "body": "distance", "isCorrect": false },
+      { "label": "Գ", "body": "view", "isCorrect": true },
+      { "label": "Դ", "body": "height", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_CLOZE",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_USAGE_CLOZE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Choose the word that best fills the gap: The museum was founded in 1921 with fewer than a hundred objects. Today it ___ more than twenty thousand.",
+    "explanation": "The sentence compares what the museum had then with what it has now, so the verb must be one of possession.",
+    "options": [
+      { "label": "Ա", "body": "builds", "isCorrect": false },
+      { "label": "Բ", "body": "spends", "isCorrect": false },
+      { "label": "Գ", "body": "costs", "isCorrect": false },
+      { "label": "Դ", "body": "holds", "isCorrect": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_CLOZE",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_USAGE_CLOZE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Choose the word that best fills the gap: Bees do not see red as we do. ___, they are drawn to blue and yellow flowers.",
+    "explanation": "The second sentence replaces what was denied in the first with what is true, which is the job of «instead».",
+    "options": [
+      { "label": "Ա", "body": "Instead", "isCorrect": true },
+      { "label": "Բ", "body": "Otherwise", "isCorrect": false },
+      { "label": "Գ", "body": "Moreover", "isCorrect": false },
+      { "label": "Դ", "body": "Meanwhile", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_CLOZE",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_USAGE_CLOZE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Choose the word that best fills the gap: The bridge was closed for repairs in March. It reopened three months ___, in June.",
+    "explanation": "The gap measures forward from a past point already named, which English marks with «later»; «ago» measures back from now.",
+    "options": [
+      { "label": "Ա", "body": "after", "isCorrect": false },
+      { "label": "Բ", "body": "later", "isCorrect": true },
+      { "label": "Գ", "body": "ago", "isCorrect": false },
+      { "label": "Դ", "body": "before", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_CLOZE",
+    "format": "mcq",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_USAGE_CLOZE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Choose the word that best fills the gap: Rain gauges are simple instruments, but their readings spoil easily: one placed under a tree records less water than one in the open. ___, where a gauge stands matters as much as what it measures.",
+    "explanation": "The final sentence draws a general conclusion from the example just given, so the linker must signal a consequence. A contrast linker would deny the example, and «for example» would announce a second illustration that never comes.",
+    "options": [
+      { "label": "Ա", "body": "Nevertheless", "isCorrect": false },
+      { "label": "Բ", "body": "Thus", "isCorrect": true },
+      { "label": "Գ", "body": "By contrast", "isCorrect": false },
+      { "label": "Դ", "body": "For example", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_CLOZE",
+    "format": "mcq",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_USAGE_CLOZE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Choose the word that best fills the gap: Early maps of the region were drawn from travellers' reports rather than from survey. They are useful less as guides to distance than as records of what a traveller ___ worth noting.",
+    "explanation": "The sentence contrasts measurement with judgement: if the maps are not records of distance, what they preserve is the traveller's opinion of what mattered. The other verbs put measurement back in.",
+    "options": [
+      { "label": "Ա", "body": "measured", "isCorrect": false },
+      { "label": "Բ", "body": "walked", "isCorrect": false },
+      { "label": "Գ", "body": "thought", "isCorrect": true },
+      { "label": "Դ", "body": "counted", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_CLOZE",
+    "format": "mcq",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_USAGE_CLOZE",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Choose the word that best fills the gap: The report was published almost in full: every chapter appeared ___ the two appendices dealing with costs.",
+    "explanation": "«Almost in full» promises a small omission, so the gap must introduce what was left out. «Including» and «alongside» would mean nothing was omitted, which contradicts «almost».",
+    "options": [
+      { "label": "Ա", "body": "including", "isCorrect": false },
+      { "label": "Բ", "body": "alongside", "isCorrect": false },
+      { "label": "Գ", "body": "concerning", "isCorrect": false },
+      { "label": "Դ", "body": "except", "isCorrect": true }
+    ]
+  }
+]

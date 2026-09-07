@@ -1,0 +1,218 @@
+[
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_PREP",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_USAGE_PREP",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: The meeting will start ___ nine o'clock.",
+    "explanation": "Clock times take «at»; «in» goes with longer periods and «on» with days and dates.",
+    "options": [
+      { "label": "Ա", "body": "at", "isCorrect": true },
+      { "label": "Բ", "body": "in", "isCorrect": false },
+      { "label": "Գ", "body": "on", "isCorrect": false },
+      { "label": "Դ", "body": "to", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_PREP",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_USAGE_PREP",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: We usually go to Tsaghkadzor ___ winter.",
+    "explanation": "Seasons, months and years take «in».",
+    "options": [
+      { "label": "Ա", "body": "on", "isCorrect": false },
+      { "label": "Բ", "body": "in", "isCorrect": true },
+      { "label": "Գ", "body": "at", "isCorrect": false },
+      { "label": "Դ", "body": "by", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_PREP",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_USAGE_PREP",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: The concert takes place ___ Friday evening.",
+    "explanation": "A named day, with or without a part of the day attached to it, takes «on».",
+    "options": [
+      { "label": "Ա", "body": "in", "isCorrect": false },
+      { "label": "Բ", "body": "at", "isCorrect": false },
+      { "label": "Գ", "body": "on", "isCorrect": true },
+      { "label": "Դ", "body": "to", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_PREP",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_USAGE_PREP",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: I have bought this present ___ my sister.",
+    "explanation": "The person a gift is intended to benefit takes «for»; «to» would mark a destination of movement.",
+    "options": [
+      { "label": "Ա", "body": "to", "isCorrect": false },
+      { "label": "Բ", "body": "at", "isCorrect": false },
+      { "label": "Գ", "body": "with", "isCorrect": false },
+      { "label": "Դ", "body": "for", "isCorrect": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_PREP",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_USAGE_PREP",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: He has been waiting ___ the bus for half an hour.",
+    "explanation": "The verb «wait» is followed by «for» before the thing awaited.",
+    "options": [
+      { "label": "Ա", "body": "to", "isCorrect": false },
+      { "label": "Բ", "body": "on", "isCorrect": false },
+      { "label": "Գ", "body": "at", "isCorrect": false },
+      { "label": "Դ", "body": "for", "isCorrect": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_PREP",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_USAGE_PREP",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: We travelled from Yerevan to Gyumri ___ train.",
+    "explanation": "Means of transport in general take «by», with no article after it.",
+    "options": [
+      { "label": "Ա", "body": "on", "isCorrect": false },
+      { "label": "Բ", "body": "with", "isCorrect": false },
+      { "label": "Գ", "body": "by", "isCorrect": true },
+      { "label": "Դ", "body": "in", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_PREP",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_USAGE_PREP",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: The report is divided ___ four short chapters.",
+    "explanation": "«Divide» takes «into», which marks the result of the division rather than a location.",
+    "options": [
+      { "label": "Ա", "body": "in", "isCorrect": false },
+      { "label": "Բ", "body": "on", "isCorrect": false },
+      { "label": "Գ", "body": "to", "isCorrect": false },
+      { "label": "Դ", "body": "into", "isCorrect": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_PREP",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_USAGE_PREP",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: She insisted ___ paying for the tickets herself.",
+    "explanation": "«Insist» is followed by «on» and then an -ing form.",
+    "options": [
+      { "label": "Ա", "body": "on", "isCorrect": true },
+      { "label": "Բ", "body": "in", "isCorrect": false },
+      { "label": "Գ", "body": "for", "isCorrect": false },
+      { "label": "Դ", "body": "at", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_PREP",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_USAGE_PREP",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: There is no substitute ___ steady daily practice.",
+    "explanation": "The noun «substitute» is followed by «for» before the thing replaced.",
+    "options": [
+      { "label": "Ա", "body": "for", "isCorrect": true },
+      { "label": "Բ", "body": "of", "isCorrect": false },
+      { "label": "Գ", "body": "to", "isCorrect": false },
+      { "label": "Դ", "body": "with", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_PREP",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_USAGE_PREP",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: My cousin is married ___ a doctor from Vanadzor.",
+    "explanation": "«Married» is followed by «to» before the person, even though Armenian uses a different case here.",
+    "options": [
+      { "label": "Ա", "body": "with", "isCorrect": false },
+      { "label": "Բ", "body": "on", "isCorrect": false },
+      { "label": "Գ", "body": "to", "isCorrect": true },
+      { "label": "Դ", "body": "at", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_PREP",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_USAGE_PREP",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: He was absent ___ school for a whole week.",
+    "explanation": "«Absent» is followed by «from», which marks the place someone is away from.",
+    "options": [
+      { "label": "Ա", "body": "in", "isCorrect": false },
+      { "label": "Բ", "body": "at", "isCorrect": false },
+      { "label": "Գ", "body": "of", "isCorrect": false },
+      { "label": "Դ", "body": "from", "isCorrect": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_USAGE_PREP",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_USAGE_PREP",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: The clerk was accused ___ losing the documents.",
+    "explanation": "«Accuse» takes «of»; the similar verb «charge» takes «with», which is where the mistake usually comes from.",
+    "options": [
+      { "label": "Ա", "body": "for", "isCorrect": false },
+      { "label": "Բ", "body": "of", "isCorrect": true },
+      { "label": "Գ", "body": "with", "isCorrect": false },
+      { "label": "Դ", "body": "in", "isCorrect": false }
+    ]
+  }
+]

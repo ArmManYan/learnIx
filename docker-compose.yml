@@ -1,0 +1,40 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: learnix-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: learnix
+      POSTGRES_PASSWORD: learnix
+      POSTGRES_DB: learnix
+      # Armenian content is sorted and compared in this database; keep the
+      # collation deterministic and Unicode-aware rather than inheriting the
+      # host locale.
+      POSTGRES_INITDB_ARGS: "--encoding=UTF8 --locale=C.UTF-8"
+    ports:
+      - "5432:5432"
+    volumes:
+      - learnix-pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U learnix -d learnix"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  # Shadow database for `prisma migrate diff` drift detection. The migration SQL
+  # is hand-authored (see docs/adr/0001), so Prisma must never be allowed to
+  # generate migrations against the real database.
+  postgres-shadow:
+    image: postgres:16-alpine
+    container_name: learnix-postgres-shadow
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: learnix
+      POSTGRES_PASSWORD: learnix
+      POSTGRES_DB: learnix_shadow
+      POSTGRES_INITDB_ARGS: "--encoding=UTF8 --locale=C.UTF-8"
+    ports:
+      - "5433:5432"
+
+volumes:
+  learnix-pgdata:

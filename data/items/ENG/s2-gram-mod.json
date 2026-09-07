@@ -1,0 +1,98 @@
+[
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_MOD",
+    "format": "short_answer",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_GRAM_MOD",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Rewrite with a modal. Parking here is forbidden. → You ___ park here.",
+    "explanation": "A prohibition is «must not»; an answer meaning «it is not necessary» would change the sense.",
+    "acceptedAnswers": [
+      { "value": "must not", "matchMode": "normalized", "isPrimary": true },
+      { "value": "mustn't", "matchMode": "normalized", "note": "contracted form" }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_MOD",
+    "format": "short_answer",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_GRAM_MOD",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Rewrite with a modal. It is a good idea for you to rest. → You ___ rest.",
+    "explanation": "Advice is expressed by «should»; «must» would turn the advice into an obligation.",
+    "acceptedAnswers": [
+      { "value": "should", "matchMode": "normalized", "isPrimary": true },
+      { "value": "ought to", "matchMode": "normalized", "note": "equivalent in this sentence" }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_MOD",
+    "format": "short_answer",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_GRAM_MOD",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Rewrite with a modal. It is not necessary for you to wait. → You ___ wait.",
+    "explanation": "Absence of obligation is «don't have to» or «needn't»; «mustn't» would forbid waiting.",
+    "acceptedAnswers": [
+      { "value": "don't have to", "matchMode": "normalized", "isPrimary": true },
+      { "value": "needn't", "matchMode": "normalized", "note": "equivalent" },
+      { "value": "do not have to", "matchMode": "normalized", "note": "full form" }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_MOD",
+    "format": "short_answer",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_GRAM_MOD",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Rewrite with ONE modal. I am sure she is at home — her car is outside. → She ___ be at home.",
+    "explanation": "A confident deduction from evidence is «must».",
+    "acceptedAnswers": [
+      { "value": "must", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_MOD",
+    "format": "short_answer",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_GRAM_MOD",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with ONE word: Was it necessary for you to pay at the door? → ___ you have to pay at the door?",
+    "explanation": "«Have to» forms its past question with the auxiliary «did», unlike a true modal.",
+    "acceptedAnswers": [
+      { "value": "Did", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_MOD",
+    "format": "short_answer",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_GRAM_MOD",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Rewrite with a modal. I am certain he did not see us. → He ___ have seen us.",
+    "explanation": "A negative deduction about the past is «can't have» or «couldn't have» plus the past participle. «Mustn't have» is not used for deduction in standard British English.",
+    "acceptedAnswers": [
+      { "value": "can't", "matchMode": "normalized", "isPrimary": true },
+      { "value": "cannot", "matchMode": "normalized", "note": "full form" },
+      { "value": "couldn't", "matchMode": "normalized", "note": "equally acceptable here" }
+    ]
+  }
+]

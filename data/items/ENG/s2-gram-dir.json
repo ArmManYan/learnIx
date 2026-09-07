@@ -1,0 +1,96 @@
+[
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_DIR",
+    "format": "short_answer",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_GRAM_DIR",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with ONE word: «I am busy», he said. → He said that he ___ busy.",
+    "explanation": "The present simple of «be» shifts back one step after a past reporting verb.",
+    "acceptedAnswers": [
+      { "value": "was", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_DIR",
+    "format": "short_answer",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_GRAM_DIR",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with ONE word: «We have arrived», they said. → They said that they ___ arrived.",
+    "explanation": "The present perfect auxiliary «have» becomes «had» under backshift.",
+    "acceptedAnswers": [
+      { "value": "had", "matchMode": "normalized", "isPrimary": true },
+      { "value": "'d", "matchMode": "normalized", "note": "contracted form" }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_DIR",
+    "format": "short_answer",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_GRAM_DIR",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with TWO words: «Open the door», she said. → She told me ___ the door.",
+    "explanation": "A command is reported with the infinitive marked by «to».",
+    "acceptedAnswers": [
+      { "value": "to open", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_DIR",
+    "format": "short_answer",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_GRAM_DIR",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with ONE word: «Do you speak French?» she asked. → She asked me ___ I spoke French.",
+    "explanation": "A yes/no question is reported with «if» or «whether»; both are accepted here.",
+    "acceptedAnswers": [
+      { "value": "if", "matchMode": "normalized", "isPrimary": true },
+      { "value": "whether", "matchMode": "normalized", "note": "equally correct in this position" }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_DIR",
+    "format": "short_answer",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_GRAM_DIR",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with ONE word: On Monday he said, «I will come tomorrow». → He said he ___ come the next day.",
+    "explanation": "«Will» becomes «would» when the reporting verb is in the past.",
+    "acceptedAnswers": [
+      { "value": "would", "matchMode": "normalized", "isPrimary": true },
+      { "value": "'d", "matchMode": "normalized", "note": "contracted form" }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_DIR",
+    "format": "short_answer",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_GRAM_DIR",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Fill the gap with ONE word: «I can't swim», she said. → She said that she ___ swim.",
+    "explanation": "«Can» shifts to «could», and the negative is carried on the modal: «couldn't». The full form «could not» is two words, so the one-word answer is the contraction.",
+    "acceptedAnswers": [
+      { "value": "couldn't", "matchMode": "normalized", "isPrimary": true },
+      { "value": "could not", "matchMode": "normalized", "note": "full form; accepted although the instruction asks for one word" }
+    ]
+  }
+]

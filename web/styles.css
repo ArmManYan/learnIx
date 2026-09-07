@@ -1,0 +1,554 @@
+/*
+ * LX-6 — student exam UI.
+ *
+ * Mobile-first and not "responsive afterwards": every rule below is the phone
+ * rule, and the two media queries at the bottom are the only places a wider
+ * screen is considered. The ticket says most of the audience is on a phone, so
+ * the phone layout is the design and the desktop layout is the adaptation.
+ *
+ * Three constraints drove the specific choices:
+ *   - Nothing is hover-only. Every control is a real button with a visible
+ *     state, because a touchscreen has no hover and a pupil on a phone would
+ *     simply never find it.
+ *   - Tap targets are >= 44px. That is the smallest a thumb hits reliably, and
+ *     a mis-tap during a timed exam costs marks.
+ *   - The clock and the navigation are sticky, so neither can scroll out of
+ *     reach in a long reading passage.
+ */
+
+:root {
+  color-scheme: light dark;
+
+  --bg: #fbfaf8;
+  --surface: #ffffff;
+  --surface-2: #f3f1ee;
+  --line: #e2ddd6;
+  --ink: #1b1a18;
+  --ink-2: #5c5852;
+  --ink-3: #8a857d;
+
+  --accent: #7a4f2b;
+  --accent-ink: #ffffff;
+  --accent-soft: #f0e6dc;
+
+  --ok: #2f6b46;
+  --ok-soft: #e3f0e8;
+  --bad: #a33a31;
+  --bad-soft: #f8e6e4;
+  --skip: #8a857d;
+  --skip-soft: #eeecea;
+  --flag: #b4761c;
+  --flag-soft: #fbf0dd;
+
+  --radius: 14px;
+  --radius-sm: 9px;
+  --bar-h: 56px;
+
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+
+  --font: ui-sans-serif, system-ui, -apple-system, "Segoe UI", "Noto Sans Armenian",
+    "Noto Sans", Roboto, Helvetica, Arial, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #161513;
+    --surface: #1f1e1b;
+    --surface-2: #2a2825;
+    --line: #38352f;
+    --ink: #f2efea;
+    --ink-2: #b8b2a8;
+    --ink-3: #8a857d;
+
+    --accent: #d8a878;
+    --accent-ink: #1b1a18;
+    --accent-soft: #33291f;
+
+    --ok: #7fc79b;
+    --ok-soft: #1e3128;
+    --bad: #e8938a;
+    --bad-soft: #35211f;
+    --skip: #8a857d;
+    --skip-soft: #26241f;
+    --flag: #e0ab5c;
+    --flag-soft: #332818;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font);
+  /* 17px: comfortably above the 16px below which iOS Safari zooms on focus. */
+  font-size: 17px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.wrap {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 1rem 1rem 2rem;
+}
+.wrap--narrow { max-width: 30rem; padding-top: 3rem; }
+
+.title { font-size: 1.55rem; line-height: 1.2; margin: 0 0 .25rem; letter-spacing: -0.01em; }
+.lede { margin: 0 0 1.5rem; color: var(--ink-2); }
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+}
+
+.facts { display: grid; gap: .75rem; margin: 0 0 1rem; }
+.facts > div { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+.facts dt { color: var(--ink-2); font-size: .95rem; }
+.facts dd { margin: 0; font-weight: 650; font-variant-numeric: tabular-nums; }
+
+.note { color: var(--ink-2); font-size: .9rem; margin: 0 0 1rem; }
+.note--warn { color: var(--flag); }
+
+.banner {
+  margin-top: 1.25rem;
+  padding: .85rem 1rem;
+  border-radius: var(--radius-sm);
+  font-size: .85rem;
+  line-height: 1.5;
+  border: 1px solid var(--line);
+  background: var(--surface-2);
+  color: var(--ink-2);
+}
+.banner--warn { border-color: var(--flag); background: var(--flag-soft); }
+.banner code { font-size: .95em; }
+
+/* ---------------------------------------------------------------- buttons */
+
+.btn {
+  appearance: none;
+  font: inherit;
+  font-weight: 600;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  /* 44px floor — the smallest reliable thumb target. */
+  min-height: 44px;
+  padding: .55rem 1rem;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: background .12s ease, border-color .12s ease, transform .06s ease;
+}
+.btn:active { transform: translateY(1px); }
+.btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.btn[disabled] { opacity: .4; cursor: default; }
+
+.btn--primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.btn--ghost { background: transparent; }
+.btn--block { display: block; width: 100%; }
+.btn--sm { min-height: 36px; padding: .3rem .7rem; font-size: .9rem; }
+
+.btn--flag[aria-pressed="true"] {
+  background: var(--flag-soft);
+  border-color: var(--flag);
+  color: var(--flag);
+}
+
+/* ------------------------------------------------------------------- bars */
+
+.bar {
+  position: sticky;
+  z-index: 20;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: saturate(1.4) blur(8px);
+}
+.bar--top { top: 0; padding-top: var(--safe-top); border-bottom: 1px solid var(--line); }
+.bar--bottom { bottom: 0; padding-bottom: var(--safe-bottom); border-top: 1px solid var(--line); }
+
+.bar__inner {
+  max-width: 42rem;
+  margin: 0 auto;
+  min-height: var(--bar-h);
+  padding: .5rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+}
+.bar--bottom .bar__inner > .btn { flex: 1; }
+.bar--bottom .bar__inner > .btn--flag { flex: 0 0 auto; min-width: 104px; }
+
+.chip {
+  appearance: none;
+  font: inherit;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  min-height: 40px;
+  padding: .3rem .85rem;
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.chip:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.chip__caret { color: var(--ink-3); font-size: .8em; }
+
+.clock {
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: .01em;
+  padding: .3rem .7rem;
+  border-radius: 999px;
+  background: var(--surface-2);
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+/* Under five minutes, and under one. Colour is never the only signal — the
+   number itself is the primary one — but it earns attention cheaply. */
+.clock--warn { color: var(--flag); background: var(--flag-soft); border-color: var(--flag); }
+.clock--danger { color: var(--bad); background: var(--bad-soft); border-color: var(--bad); animation: pulse 1.6s ease-in-out infinite; }
+@keyframes pulse { 50% { opacity: .55; } }
+@media (prefers-reduced-motion: reduce) { .clock--danger { animation: none; } }
+
+.progress { height: 3px; background: var(--surface-2); }
+.progress__fill { height: 100%; width: 0%; background: var(--accent); transition: width .25s ease; }
+
+/* -------------------------------------------------------------- question */
+
+.question { padding-top: .5rem; }
+
+.q__meta {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  flex-wrap: wrap;
+  margin-bottom: .75rem;
+  font-size: .82rem;
+  color: var(--ink-3);
+}
+.q__n { font-weight: 700; color: var(--ink); font-size: .95rem; }
+.q__topic {
+  background: var(--surface-2);
+  border-radius: 999px;
+  padding: .15rem .6rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: .78rem;
+}
+.q__flagged { color: var(--flag); font-weight: 650; }
+
+.q__stem {
+  font-size: 1.06rem;
+  line-height: 1.6;
+  margin: 0 0 1.1rem;
+  white-space: pre-wrap; /* reading passages carry their own line breaks */
+}
+
+.options { display: grid; gap: .6rem; margin: 0; padding: 0; list-style: none; }
+
+/* The whole row is the target, not just the radio. */
+.option {
+  display: flex;
+  align-items: flex-start;
+  gap: .75rem;
+  min-height: 52px;
+  padding: .8rem .9rem;
+  background: var(--surface);
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.option:focus-within { outline: 3px solid var(--accent); outline-offset: 2px; }
+.option input { position: absolute; opacity: 0; pointer-events: none; }
+.option__label {
+  flex: 0 0 auto;
+  width: 28px; height: 28px;
+  display: grid; place-items: center;
+  border-radius: 50%;
+  background: var(--surface-2);
+  border: 1.5px solid var(--line);
+  font-weight: 700;
+  font-size: .9rem;
+}
+.option__body { flex: 1; }
+.option[data-selected="true"] { border-color: var(--accent); background: var(--accent-soft); }
+.option[data-selected="true"] .option__label { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+
+.answer-input {
+  font: inherit;
+  /* 16px minimum or iOS Safari zooms the page on focus. */
+  font-size: 17px;
+  width: 100%;
+  min-height: 52px;
+  padding: .8rem .9rem;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius-sm);
+}
+.answer-input:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-color: var(--accent); }
+
+.part { margin-top: 1.4rem; padding-top: 1.1rem; border-top: 1px dashed var(--line); }
+.part__stem { font-weight: 600; margin: 0 0 .75rem; }
+
+.saved {
+  font-size: .8rem;
+  color: var(--ok);
+  min-height: 1.2em;
+  margin-top: .75rem;
+}
+
+/* ----------------------------------------------------------- grid / sheet */
+
+.backdrop {
+  position: fixed; inset: 0; z-index: 30;
+  background: rgba(0, 0, 0, .45);
+}
+
+/* A bottom sheet, so the content sits under the thumb rather than at the top
+   of the screen where a phone user has to shuffle their grip. */
+.sheet {
+  position: fixed;
+  z-index: 31;
+  left: 0; right: 0; bottom: 0;
+  max-height: 85vh;
+  overflow-y: auto;
+  background: var(--surface);
+  border-top: 1px solid var(--line);
+  border-radius: 18px 18px 0 0;
+  padding: .5rem 1rem calc(1rem + var(--safe-bottom));
+  box-shadow: 0 -12px 32px rgba(0, 0, 0, .18);
+}
+.sheet__handle {
+  width: 40px; height: 4px;
+  margin: .35rem auto .5rem;
+  border-radius: 999px;
+  background: var(--line);
+}
+.sheet__head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.sheet__title { font-size: 1.1rem; margin: .25rem 0 .75rem; }
+
+.legend {
+  display: flex; flex-wrap: wrap; gap: .35rem 1rem;
+  list-style: none; margin: 0 0 .9rem; padding: 0;
+  font-size: .82rem; color: var(--ink-2);
+}
+.legend li { display: flex; align-items: center; gap: .4rem; }
+.dot { width: 11px; height: 11px; border-radius: 50%; border: 1.5px solid var(--line); }
+.dot--answered { background: var(--accent); border-color: var(--accent); }
+.dot--flagged { background: var(--flag); border-color: var(--flag); }
+.dot--empty { background: var(--surface-2); }
+
+/* auto-fill, so the grid reflows from 5 columns on a 320px phone up to 10 on a
+   tablet without a media query. */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(48px, 1fr));
+  gap: .5rem;
+  margin-bottom: 1.25rem;
+}
+.grid__cell {
+  appearance: none;
+  font: inherit;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  aspect-ratio: 1;
+  min-height: 48px;
+  display: grid; place-items: center;
+  position: relative;
+  color: var(--ink);
+  background: var(--surface-2);
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.grid__cell:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.grid__cell[data-answered="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.grid__cell[data-current="true"] { box-shadow: 0 0 0 3px var(--ink); }
+/* The flag is a corner mark, so it reads on top of the answered fill too. */
+.grid__cell[data-flagged="true"]::after {
+  content: "";
+  position: absolute; top: 3px; right: 3px;
+  width: 9px; height: 9px;
+  border-radius: 50%;
+  background: var(--flag);
+  border: 1.5px solid var(--surface);
+}
+
+/* -------------------------------------------------------------- results */
+
+.results__head { text-align: center; padding: 1rem 0 1.5rem; }
+.score { margin: .5rem 0 .25rem; }
+.score__raw { font-size: 3.2rem; font-weight: 750; line-height: 1; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+.score__max { font-size: 1.4rem; color: var(--ink-3); font-weight: 600; }
+.score__label { margin: .15rem 0 0; color: var(--ink-2); font-size: .9rem; }
+
+.tally {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: .5rem;
+  list-style: none;
+  margin: 0 0 2rem;
+  padding: 0;
+}
+.tally__item {
+  padding: .8rem .4rem;
+  border-radius: var(--radius-sm);
+  text-align: center;
+  border: 1px solid var(--line);
+}
+.tally__n { display: block; font-size: 1.6rem; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.tally__k { font-size: .78rem; color: var(--ink-2); }
+.tally__item--correct { background: var(--ok-soft); border-color: var(--ok); }
+.tally__item--correct .tally__n { color: var(--ok); }
+.tally__item--wrong { background: var(--bad-soft); border-color: var(--bad); }
+.tally__item--wrong .tally__n { color: var(--bad); }
+.tally__item--skipped { background: var(--skip-soft); }
+.tally__item--skipped .tally__n { color: var(--skip); }
+
+.section { margin-bottom: 2rem; }
+.section__title { font-size: 1.15rem; margin: 0 0 .35rem; }
+.section__hint { font-size: .82rem; color: var(--ink-3); margin: 0 0 1rem; }
+
+.topics { display: grid; gap: .9rem; }
+.topic {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: .85rem .9rem;
+}
+.topic__head { display: flex; align-items: baseline; justify-content: space-between; gap: .75rem; margin-bottom: .5rem; }
+.topic__name { font-weight: 650; font-size: .95rem; }
+.topic__code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: .74rem;
+  color: var(--ink-3);
+  display: block;
+  font-weight: 400;
+}
+.topic__score { font-variant-numeric: tabular-nums; font-weight: 700; white-space: nowrap; }
+
+/*
+ * A single stacked bar per topic: correct / wrong / unanswered, in that order.
+ * A bar rather than a table because a table of numbers at 320px either scrolls
+ * sideways or shrinks past legibility, and neither is acceptable here. This
+ * reflows to any width and stays readable.
+ */
+.meter {
+  display: flex;
+  height: 10px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--skip-soft);
+}
+.meter__seg { height: 100%; }
+.meter__seg--correct { background: var(--ok); }
+.meter__seg--wrong { background: var(--bad); }
+.meter__seg--skipped { background: var(--skip); opacity: .35; }
+
+.topic__legend {
+  display: flex; flex-wrap: wrap; gap: .25rem .9rem;
+  margin-top: .5rem;
+  font-size: .78rem;
+  color: var(--ink-2);
+  font-variant-numeric: tabular-nums;
+}
+.topic__legend span { display: inline-flex; align-items: center; gap: .3rem; }
+
+.review { display: grid; gap: .6rem; }
+
+.rev {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--line);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+.rev--correct { border-left-color: var(--ok); }
+.rev--wrong { border-left-color: var(--bad); }
+.rev--skipped { border-left-color: var(--skip); border-left-style: dashed; }
+
+.rev__summary {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  padding: .8rem .9rem;
+  min-height: 52px;
+  cursor: pointer;
+  list-style: none;
+  font-size: .95rem;
+}
+.rev__summary::-webkit-details-marker { display: none; }
+.rev__mark { flex: 0 0 auto; width: 24px; height: 24px; display: grid; place-items: center; border-radius: 50%; font-size: .85rem; font-weight: 700; }
+.rev--correct .rev__mark { background: var(--ok-soft); color: var(--ok); }
+.rev--wrong .rev__mark { background: var(--bad-soft); color: var(--bad); }
+.rev--skipped .rev__mark { background: var(--skip-soft); color: var(--skip); }
+.rev__n { font-weight: 700; font-variant-numeric: tabular-nums; flex: 0 0 auto; }
+.rev__state { color: var(--ink-2); font-size: .85rem; flex: 1; }
+.rev__caret { color: var(--ink-3); transition: transform .15s ease; }
+.rev[open] .rev__caret { transform: rotate(180deg); }
+
+.rev__body { padding: 0 .9rem 1rem; border-top: 1px solid var(--line); }
+.rev__stem { white-space: pre-wrap; font-size: .95rem; margin: .9rem 0; }
+.rev__row { display: flex; gap: .5rem; font-size: .9rem; margin-bottom: .4rem; flex-wrap: wrap; }
+.rev__key { color: var(--ink-3); flex: 0 0 auto; }
+.rev__val { font-weight: 600; }
+.rev__val--correct { color: var(--ok); }
+.rev__val--wrong { color: var(--bad); }
+.rev__val--skipped { color: var(--skip); font-style: italic; font-weight: 500; }
+.rev__why {
+  margin-top: .75rem;
+  padding: .7rem .8rem;
+  background: var(--surface-2);
+  border-radius: var(--radius-sm);
+  font-size: .88rem;
+  color: var(--ink-2);
+}
+
+/* ------------------------------------------------------------------ wide */
+
+@media (min-width: 40rem) {
+  body { font-size: 17px; }
+  .wrap { padding: 1.5rem 1.5rem 3rem; }
+  .title { font-size: 1.9rem; }
+  .score__raw { font-size: 3.8rem; }
+
+  /* The sheet becomes a centred dialog once there is room for one. */
+  .sheet {
+    left: 50%; bottom: auto; top: 50%;
+    transform: translate(-50%, -50%);
+    width: min(34rem, calc(100% - 3rem));
+    border-radius: 18px;
+    border: 1px solid var(--line);
+    max-height: 80vh;
+  }
+  .sheet__handle { display: none; }
+}
+
+@media (min-width: 64rem) {
+  .tally { max-width: 30rem; margin-inline: auto; }
+}

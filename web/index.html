@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="hy">
+  <head>
+    <meta charset="utf-8" />
+    <!-- viewport-fit=cover + the safe-area insets in styles.css keep the sticky
+         bars clear of the iPhone home indicator. maximum-scale is deliberately
+         NOT set: capping zoom breaks accessibility for the exact audience least
+         able to work around it. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <title>LearnIx — Փորձնական քննություն</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📝</text></svg>"
+    />
+  </head>
+  <body>
+    <!-- Announcements for screen readers: saves, flags, errors. -->
+    <div id="live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- ================= START ================= -->
+    <section id="view-start" class="view">
+      <div class="wrap wrap--narrow">
+        <h1 class="title">Փորձնական քննություն</h1>
+        <p class="lede">Անգլերեն · միասնական քննության ձևաչափով</p>
+
+        <div class="card">
+          <dl class="facts">
+            <div><dt>Հարցեր</dt><dd id="start-count">—</dd></div>
+            <div><dt>Տևողությունը</dt><dd id="start-duration">—</dd></div>
+          </dl>
+          <p class="note">
+            Ժամանակը սկսվում է, երբ սեղմում եք «Սկսել»։ Պատասխանները պահվում են
+            ինքնաշխատ։
+          </p>
+          <button id="btn-start" class="btn btn--primary btn--block">Սկսել քննությունը</button>
+        </div>
+
+        <div class="banner banner--warn">
+          <strong>Preview build.</strong> Questions come from the real authored
+          bank, but attempts are stored in memory and there is no sign-in.
+          Restarting the server loses everything. Not the production backend —
+          see <code>docs/lx6-student-ui.md</code>.
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXAM ================= -->
+    <section id="view-exam" class="view" hidden>
+      <!-- Sticky top bar: the clock must never scroll out of reach. -->
+      <header class="bar bar--top">
+        <div class="bar__inner">
+          <button id="btn-grid" class="chip" aria-expanded="false" aria-controls="grid-sheet">
+            <span id="progress-label">0/0</span>
+            <span class="chip__caret" aria-hidden="true">▾</span>
+          </button>
+          <div id="clock" class="clock" role="timer" aria-live="off">
+            <span id="clock-time">—</span>
+          </div>
+        </div>
+        <div id="progress-bar" class="progress"><div id="progress-fill" class="progress__fill"></div></div>
+      </header>
+
+      <main class="wrap">
+        <article id="question" class="question" aria-live="polite">
+          <!-- filled by app.js -->
+        </article>
+      </main>
+
+      <!-- Sticky bottom bar: thumb-reachable nav on a phone. -->
+      <nav class="bar bar--bottom" aria-label="Հարցերի նավիգացիա">
+        <div class="bar__inner">
+          <button id="btn-prev" class="btn btn--ghost">‹ Նախորդ</button>
+          <button id="btn-flag" class="btn btn--flag" aria-pressed="false">
+            <span aria-hidden="true">⚑</span> Նշել
+          </button>
+          <button id="btn-next" class="btn btn--ghost">Հաջորդ ›</button>
+        </div>
+      </nav>
+
+      <!-- Question-status overview. Bottom sheet on a phone so the tap target
+           is near the thumb and it never relies on hover. -->
+      <div id="grid-backdrop" class="backdrop" hidden></div>
+      <div id="grid-sheet" class="sheet" hidden role="dialog" aria-modal="true" aria-label="Հարցերի ցանկ">
+        <div class="sheet__handle" aria-hidden="true"></div>
+        <div class="sheet__head">
+          <h2 class="sheet__title">Հարցերը</h2>
+          <button id="btn-grid-close" class="btn btn--ghost btn--sm">Փակել</button>
+        </div>
+        <ul class="legend">
+          <li><span class="dot dot--answered"></span> Պատասխանված</li>
+          <li><span class="dot dot--flagged"></span> Նշված</li>
+          <li><span class="dot dot--empty"></span> Բաց թողնված</li>
+        </ul>
+        <div id="grid" class="grid"></div>
+        <button id="btn-submit" class="btn btn--primary btn--block">Ավարտել և ստուգել</button>
+        <p id="submit-warn" class="note note--warn"></p>
+      </div>
+    </section>
+
+    <!-- ================= RESULTS ================= -->
+    <section id="view-results" class="view" hidden>
+      <div class="wrap">
+        <header class="results__head">
+          <h1 class="title">Արդյունքները</h1>
+          <div class="score">
+            <div class="score__raw"><span id="score-raw">—</span><span class="score__max" id="score-max"></span></div>
+            <p class="score__label">միավոր</p>
+          </div>
+          <p id="score-scaled" class="note note--warn"></p>
+        </header>
+
+        <!-- The three states, as three numbers. Never two. -->
+        <ul class="tally" id="tally">
+          <li class="tally__item tally__item--correct">
+            <span class="tally__n" id="tally-correct">0</span><span class="tally__k">ճիշտ</span>
+          </li>
+          <li class="tally__item tally__item--wrong">
+            <span class="tally__n" id="tally-wrong">0</span><span class="tally__k">սխալ</span>
+          </li>
+          <li class="tally__item tally__item--skipped">
+            <span class="tally__n" id="tally-skipped">0</span><span class="tally__k">բաց թողնված</span>
+          </li>
+        </ul>
+
+        <section class="section">
+          <h2 class="section__title">Ըստ թեմաների</h2>
+          <p class="section__hint">
+            Ամեն թեմայի ընդհանուրը՝ քննության բոլոր հարցերն այդ թեմայից, ներառյալ
+            բաց թողնվածները։
+          </p>
+          <div id="topics" class="topics"></div>
+        </section>
+
+        <section class="section">
+          <h2 class="section__title">Հարցերը</h2>
+          <div id="review" class="review"></div>
+        </section>
+
+        <button id="btn-again" class="btn btn--ghost btn--block">Նոր քննություն</button>
+      </div>
+    </section>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

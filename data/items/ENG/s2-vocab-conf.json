@@ -1,0 +1,92 @@
+[
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_CONF",
+    "format": "short_answer",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_VOCAB_CONF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Choose «its» or «it's» and write it in the gap: The company has changed ___ name twice this year.",
+    "explanation": "The gap needs a possessive, and the possessive of «it» carries no apostrophe.",
+    "acceptedAnswers": [
+      { "value": "its", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_CONF",
+    "format": "short_answer",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_VOCAB_CONF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Choose «lend» or «borrow» and write it in the gap: Could I ___ your dictionary until tomorrow?",
+    "explanation": "The speaker is the one receiving the book, and the receiver «borrows».",
+    "acceptedAnswers": [
+      { "value": "borrow", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_CONF",
+    "format": "short_answer",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_VOCAB_CONF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Choose «affect» or «effect» and write it in the gap: The new timetable will ___ every pupil in the school.",
+    "explanation": "The gap follows a modal and so needs the verb, which is «affect»; «effect» is normally the noun.",
+    "acceptedAnswers": [
+      { "value": "affect", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_CONF",
+    "format": "short_answer",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_VOCAB_CONF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Choose «rise» or «raise» and write it in the past simple: Bread prices ___ sharply last winter.",
+    "explanation": "There is no object after the gap, so the intransitive verb «rise» is needed, and its past simple is irregular.",
+    "acceptedAnswers": [
+      { "value": "rose", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_CONF",
+    "format": "short_answer",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_VOCAB_CONF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Choose «lose» or «loose» and write it in the gap: Try not to ___ your ticket on the way.",
+    "explanation": "The gap follows «to» and needs a verb; «loose» is an adjective meaning not tight.",
+    "acceptedAnswers": [
+      { "value": "lose", "matchMode": "normalized", "isPrimary": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_CONF",
+    "format": "short_answer",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 2 (Questions 51-70), Grammar & Vocabulary Gap Filling; taxonomy ENG_VOCAB_CONF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Choose «say» or «tell» and write it in the correct form: She refused to ___ the police what she had seen.",
+    "explanation": "A person follows the gap («the police»), and only «tell» takes a person as its direct object; «say» would need «to» before it.",
+    "acceptedAnswers": [
+      { "value": "tell", "matchMode": "normalized", "isPrimary": true }
+    ]
+  }
+]

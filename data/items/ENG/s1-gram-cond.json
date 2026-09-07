@@ -1,0 +1,218 @@
+[
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_COND",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_COND",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: If you heat ice above zero degrees, it ___.",
+    "explanation": "A general scientific fact takes the zero conditional: present simple in both clauses.",
+    "options": [
+      { "label": "Ա", "body": "melts", "isCorrect": true },
+      { "label": "Բ", "body": "will melt", "isCorrect": false },
+      { "label": "Գ", "body": "melted", "isCorrect": false },
+      { "label": "Դ", "body": "would melt", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_COND",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_COND",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: If it rains tomorrow, we ___ at home and watch a film.",
+    "explanation": "A real future possibility takes the first conditional: present simple after «if», «will» in the main clause.",
+    "options": [
+      { "label": "Ա", "body": "stay", "isCorrect": false },
+      { "label": "Բ", "body": "stayed", "isCorrect": false },
+      { "label": "Գ", "body": "will stay", "isCorrect": true },
+      { "label": "Դ", "body": "would stay", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_COND",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_COND",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: If she ___ the early bus, she will be here by six.",
+    "explanation": "The «if» clause carries no future marker; the present simple already carries the future meaning.",
+    "options": [
+      { "label": "Ա", "body": "will catch", "isCorrect": false },
+      { "label": "Բ", "body": "catches", "isCorrect": true },
+      { "label": "Գ", "body": "would catch", "isCorrect": false },
+      { "label": "Դ", "body": "caught", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_COND",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_COND",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: If I ___ you, I would apologise to her at once.",
+    "explanation": "In an unreal present condition the verb «be» takes the form «were» for every person.",
+    "options": [
+      { "label": "Ա", "body": "am", "isCorrect": false },
+      { "label": "Բ", "body": "will be", "isCorrect": false },
+      { "label": "Գ", "body": "would be", "isCorrect": false },
+      { "label": "Դ", "body": "were", "isCorrect": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_COND",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_COND",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: If we had more time in Sevan, we ___ the monastery as well.",
+    "explanation": "The «if» clause is an unreal present, so the main clause takes «would» with the bare infinitive.",
+    "options": [
+      { "label": "Ա", "body": "will visit", "isCorrect": false },
+      { "label": "Բ", "body": "would visit", "isCorrect": true },
+      { "label": "Գ", "body": "visited", "isCorrect": false },
+      { "label": "Դ", "body": "would have visited", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_COND",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_COND",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: If they had set off earlier, they ___ the last train.",
+    "explanation": "Both clauses look back at an unreal past, so the main clause is «would have» plus the past participle.",
+    "options": [
+      { "label": "Ա", "body": "would have caught", "isCorrect": true },
+      { "label": "Բ", "body": "would catch", "isCorrect": false },
+      { "label": "Գ", "body": "had caught", "isCorrect": false },
+      { "label": "Դ", "body": "caught", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_COND",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_COND",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Which sentence keeps the meaning of «If you don't hurry, you will be late»?",
+    "explanation": "«Unless» already carries the negative, so the verb after it stays affirmative and the result clause is unchanged.",
+    "options": [
+      { "label": "Ա", "body": "Unless you hurry, you will be late.", "isCorrect": true },
+      { "label": "Բ", "body": "Unless you hurry, you will not be late.", "isCorrect": false },
+      { "label": "Գ", "body": "If you hurry, you will be late.", "isCorrect": false },
+      { "label": "Դ", "body": "Unless you are late, you will hurry.", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_COND",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_COND",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: If you ___ me, I would have helped you carry the boxes.",
+    "explanation": "The main clause is «would have» plus the past participle, so the condition must be in the past perfect.",
+    "options": [
+      { "label": "Ա", "body": "asked", "isCorrect": false },
+      { "label": "Բ", "body": "would ask", "isCorrect": false },
+      { "label": "Գ", "body": "had asked", "isCorrect": true },
+      { "label": "Դ", "body": "have asked", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_COND",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_COND",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: Provided that everyone ___ on time, the trip will go ahead.",
+    "explanation": "«Provided that» introduces a real condition and behaves like «if»: no future marker inside the clause.",
+    "options": [
+      { "label": "Ա", "body": "will arrive", "isCorrect": false },
+      { "label": "Բ", "body": "arrives", "isCorrect": true },
+      { "label": "Գ", "body": "arrived", "isCorrect": false },
+      { "label": "Դ", "body": "would arrive", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_COND",
+    "format": "mcq",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_COND",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: If I had studied medicine, I ___ a doctor now.",
+    "explanation": "The condition is an unreal past but the result is in the present, which the word «now» fixes. A mixed conditional therefore takes «would be», not «would have been».",
+    "options": [
+      { "label": "Ա", "body": "would have been", "isCorrect": false },
+      { "label": "Բ", "body": "will be", "isCorrect": false },
+      { "label": "Գ", "body": "had been", "isCorrect": false },
+      { "label": "Դ", "body": "would be", "isCorrect": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_COND",
+    "format": "mcq",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_COND",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: ___ I known about the delay, I would have taken a taxi instead.",
+    "explanation": "A third conditional can drop «if» and invert the auxiliary with the subject: «Had I known …». The other openings leave the clause without a finite verb.",
+    "options": [
+      { "label": "Ա", "body": "Had", "isCorrect": true },
+      { "label": "Բ", "body": "If", "isCorrect": false },
+      { "label": "Գ", "body": "Have", "isCorrect": false },
+      { "label": "Դ", "body": "Would", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_GRAM_COND",
+    "format": "mcq",
+    "difficulty": "hard",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_GRAM_COND",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: ___ you need any further assistance, please call this number.",
+    "explanation": "A formal first conditional can invert «should» with the subject: «Should you need …» means «If you happen to need …». «Had» would place the condition in the unreal past, which the present-tense request contradicts.",
+    "options": [
+      { "label": "Ա", "body": "Would", "isCorrect": false },
+      { "label": "Բ", "body": "Had", "isCorrect": false },
+      { "label": "Գ", "body": "Should", "isCorrect": true },
+      { "label": "Դ", "body": "Might", "isCorrect": false }
+    ]
+  }
+]

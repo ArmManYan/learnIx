@@ -1,0 +1,164 @@
+[
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_CONF",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_VOCAB_CONF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: The old walnut tree has lost most of ___ leaves.",
+    "explanation": "«Its» is the possessive; «it's» is short for «it is» and would leave the sentence without a possessive.",
+    "options": [
+      { "label": "Ա", "body": "its", "isCorrect": true },
+      { "label": "Բ", "body": "it's", "isCorrect": false },
+      { "label": "Գ", "body": "their", "isCorrect": false },
+      { "label": "Դ", "body": "his", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_CONF",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_VOCAB_CONF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: ___ are three small museums in this street.",
+    "explanation": "The sentence needs the introductory «there»; «their» is a possessive and «they're» is «they are».",
+    "options": [
+      { "label": "Ա", "body": "Their", "isCorrect": false },
+      { "label": "Բ", "body": "There", "isCorrect": true },
+      { "label": "Գ", "body": "They're", "isCorrect": false },
+      { "label": "Դ", "body": "Theirs", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_CONF",
+    "format": "mcq",
+    "difficulty": "easy",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_VOCAB_CONF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: Could you ___ me your dictionary until tomorrow?",
+    "explanation": "The person who gives the object «lends» it; the person who receives it «borrows» it.",
+    "options": [
+      { "label": "Ա", "body": "borrow", "isCorrect": false },
+      { "label": "Բ", "body": "rent", "isCorrect": false },
+      { "label": "Գ", "body": "lend", "isCorrect": true },
+      { "label": "Դ", "body": "owe", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_CONF",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_VOCAB_CONF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: The new timetable will ___ every pupil in the school.",
+    "explanation": "«Affect» is the verb meaning to have an influence on; «effect» is normally the noun for the result.",
+    "options": [
+      { "label": "Ա", "body": "affect", "isCorrect": true },
+      { "label": "Բ", "body": "effect", "isCorrect": false },
+      { "label": "Գ", "body": "effort", "isCorrect": false },
+      { "label": "Դ", "body": "afflict", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_CONF",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_VOCAB_CONF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: The government plans to ___ the minimum wage in April.",
+    "explanation": "«Raise» takes an object; «rise» does not, so it cannot be followed by «the minimum wage».",
+    "options": [
+      { "label": "Ա", "body": "rise", "isCorrect": false },
+      { "label": "Բ", "body": "arise", "isCorrect": false },
+      { "label": "Գ", "body": "arouse", "isCorrect": false },
+      { "label": "Դ", "body": "raise", "isCorrect": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_CONF",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_VOCAB_CONF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: She refused the money as a matter of ___.",
+    "explanation": "«Principle» is a rule of conduct; «principal» means chief, or the head of a school.",
+    "options": [
+      { "label": "Ա", "body": "principal", "isCorrect": false },
+      { "label": "Բ", "body": "principals", "isCorrect": false },
+      { "label": "Գ", "body": "principle", "isCorrect": true },
+      { "label": "Դ", "body": "principled", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_CONF",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_VOCAB_CONF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: Be careful not to ___ your ticket in the crowd.",
+    "explanation": "«Lose» is the verb for no longer having something; «loose» is an adjective meaning not tight.",
+    "options": [
+      { "label": "Ա", "body": "loose", "isCorrect": false },
+      { "label": "Բ", "body": "loosen", "isCorrect": false },
+      { "label": "Գ", "body": "loss", "isCorrect": false },
+      { "label": "Դ", "body": "lose", "isCorrect": true }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_CONF",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_VOCAB_CONF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: Please ___ me the truth about what happened at the gate.",
+    "explanation": "«Tell» takes a person as its object; «say» does not, and «speak» and «talk» need a preposition before the person.",
+    "options": [
+      { "label": "Ա", "body": "say", "isCorrect": false },
+      { "label": "Բ", "body": "speak", "isCorrect": false },
+      { "label": "Գ", "body": "tell", "isCorrect": true },
+      { "label": "Դ", "body": "talk", "isCorrect": false }
+    ]
+  },
+  {
+    "subject": "ENG",
+    "topic": "ENG_VOCAB_CONF",
+    "format": "mcq",
+    "difficulty": "medium",
+    "pointValue": 1,
+    "sourceSpec": "ATC English Test Structure Guidelines — Section 1 (Questions 1-50), Reading Comprehension & Multiple Choice; taxonomy ENG_VOCAB_CONF",
+    "createdFrom": "original",
+    "createdFromRef": null,
+    "stem": "Complete the sentence: The lorry remained ___ at the crossing for a full minute.",
+    "explanation": "«Stationary» means not moving; «stationery» is paper, pens and envelopes.",
+    "options": [
+      { "label": "Ա", "body": "stationery", "isCorrect": false },
+      { "label": "Բ", "body": "stationary", "isCorrect": true },
+      { "label": "Գ", "body": "stationed", "isCorrect": false },
+      { "label": "Դ", "body": "station", "isCorrect": false }
+    ]
+  }
+]
