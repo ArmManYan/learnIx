@@ -103,6 +103,17 @@ CREATE TYPE attempt_status AS ENUM ('generated', 'in_progress', 'submitted', 'ab
 CREATE TYPE attempt_submission_reason AS ENUM ('student', 'expiry');
 CREATE TYPE attempt_scale_basis AS ENUM ('linear_approximation', 'official_conversion_table');
 
+-- `timestamptz + interval` is only STABLE, because an interval with days or
+-- months moves by a different number of hours across a DST change. A generated
+-- column needs IMMUTABLE. Adding a whole number of *seconds* is independent of
+-- the time zone, so declaring that narrower operation immutable is true, not a
+-- workaround. Postgres will not inline an IMMUTABLE SQL function whose body is
+-- less strict, so the declared volatility is the one the column check sees.
+CREATE FUNCTION lx_add_seconds(ts timestamptz, secs integer)
+RETURNS timestamptz
+LANGUAGE sql IMMUTABLE STRICT PARALLEL SAFE
+AS $$ SELECT ts + make_interval(secs => secs) $$;
+
 CREATE TABLE attempt (
   id          uuid PRIMARY KEY DEFAULT gen_random_uuid(),
   public_ref  text NOT NULL UNIQUE CHECK (public_ref ~ '^LX-A-[0-9]{6}$'),
@@ -146,9 +157,10 @@ CREATE TABLE attempt (
   -- drift apart. NULL until the clock starts, which is what makes "you cannot
   -- answer an attempt you have not started" fall out for free.
   write_deadline_at timestamptz GENERATED ALWAYS AS (
-    deadline_at + CASE WHEN late_write_policy = 'reject'
-                       THEN interval '0 seconds'
-                       ELSE make_interval(secs => grace_seconds) END
+    lx_add_seconds(
+      deadline_at,
+      CASE WHEN late_write_policy = 'reject' THEN 0 ELSE grace_seconds END
+    )
   ) STORED,
 
   CONSTRAINT attempt_started_has_clock CHECK (
