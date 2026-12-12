@@ -20,17 +20,17 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: pnpm/action-setup@v4
         with:
           version: 10
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
       - run: pnpm install $PNPM_INSTALL_FLAGS
       - run: pnpm exec prisma generate
-      - run: pnpm typecheck
-      - run: pnpm test:unit
+      - run: .github/scripts/annotate.sh Typecheck pnpm typecheck
+      - run: .github/scripts/annotate.sh "Unit tests" pnpm test:unit
 
   integration:
     name: Integration tests (Postgres 16)
@@ -69,17 +69,17 @@ jobs:
       DATABASE_URL: postgresql://learnix:learnix@localhost:5432/learnix?schema=public
       DATABASE_SHADOW_URL: postgresql://learnix:learnix@localhost:5433/learnix_shadow?schema=public
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: pnpm/action-setup@v4
         with:
           version: 10
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
       - run: pnpm install $PNPM_INSTALL_FLAGS
       - run: pnpm exec prisma generate
       - name: Apply migrations
-        run: pnpm db:migrate
+        run: .github/scripts/annotate.sh Migrations pnpm db:migrate
       - name: Schema drift check
         # Prints the SQL needed to bring the migrations in line with
         # schema.prisma; any output means they disagree.
@@ -91,5 +91,5 @@ jobs:
             exit 1
           fi
       - name: Seed
-        run: pnpm db:seed
-      - run: pnpm test:integration
+        run: .github/scripts/annotate.sh Seed pnpm db:seed
+      - run: .github/scripts/annotate.sh "Integration tests" pnpm test:integration
