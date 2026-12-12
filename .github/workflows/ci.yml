@@ -1,0 +1,95 @@
+name: CI
+
+# Every branch push, which also gives a PR from this repository its checks.
+on:
+  push:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # No pnpm-lock.yaml is committed yet (LX-7 adds it). Until then installs
+  # resolve fresh; switch to --frozen-lockfile once the lockfile lands.
+  PNPM_INSTALL_FLAGS: --no-frozen-lockfile
+
+jobs:
+  checks:
+    name: Typecheck and unit tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: pnpm install $PNPM_INSTALL_FLAGS
+      - run: pnpm exec prisma generate
+      - run: pnpm typecheck
+      - run: pnpm test:unit
+
+  integration:
+    name: Integration tests (Postgres 16)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: learnix
+          POSTGRES_PASSWORD: learnix
+          POSTGRES_DB: learnix
+          POSTGRES_INITDB_ARGS: --encoding=UTF8 --locale=C.UTF-8
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U learnix -d learnix"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+      postgres-shadow:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: learnix
+          POSTGRES_PASSWORD: learnix
+          POSTGRES_DB: learnix_shadow
+          POSTGRES_INITDB_ARGS: --encoding=UTF8 --locale=C.UTF-8
+        ports:
+          - 5433:5432
+        options: >-
+          --health-cmd "pg_isready -U learnix -d learnix_shadow"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      DATABASE_URL: postgresql://learnix:learnix@localhost:5432/learnix?schema=public
+      DATABASE_SHADOW_URL: postgresql://learnix:learnix@localhost:5433/learnix_shadow?schema=public
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: pnpm install $PNPM_INSTALL_FLAGS
+      - run: pnpm exec prisma generate
+      - name: Apply migrations
+        run: pnpm db:migrate
+      - name: Schema drift check
+        # Prints the SQL needed to bring the migrations in line with
+        # schema.prisma; any output means they disagree.
+        run: |
+          drift="$(pnpm --silent db:drift)"
+          if [ -n "$(echo "$drift" | grep -v '^-- This is an empty migration' | tr -d '[:space:]')" ]; then
+            echo "schema.prisma and prisma/migrations disagree:"
+            echo "$drift"
+            exit 1
+          fi
+      - name: Seed
+        run: pnpm db:seed
+      - run: pnpm test:integration

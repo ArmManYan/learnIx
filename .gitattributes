@@ -1,0 +1,8 @@
+# Store and check out text as LF on every platform. Without this, Windows
+# checkouts (core.autocrlf=true) rewrite line endings, and the item bank's
+# Armenian JSON and the hand-authored migration SQL show whole-file diffs.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.ico binary
