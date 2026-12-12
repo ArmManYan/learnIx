@@ -79,17 +79,14 @@ jobs:
       - run: pnpm install $PNPM_INSTALL_FLAGS
       - run: pnpm exec prisma generate
       - name: Apply migrations
+        id: migrate
         run: .github/scripts/annotate.sh Migrations pnpm db:migrate
       - name: Schema drift check
-        # Prints the SQL needed to bring the migrations in line with
-        # schema.prisma; any output means they disagree.
-        run: |
-          drift="$(pnpm --silent db:drift)"
-          if [ -n "$(echo "$drift" | grep -v '^-- This is an empty migration' | tr -d '[:space:]')" ]; then
-            echo "schema.prisma and prisma/migrations disagree:"
-            echo "$drift"
-            exit 1
-          fi
+        run: .github/scripts/annotate.sh "Schema drift" .github/scripts/drift.sh
+      # Drift and test failures are independent; report both in one run.
       - name: Seed
+        if: ${{ !cancelled() && steps.migrate.outcome == 'success' }}
         run: .github/scripts/annotate.sh Seed pnpm db:seed
-      - run: .github/scripts/annotate.sh "Integration tests" pnpm test:integration
+      - name: Integration tests
+        if: ${{ !cancelled() && steps.migrate.outcome == 'success' }}
+        run: .github/scripts/annotate.sh "Integration tests" pnpm test:integration

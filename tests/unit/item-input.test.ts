@@ -101,7 +101,7 @@ describe('the item document', () => {
           acceptedAnswers: [{ value: '3.14', matchMode: 'numeric', isPrimary: true }],
         }),
       ),
-    ).toThrow(/tolerance/)
+    ).toThrow(/numericTolerance is required/)
   })
 
   it('reports every problem at once rather than the first', () => {
