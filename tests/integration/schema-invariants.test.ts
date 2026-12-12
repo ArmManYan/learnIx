@@ -242,7 +242,9 @@ describe('answer keys are explicit', () => {
 
     // Reverse the printed order. The correct option must not change.
     await prisma.$transaction(async (tx) => {
-      await tx.itemOption.updateMany({ where: { itemId }, data: { sortOrder: 9 } })
+      // Park both out of the way first, at distinct positions: (item_id,
+      // sort_order) is unique and checked per row, so a swap needs room.
+      await tx.itemOption.updateMany({ where: { itemId }, data: { sortOrder: { increment: 100 } } })
       await tx.itemOption.update({
         where: { itemId_label: { itemId, label: 'Ա' } },
         data: { sortOrder: 2 },

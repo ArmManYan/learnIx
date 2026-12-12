@@ -175,12 +175,12 @@ describe('source_spec is required at creation, not at review', () => {
       prisma.$executeRawUnsafe(
         `INSERT INTO item (public_ref, subject_id, topic_id, format, difficulty, point_value,
                            stem, source_spec, author_id, created_from)
-         VALUES ('LX-TSTW-900001', $1, $2, 'mcq', 'easy', 1, 'stem', NULL, $3, 'original')`,
+         VALUES ('LX-TSTW-900001', $1::uuid, $2::uuid, 'mcq', 'easy', 1, 'stem', NULL, $3::uuid, 'original')`,
         subjectId,
         topicId,
         authorId,
       ),
-    ).rejects.toThrow()
+    ).rejects.toThrow(/source_spec/)
   })
 })
 
@@ -200,7 +200,7 @@ describe('status transitions belong to the database', () => {
       prisma.$executeRawUnsafe(
         `INSERT INTO item (public_ref, subject_id, topic_id, format, difficulty, point_value,
                            stem, source_spec, author_id, created_from, status, approved_at)
-         VALUES ('LX-TSTW-900002', $1, $2, 'mcq', 'easy', 1, 'stem', 'spec', $3, 'original', 'approved', now())`,
+         VALUES ('LX-TSTW-900002', $1::uuid, $2::uuid, 'mcq', 'easy', 1, 'stem', 'spec', $3::uuid, 'original', 'approved', now())`,
         subjectId,
         topicId,
         authorId,
