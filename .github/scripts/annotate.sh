@@ -15,7 +15,7 @@ status=${PIPESTATUS[0]}
 
 if [ "$status" -ne 0 ]; then
   # Annotation messages are one line; GitHub decodes %0A back to newlines.
-  body="$(tail -n 80 "$log" | sed -e 's/%/%25/g' -e 's/\r//g' | sed ':a;N;$!ba;s/\n/%0A/g')"
+  body="$(tail -n 200 "$log" | sed -e 's/%/%25/g' -e 's/\r//g' | sed ':a;N;$!ba;s/\n/%0A/g')"
   echo "::error title=${title} failed (exit ${status})::${body}"
 fi
 

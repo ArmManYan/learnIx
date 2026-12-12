@@ -154,10 +154,10 @@ model Topic {
   attemptItems   AttemptItem[]
   topicScores    AttemptTopicScore[]
 
-  @@unique([subjectId, code])
-  @@unique([id, subjectId])
-  @@index([parentId])
-  @@index([subjectId, path])
+  @@unique([subjectId, code], map: "topic_code_unique_per_subject")
+  @@unique([id, subjectId], map: "topic_id_subject_unique")
+  @@index([parentId], map: "topic_parent_idx")
+  @@index([subjectId, path], map: "topic_path_prefix_idx")
   @@map("topic")
 }
 
@@ -205,9 +205,9 @@ model Item {
   reviews         ItemReview[]
   attemptItems    AttemptItem[]
 
-  @@index([topicId])
-  @@index([authorId])
-  @@index([subjectId, status])
+  @@index([topicId], map: "item_topic_idx")
+  @@index([authorId], map: "item_author_idx")
+  @@index([subjectId, status], map: "item_status_idx")
   @@map("item")
 }
 
@@ -224,9 +224,9 @@ model ItemOption {
 
   item Item @relation(fields: [itemId], references: [id], onDelete: Cascade)
 
-  @@unique([itemId, label])
-  @@unique([itemId, sortOrder])
-  @@index([itemId])
+  @@unique([itemId, label], map: "item_option_label_unique")
+  @@unique([itemId, sortOrder], map: "item_option_sort_order_unique")
+  @@index([itemId], map: "item_option_item_idx")
   @@map("item_option")
 }
 
@@ -253,8 +253,8 @@ model ItemReview {
   item     Item          @relation(fields: [itemId], references: [id], onDelete: Cascade)
   reviewer ContentAuthor @relation(fields: [reviewerId], references: [id])
 
-  @@index([itemId, createdAt(sort: Desc)])
-  @@index([reviewerId, createdAt(sort: Desc)])
+  @@index([itemId, createdAt(sort: Desc)], map: "item_review_item_idx")
+  @@index([reviewerId, createdAt(sort: Desc)], map: "item_review_reviewer_idx")
   @@map("item_review")
 }
 
@@ -272,8 +272,8 @@ model ItemAcceptedAnswer {
 
   item Item @relation(fields: [itemId], references: [id], onDelete: Cascade)
 
-  @@unique([itemId, value, matchMode])
-  @@index([itemId])
+  @@unique([itemId, value, matchMode], map: "item_accepted_answer_unique")
+  @@index([itemId], map: "item_accepted_answer_item_idx")
   @@map("item_accepted_answer")
 }
 
@@ -317,9 +317,9 @@ model Blueprint {
   rules    BlueprintRule[]
   attempts Attempt[]
 
-  @@unique([code, version])
-  @@unique([id, subjectId])
-  @@index([subjectId, status])
+  @@unique([code, version], map: "blueprint_code_version_unique")
+  @@unique([id, subjectId], map: "blueprint_id_subject_unique")
+  @@index([subjectId, status], map: "blueprint_subject_idx")
   @@map("blueprint")
 }
 
@@ -336,8 +336,8 @@ model BlueprintSection {
   blueprint Blueprint       @relation(fields: [blueprintId], references: [id], onDelete: Cascade)
   rules     BlueprintRule[]
 
-  @@unique([blueprintId, ordinal])
-  @@unique([id, blueprintId])
+  @@unique([blueprintId, ordinal], map: "blueprint_section_ordinal_unique")
+  @@unique([id, blueprintId], map: "blueprint_section_id_blueprint_unique")
   @@map("blueprint_section")
 }
 
@@ -365,10 +365,10 @@ model BlueprintRule {
   topic     Topic?           @relation(fields: [topicId, subjectId], references: [id, subjectId])
   attemptItems AttemptItem[]
 
-  @@unique([sectionId, ordinal])
-  @@index([blueprintId])
-  @@index([sectionId])
-  @@index([topicId])
+  @@unique([sectionId, ordinal], map: "blueprint_rule_ordinal_unique")
+  @@index([blueprintId], map: "blueprint_rule_blueprint_idx")
+  @@index([sectionId], map: "blueprint_rule_section_idx")
+  @@index([topicId], map: "blueprint_rule_topic_idx")
   @@map("blueprint_rule")
 }
 
@@ -479,8 +479,8 @@ model Attempt {
   result      AttemptResult?
   topicScores AttemptTopicScore[]
 
-  @@index([studentId, createdAt(sort: Desc)])
-  @@index([studentId, blueprintId, createdAt(sort: Desc)])
+  @@index([studentId, createdAt(sort: Desc)], map: "attempt_student_idx")
+  @@index([studentId, blueprintId, createdAt(sort: Desc)], map: "attempt_recent_idx")
   @@map("attempt")
 }
 
@@ -514,10 +514,10 @@ model AttemptItem {
   rule    BlueprintRule? @relation(fields: [ruleId], references: [id])
   answer  AttemptAnswer?
 
-  @@unique([attemptId, ordinal])
-  @@unique([attemptId, itemId])
-  @@index([attemptId, ordinal])
-  @@index([itemId])
+  @@unique([attemptId, ordinal], map: "attempt_item_ordinal_unique")
+  @@unique([attemptId, itemId], map: "attempt_item_once_per_attempt")
+  @@index([attemptId, ordinal], map: "attempt_item_attempt_idx")
+  @@index([itemId], map: "attempt_item_item_idx")
   @@map("attempt_item")
 }
 

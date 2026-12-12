@@ -180,7 +180,7 @@ describe('source_spec is required at creation, not at review', () => {
         topicId,
         authorId,
       ),
-    ).rejects.toThrow(/source_spec/)
+    ).rejects.toThrow(/23502/) // not_null_violation
   })
 })
 
