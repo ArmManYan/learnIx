@@ -1,9 +1,9 @@
 name: CI
 
+# Every branch push, which also gives a PR from this repository its checks.
 on:
   push:
-    branches: [main]
-  pull_request:
+  workflow_dispatch:
 
 concurrency:
   group: ci-${{ github.ref }}
